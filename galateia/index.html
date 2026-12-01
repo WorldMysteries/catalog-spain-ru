@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Галатея — Мигель де Сервантес Сааведра — многостраничная HTML-книга</title>
+<script>(function(){try{var t=localStorage.getItem('galateia:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('galateia:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Галатея</a>
+  <nav class="links" aria-label="Разделы">
+    <a href="index.html" aria-current="page">Оглавление</a> <a href="poslanie.html">Читать с начала</a> <a href="geroi.html">Герои и места</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Меньше">А−</button>
+      <button type="button" id="fs-up" aria-label="Больше">А+</button>
+    </div>
+  </div>
+</header>
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Мигель де Сервантес Сааведра</p>
+      <h1>Галатея</h1>
+      <p class="lead">Многостраничное HTML-издание: послание, предисловие, пастушеская повесть «Два друга» и «Путешествие на Парнас» с добавлением — 25 страниц с лентой чтения, закладками, сносками-примечаниями и тремя темами оформления. Работает автономно в любом браузере.</p>
+      <blockquote class="epi">
+        <p>Дрожа от холода, во тьме ночной<br>Досель бродил я, и меня в болото<br>Привел мой путь пустынною тропой.</p>
+        <footer>«Послание к Матео Васкесу»</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="poslanie.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="geroi.html">Герои и места</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+    <svg class="hills" viewBox="0 0 400 260" role="img" aria-label="Холмы, река и пастушья свирель">
+      <path class="h1" d="M0 190 C60 140 110 150 170 175 S300 140 400 120 V260 H0Z"/>
+      <path class="h2" d="M0 220 C80 185 150 205 220 215 S340 190 400 175 V260 H0Z"/>
+      <path class="river" d="M120 260 C150 232 120 214 168 200 S230 178 250 150"/>
+      <g class="pipe"><rect x="262" y="52" width="9" height="62" rx="4"/><rect x="276" y="44" width="9" height="70" rx="4"/><rect x="290" y="58" width="9" height="56" rx="4"/><rect x="304" y="66" width="9" height="48" rx="4"/><path d="M258 96 H318" /></g>
+      <circle class="sun" cx="86" cy="70" r="26"/>
+    </svg>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <h2>Оглавление (23 страниц чтения)</h2>
+      <div class="chips" role="group" aria-label="Фильтр оглавления"><button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button><button type="button" class="chip" data-filter="pre" aria-pressed="false">Послание и предисловие</button><button type="button" class="chip" data-filter="druga" aria-pressed="false">Два друга</button><button type="button" class="chip" data-filter="parnas" aria-pressed="false">Путешествие на Парнас</button></div>
+    </div>
+    <section class="toc-group" data-group="pre"><h3>Послание и предисловие</h3><ol><li><a href="poslanie.html"><span class="t">Послание к Матео Васкесу</span><span class="s">Стихотворное послание Сервантеса из алжирского плена</span></a></li><li><a href="chitateli.html"><span class="t">К любознательным читателям</span><span class="s">Предисловие автора</span></a></li></ol></section><section class="toc-group" data-group="druga"><h3>Два друга</h3><ol><li><a href="dva-druga-01.html"><span class="t">Два друга · Часть 1 из 16</span><span class="s">Все пастухи столь мелодично на инструментах своих заиграли, что одно…</span></a></li><li><a href="dva-druga-02.html"><span class="t">Два друга · Часть 2 из 16</span><span class="s">— Приятные собеседники! Хотя мне надлежало бы прожить остаток дней моих без…</span></a></li><li><a href="dva-druga-03.html"><span class="t">Два друга · Часть 3 из 16</span><span class="s">Дерзость моего поведения, а также то обстоятельство, что Тимбрио удалось…</span></a></li><li><a href="dva-druga-04.html"><span class="t">Два друга · Часть 4 из 16</span><span class="s">Итак, я последовал за этим человеком, томимый желаньем узнать о судьбе друга…</span></a></li><li><a href="dva-druga-05.html"><span class="t">Два друга · Часть 5 из 16</span><span class="s">О Нисида! Вас небеса Создали с щедростью такою, Что ваша дивная краса Таит за…</span></a></li><li><a href="dva-druga-06.html"><span class="t">Два друга · Часть 6 из 16</span><span class="s">Выслушав Нисиду, я чуть было не признался ей во всем, однако ж, оценив всю ее…</span></a></li><li><a href="dva-druga-07.html"><span class="t">Два друга · Часть 7 из 16</span><span class="s">Подивился я разумному наставлению Нисиды; к тому же показалось мне, что…</span></a></li><li><a href="dva-druga-08.html"><span class="t">Два друга · Часть 8 из 16</span><span class="s">Вдруг, заслышав шорох, в порыве ярости поднялся он со своего ложа, распахнул…</span></a></li><li><a href="dva-druga-09.html"><span class="t">Два друга · Часть 9 из 16</span><span class="s">За алебастровою белизною: Огонь жестокий третью душу жжет: Ей мрамор шеи не…</span></a></li><li><a href="dva-druga-10.html"><span class="t">Два друга · Часть 10 из 16</span><span class="s">Воодушевленный и окрыленный этою доброю вестью, Тимбрио, выбрав себе в…</span></a></li><li><a href="dva-druga-11.html"><span class="t">Два друга · Часть 11 из 16</span><span class="s">На этом кончил Силерьо свой рассказ, и сколько ни упрашивали его Тирсис…</span></a></li><li><a href="dva-druga-12.html"><span class="t">Два друга · Часть 12 из 16</span><span class="s">— Не волнуйтесь, Тимбрио, — заметил Дамон, — ведь Силерьо, о котором толкует…</span></a></li><li><a href="dva-druga-13.html"><span class="t">Два друга · Часть 13 из 16</span><span class="s">— О всемогущее небо! — воскликнул Силерьо. — Ужели предо мною верный мой друг…</span></a></li><li><a href="dva-druga-14.html"><span class="t">Два друга · Часть 14 из 16</span><span class="s">Помнится мне, что дальше продолжать я не мог: в наболевшей груди моей…</span></a></li><li><a href="dva-druga-15.html"><span class="t">Два друга · Часть 15 из 16</span><span class="s">Боясь утомить вас подробным изложением хода событий, скажу лишь, что после…</span></a></li><li><a href="dva-druga-16.html"><span class="t">Два друга · Часть 16 из 16</span><span class="s">Не успела галера пристать, как на берегу появилось множество вооруженных…</span></a></li></ol></section><section class="toc-group" data-group="parnas"><h3>Путешествие на Парнас</h3><ol><li><a href="parnas-01.html"><span class="t">Путешествие на Парнас · Часть 1 из 3</span><span class="s">Если, любознательный читатель, ты случайно окажешься поэтом и в твои (хотя бы…</span></a></li><li><a href="parnas-02.html"><span class="t">Путешествие на Парнас · Часть 2 из 3</span><span class="s">Домчат нас быстро ветер и волна. Советую, ступай за мною следом И убедись…</span></a></li><li><a href="parnas-03.html"><span class="t">Путешествие на Парнас · Часть 3 из 3</span><span class="s">Науки, что постигли все явленья, Все тайны суши, неба и морей. И что ж? Они…</span></a></li><li><a href="dobavlenie-01.html"><span class="t">Добавление к «Парнасу» · Часть 1 из 2</span><span class="s">После столь длительного путешествия я несколько дней отдыхал, и наконец…</span></a></li><li><a href="dobavlenie-02.html"><span class="t">Добавление к «Парнасу» · Часть 2 из 2</span><span class="s">— По всей вероятности, господин Аполлон рад был вас видеть? — осведомился я.</span></a></li></ol></section>
+    <p class="note-about">В издание вошли: «Послание к Матео Васкесу», «К любознательным читателям», эпизод «Два друга» (16 стр.) и «Путешествие на Парнас» с «Добавлением» (5 стр.). Примечания к тексту — внизу каждой страницы.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p>М. де Сервантес · «Галатея» · многостраничное HTML-издание. Текст: электронная библиотека Royallib.com.</p>
+  <p><a href="index.html">Оглавление</a> · <a href="poslanie.html">Читать с начала</a> · <a href="geroi.html">Герои и места</a></p>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
