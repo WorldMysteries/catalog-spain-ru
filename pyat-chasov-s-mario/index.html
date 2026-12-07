@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пять часов с Марио — Мигель Делибес — многостраничная HTML-книга</title>
+<script>(function(){try{var t=localStorage.getItem('mario:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('mario:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Пять часов с Марио</a>
+  <nav class="links" aria-label="Разделы">
+    <a href="index.html">Оглавление</a> <a href="prologo.html">Читать с начала</a> <a href="personazhi.html">Герои и места</a> <a href="o-knige.html">О книге</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Свеча</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Меньше">А−</button>
+      <button type="button" id="fs-up" aria-label="Больше">А+</button>
+    </div>
+  </div>
+</header>
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Мигель Делибес</p>
+      <h1>Пять часов с Марио</h1>
+      <p class="lead">Многостраничное HTML-издание романа об одной ночи бдения: вдова Кармен разговаривает с гробом мужа, и за упрёками проступает вся правда их брака и всей страны. 9 страниц чтения, словарь героев и мест, лента прогресса, закладки и три темы оформления. Работает автономно в любом браузере.</p>
+      <blockquote class="epi">
+        <p>Одна комната, один гроб, один голос: пять часов разговора с тем, кто уже никогда не ответит.</p>
+        <footer>о чём эта книга: пролог, 27 глав монолога и эпилог</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="prologo.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="personazhi.html">Герои и места</a>
+        <a class="btn" href="o-knige.html">О книге</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+    <svg class="dehesa" viewBox="0 0 400 260" role="img" aria-label="Ночная комната бдения: лунное окно, книжный шкаф, свеча и гроб">
+  <g class="glass">
+    <rect x="236" y="24" width="150" height="96" rx="4"/>
+  </g>
+  <g class="stone" opacity=".7">
+    <path d="M311 24 v96 M236 72 h150" fill="none" stroke-width="3"/>
+  </g>
+  <circle class="sun" cx="334" cy="52" r="18" stroke="currentColor" stroke-width="1.5"/>
+  <g class="stone">
+    <circle cx="262" cy="42" r="2.2"/>
+    <circle cx="284" cy="86" r="2"/>
+    <circle cx="252" cy="66" r="1.8"/>
+    <circle cx="276" cy="104" r="1.6"/>
+  </g>
+  <g class="oak">
+    <rect x="36" y="60" width="88" height="112" rx="3"/>
+    <path d="M44 92 h72 M44 124 h72 M44 156 h72" fill="none" stroke="currentColor" stroke-width="3" opacity=".5"/>
+    <rect x="50" y="70" width="16" height="20"/>
+    <rect x="72" y="102" width="20" height="18"/>
+    <rect x="52" y="132" width="14" height="20"/>
+    <rect x="96" y="160" width="18" height="10"/>
+  </g>
+  <path class="tw1" d="M0 172 C60 164 150 168 240 170 S340 160 400 164 V260 H0Z"/>
+  <path class="tw2" d="M0 214 C70 202 160 208 250 210 S350 200 400 206 V260 H0Z"/>
+  <g class="glass">
+    <rect x="140" y="196" width="150" height="26" rx="10"/>
+    <rect x="152" y="222" width="10" height="20"/>
+    <rect x="266" y="222" width="10" height="20"/>
+  </g>
+  <path class="tw1" d="M143 200 q72 -14 144 0 v16 q-72 -12 -144 0 Z"/>
+  <g class="stone">
+    <circle cx="215" cy="207" r="3"/>
+    <path d="M215 210 v14" fill="none" stroke-width="2.4" stroke="currentColor"/>
+  </g>
+  <g class="glass">
+    <rect x="332" y="182" width="12" height="42" rx="3"/>
+    <rect x="330" y="224" width="16" height="6" rx="2"/>
+  </g>
+  <path class="sun" d="M338 168 q6 -14 0 -22 q-6 8 0 22 Z"/>
+</svg>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <h2>Оглавление (9 страниц чтения)</h2>
+      <div class="chips" role="group" aria-label="Фильтр оглавления">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button>
+        <button type="button" class="chip" data-filter="caps" aria-pressed="false">Голоса ночи</button>
+        <button type="button" class="chip" data-filter="fin" aria-pressed="false">Утро</button>
+      </div>
+    </div>
+    <section class="toc-group" data-group="caps"><h3>Ночь бдения (с десяти вечера до рассвета)</h3><ol><li><a href="prologo.html"><span class="t">Пролог. Ночь прощания: гости разошлись, и вдова остаётся с гробом</span><span class="s">Весенний вечер 1966 года: поминки в доме, молитвы, знакомые лица — и пять часов, оставшихся до выноса тела.</span><span class="k">страница ночи</span></a></li><li><a href="voz-01.html"><span class="t">Голос I. Энкарна и служанки: ревность как первый упрёк</span><span class="s">«Тебе повезло со мной»: Кармен начинает с подозрений в измене и обид на прислугу.</span><span class="k">страница ночи</span></a></li><li><a href="voz-02.html"><span class="t">Голос II. Шестисотый и серебро: счёт, предъявленный мёртвому</span><span class="s">Ни «SEAT 600», ни серебряных приборов, ни приличного заработка: быт, поданный как приговор.</span><span class="k">страница ночи</span></a></li><li><a href="voz-03.html"><span class="t">Голос III. Стихи и собеседники: тертулии, которые срывала вдова</span><span class="s">Кому были посвящены стихи Марио? Кто эти «бунтари» в гостиной? И почему сын — тоже бунтарь?</span><span class="k">страница ночи</span></a></li><li><a href="voz-04.html"><span class="t">Голос IV. Две семьи: художники, ростовщик и «кинозвезда» в гробу</span><span class="s">Муж никогда не был ласков — и вообще его семья «не пара» её семье: чёрная бухгалтерия происхождения.</span><span class="k">страница ночи</span></a></li><li><a href="voz-05.html"><span class="t">Голос V. Вера и «две Испании»: атеист в доме, где чтят приличия</span><span class="s">Религиозные и политические расхождения супругов — и лучший друг Марио Мойяно, который всё понимал.</span><span class="k">страница ночи</span></a></li><li><a href="voz-06.html"><span class="t">Голос VI. Дети и дом: пять звеньев, один траур без свечи</span><span class="s">Пятеро детей, из которых старший отказался носить траур, — и дом, где всего не купили.</span><span class="k">страница ночи</span></a></li><li><a href="confesion.html"><span class="t">Исповедь. Пако и просьба о прощении: «сердце обманчиво»</span><span class="s">Ночь тает: упрёки кончаются, и вдова просит у мёртвого прощения — и клянётся, что «между ними ничего не было».</span><span class="k">страница ночи</span></a></li></ol></section>
+<section class="toc-group" data-group="fin"><h3>Утро выноса тела</h3><ol><li><a href="final.html"><span class="t">Эпилог. Десять утра: вынос тела и диалог глухих</span><span class="s">Рассвет зеркалит вечер: те же лица, те же фразы — и вопрос, стала ли Кармен другой.</span><span class="k">эпилог романа</span></a></li></ol></section>
+    <p class="note-about">Каждая из 27 глав монолога в оригинале открывается стихом из Библии, подчёркнутым когда-то рукой Марио: с этих стихов Кармен начинает каждую тему. Здесь ночь делится редакционно на пролог, шесть «голосов», исповедь и эпилог; каждая страница — пересказ блока монолога с ключевой сценой и списком действующих лиц.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p>«Пять часов с Марио» (Cinco horas con Mario) — Мигель Делибес, 1966. Многостраничное издание-путеводитель по роману: пролог, ночной монолог и эпилог с подробными аннотациями по справочным разборам испанского оригинала.</p>
+  <p>Роман охраняется авторским правом, поэтому страницы содержат пересказ и ключевые сцены, а не текст оригинала; деление ночи на «голоса» — редакционное (в оригинале монолог состоит из 27 глав). Темы оформления, размер шрифта и закладки сохраняются в вашем браузере и работают автономно. Навигация: <a href="index.html">оглавление</a>, <a href="prologo.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>, <a href="o-knige.html">о книге</a>.</p>
+</footer><script src="assets/app.js"></script>
+</body>
+</html>
