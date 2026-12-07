@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Регентша — Леопольдо Алас (Кларин) — многостраничная HTML-книга</title>
+<script>(function(){try{var t=localStorage.getItem('regenta:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('regenta:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Регентша</a>
+  <nav class="links" aria-label="Разделы">
+    <a href="index.html">Оглавление</a> <a href="glava-01.html">Читать с начала</a> <a href="geroi.html">Герои и места</a> <a href="o-knige.html">О книге</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Меньше">А−</button>
+      <button type="button" id="fs-up" aria-label="Больше">А+</button>
+    </div>
+  </div>
+</header>
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Леопольдо Алас (Кларин)</p>
+      <h1>Регентша</h1>
+      <p class="lead">Многостраничное HTML-издание: роман-каталог провинциального города Ветусти в тридцати главах двух томов — 30 страниц чтения с лентой прогресса, закладками, цитатами по испанскому оригиналу и тремя темами оформления. Работает автономно в любом браузере.</p>
+      <blockquote class="epi">
+        <p>Ни матери, ни детей — вот что называется покинутость…</p>
+        <footer>Ана Озорес о себе · глава III</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="glava-01.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="geroi.html">Герои и места</a>
+        <a class="btn" href="o-knige.html">О книге</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+    <svg class="cath" viewBox="0 0 400 260" role="img" aria-label="Силуэт готического собора с башнями">
+  <circle class="sun" cx="304" cy="70" r="26"/>
+  <path class="tw2" d="M0 214 C50 206 90 210 130 214 S260 200 340 208 L400 206 V260 H0Z"/>
+  <g class="tw1">
+    <rect x="196" y="120" width="88" height="94"/>
+    <path d="M196 120 L240 58 L284 120 Z"/>
+    <rect x="204" y="132" width="16" height="34"/><rect x="260" y="132" width="16" height="34"/>
+    <path d="M204 190 Q212 168 220 190 Z"/><path d="M260 190 Q268 168 276 190 Z"/>
+  </g>
+  <g class="tw2">
+    <rect x="96" y="150" width="62" height="64"/>
+    <path d="M96 150 L127 106 L158 150 Z"/>
+    <rect x="104" y="162" width="12" height="26"/><rect x="138" y="162" width="12" height="26"/>
+  </g>
+  <g class="tw2">
+    <rect x="304" y="162" width="62" height="52"/>
+    <path d="M304 162 L335 122 L366 162 Z"/>
+    <rect x="312" y="172" width="12" height="22"/><rect x="346" y="172" width="12" height="22"/>
+  </g>
+  <g class="stone">
+    <circle cx="240" cy="140" r="17"/>
+    <g fill="var(--surface)" stroke="none">
+      <path d="M240 123 V157 M223 140 H257 M228 128 L252 152 M252 128 L228 152" stroke="var(--bg)" stroke-width="2.4" fill="none"/>
+    </g>
+    <path d="M196 214 V236 H284 V214" />
+  </g>
+</svg>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <h2>Оглавление (30 страниц чтения)</h2>
+      <div class="chips" role="group" aria-label="Фильтр оглавления">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button>
+        <button type="button" class="chip" data-filter="vol1" aria-pressed="false">Том первый</button>
+        <button type="button" class="chip" data-filter="vol2" aria-pressed="false">Том второй</button>
+      </div>
+    </div>
+    <section class="toc-group" data-group="vol1"><h3>Том первый · три дня (главы I–XV)</h3><ol><li><a href="glava-01.html"><span class="t">Глава I. Фермин де Пас обозревает Ветусту с башни собора</span><span class="s">Город дремлет после сиесты, а Магистр глядит на него с высоты, как на свою добычу.</span></a></li><li><a href="glava-02.html"><span class="t">Глава II. Смена духовника: интриги в ризнице собора</span><span class="s">Каноники судачат, как жемчужина исповедален — сама Регента — ушла от старого Рипамилана к Магистру.</span></a></li><li><a href="glava-03.html"><span class="t">Глава III. Ночь Аны: воспоминания о лодке Треболя</span><span class="s">После первого разговора с духовником Ана не спит: колыбельная, клевета и пустота рядом с мужем.</span></a></li><li><a href="glava-04.html"><span class="t">Глава IV. Род Озорес: детство Аны и «Исповедь» Августина</span><span class="s">Отец-вольнодумец, тётки-святошки, гувернантка-лицемерка — и чудо встречи с святым Августином.</span></a></li><li><a href="glava-05.html"><span class="t">Глава V. Тётки-опекунши и брак с доном Втором</span><span class="s">Осиротевшую красавицу «откармливают» для выгодной партии — и выдают за честного чиновника без любви.</span></a></li><li><a href="glava-06.html"><span class="t">Глава VI. Казино Ветусти: трилла, читальня и пересуды</span><span class="s">Сатирическая панорама клуба: карточные жертвы, поэт-самоучка, вор-«библиофил» и сплетни о Регенте.</span></a></li><li><a href="glava-07.html"><span class="t">Глава VII. Месия начинает осаду: два года молчаливого культа</span><span class="s">Дон Жуан Ветусти признаётся другу: два года он молча поклоняется Регенте и готовит «нейтральную территорию».</span></a></li><li><a href="glava-08.html"><span class="t">Глава VIII. Кухня Вегальянов: сплетни о Регенте и Магистре</span><span class="s">«Жёлтый салон» маркизы, кухонная комедия и донесение Визитасьон: «Она влюблена, сомневаться не приходится!»</span></a></li><li><a href="glava-09.html"><span class="t">Глава IX. Прогулка к фонтану Мари-Пепа после первой исповеди</span><span class="s">Час исповеди — и Ана, не заходя домой, зовёт Петру гулять по лугам: душа просит новой жизни.</span></a></li><li><a href="glava-10.html"><span class="t">Глава X. Одинокая ночь Аны: капкан, луна и оклик Месии</span><span class="s">Все уехали в театр; Ана осталась одна — и в тёмном кабинете её держит настоящий капкан.</span></a></li><li><a href="glava-11.html"><span class="t">Глава XI. Утро Магистра: письмо Аны и укор матери</span><span class="s">Магистр не может дописать проповедь: в ушах звучит голос Аны из исповедальни.</span></a></li><li><a href="glava-12.html"><span class="t">Глава XII. Триумфальное шествие Магистра по домам Ветусти</span><span class="s">Умирающая монахиня, святой епископ, позорный священник: Магистр вершит чужие судьбы — и собирает пожертвования.</span></a></li><li><a href="glava-13.html"><span class="t">Глава XIII. Обед у Вегальянов: Магистр поднимает качели и сердца</span><span class="s">Именины Пако: качели с Обдулией застряли в воздухе — и Магистр легко опускает их на землю.</span></a></li><li><a href="glava-14.html"><span class="t">Глава XIV. Ревность Магистра: ночная слежка у дома Вегальянов</span><span class="s">Оставленный на Эсполоне Магистр слышит насмешки, а ночью бежит за каретами — и видит поцелуй на балконе.</span></a></li><li><a href="glava-15.html"><span class="t">Глава XV. История дони Паулы и ночной крик Баринаги</span><span class="s">Мать бранит сына за обед у маркизов; под окнами разорённый Баринага кричит: «Воры!»</span></a></li></ol></section>
+<section class="toc-group" data-group="vol2"><h3>Том второй · три года (главы XVI–XXX)</h3><ol><li><a href="glava-16.html"><span class="t">Глава XVI. Канун Дня всех святых: Тенорио и всадник под балконом</span><span class="s">Колокольный звон, тоска — и Альваро Месия на белом коне под балконом Регенты.</span></a></li><li><a href="glava-17.html"><span class="t">Глава XVII. Магистр в беседке: тайная дружба вне храма</span><span class="s">Он знает про театр и про ложь о мигрени — и предлагает «благочестивую дружбу» вне исповедальни.</span></a></li><li><a href="glava-18.html"><span class="t">Глава XVIII. Ревность Магистра: подзорная труба и визит к Петрониле</span><span class="s">Осенние ливни; с башни собора ревнивый Магистр видит, как Ана и Месия скрываются за деревьями.</span></a></li><li><a href="glava-19.html"><span class="t">Глава XIX. Болезнь Аны, ад в снах и пробуждение Терезы</span><span class="s">Март: Ана в жару и бреду; рядом с лекарством на столике — том св. Терезы.</span></a></li><li><a href="glava-20.html"><span class="t">Глава XX. Атеист Гимаран, жертва Баринага и банкет заговора</span><span class="s">Единственный атеист Ветусти и разорённый лавочник: в Казино зреет заговор против Магистра.</span></a></li><li><a href="glava-21.html"><span class="t">Глава XXI. Письмо Аны: Магистру — «любимый старший брат»</span><span class="s">На излечении Ана читает св. Терезу и пишет Магистру письмо на три листа.</span></a></li><li><a href="glava-22.html"><span class="t">Глава XXII. Смерть дона Сантоса и гражданские похороны</span><span class="s">Лавочник умирает без таинств; под дождём гражданские похороны превращаются в антиклерикальную манифестацию.</span></a></li><li><a href="glava-23.html"><span class="t">Глава XXIII. Месса петуха: ревность Магистра и клятва Аны</span><span class="s">Орган поёт шансонетки, Магистр видит Ану рядом с Месией — и получает клятву «до последнего вздоха».</span></a></li><li><a href="glava-24.html"><span class="t">Глава XXIV. Карнавальный бал в Казино и обморок Регенты</span><span class="s">Вопреки воле духовника Ана едет на бал — и падает без чувств в объятиях Месии.</span></a></li><li><a href="glava-25.html"><span class="t">Глава XXV. Разрыв с духовником и обет покаяния</span><span class="s">«Под рясой скрывается мужчина!» — Ана рвёт с Магистром, но готовит себе мученический обет.</span></a></li><li><a href="glava-26.html"><span class="t">Глава XXVI. Обращение атеиста и босая процессия Регенты</span><span class="s">Атеист умирает в лоне церкви — и Магистр триумфален; но главная сенсация: Регента идёт за гробом Христовым босой.</span></a></li><li><a href="glava-27.html"><span class="t">Глава XXVII. Ромерия в Виверо, гроза и купленная шпионка</span><span class="s">Май догорает в имении маркизов: супруги цитируют Фрая Луиса, а Магистр покупает душу Петры.</span></a></li><li><a href="glava-28.html"><span class="t">Глава XXVIII. Признание Месии под грозой и тайные ночи</span><span class="s">Молнии на галерее Виверо: «Сегодня последний день сезона» — и открытый балкон в ноябрьскую ночь.</span></a></li><li><a href="glava-29.html"><span class="t">Глава XXIX. Петра продаёт тайну: измена раскрыта мужу</span><span class="s">В Рождество Месия ест индейку у Кинтанаров — а Петра переводит будильник мужа на час раньше.</span></a></li><li><a href="glava-30.html"><span class="t">Глава XXX. Дуэль на пистолетах и финал у лампы в часовне</span><span class="s">Двадцать пять шагов у стен Виверо; а в закрытой часовне под лампой — упавшая без чувств Регента.</span></a></li></ol></section>
+    <p class="note-about">Каждая страница — глава романа: редакционное заглавие, аннотация-пересказ событий и цитата из испанского оригинала. Том первый (главы I–XV) охватывает три дня, том второй (главы XVI–XXX) — три года.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p>«Регентша» (La Regenta) — Леопольдо Алас «Кларин», 1884–1885. Многостраничное издание-путеводитель по роману: 30 глав с подробными аннотациями, составленными по испанскому оригиналу (текст романа в общественном достоянии).</p>
+  <p>Темы оформления, размер шрифта и закладки сохраняются в вашем браузере и работают автономно. Навигация: <a href="index.html">оглавление</a>, <a href="glava-01.html">начало чтения</a>, <a href="geroi.html">герои и места</a>, <a href="o-knige.html">о книге</a>.</p>
+</footer><script src="assets/app.js"></script>
+</body>
+</html>
