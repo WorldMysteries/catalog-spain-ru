@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Назидательные новеллы — Мигель де Сервантес — многостраничная HTML-книга</title>
+<script>(function(){try{var t=localStorage.getItem('novellas:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('novellas:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Назидательные новеллы</a>
+  <nav class="links" aria-label="Разделы">
+    <a href="index.html">Оглавление</a> <a href="prologo.html">Читать с начала</a> <a href="personazhi.html">Герои и места</a> <a href="o-knige.html">О книге</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Меньше">А−</button>
+      <button type="button" id="fs-up" aria-label="Больше">А+</button>
+    </div>
+  </div>
+</header>
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Мигель де Сервантес</p>
+      <h1>Назидательные новеллы</h1>
+      <p class="lead">Многостраничное HTML-издание сборника 1613 года: двенадцать новелл — от «Цыганочки» до «Беседы двух собак» — с прологом и послесловием. 14 страниц чтения, словарь героев и мест, лента прогресса, закладки и три темы оформления. Работает автономно в любом браузере.</p>
+      <blockquote class="epi">
+        <p>Я первый, кто стал писать новеллы на кастильском языке: мои — собственные, не подражанные и не украденные.</p>
+        <footer>из пролога · Мадрид, типография Хуана де ла Куэсты, 1613</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="prologo.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="personazhi.html">Герои и места</a>
+        <a class="btn" href="o-knige.html">О книге</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+    <svg class="dehesa" viewBox="0 0 400 260" role="img" aria-label="Кастильская площадь: арки, солнце, две собаки и монета">
+  <circle class="sun" cx="330" cy="52" r="20"/>
+  <g class="stone">
+    <path d="M92 60 q13 -11 26 0 q-13 -4 -26 0 Z"/>
+    <path d="M148 42 q11 -9 22 0 q-11 -3 -22 0 Z"/>
+  </g>
+  <path class="oak" d="M0 96 C60 90 340 90 400 96 V104 H0Z"/>
+  <path class="tw2" d="M0 104 C60 98 340 98 400 104 V178 H0Z"/>
+  <g class="stone">
+    <path d="M62 178 V138 a21 26 0 0 1 42 0 V178 Z"/>
+    <path d="M172 178 V138 a21 26 0 0 1 42 0 V178 Z"/>
+    <path d="M282 178 V138 a21 26 0 0 1 42 0 V178 Z"/>
+  </g>
+  <path class="glass" d="M0 178 C80 172 320 172 400 178 V260 H0Z"/>
+  <g class="stone">
+    <ellipse cx="96" cy="232" rx="17" ry="9"/>
+    <circle cx="113" cy="214" r="7"/>
+    <path d="M117 208 l7 -7 l-2 10 Z"/>
+    <path d="M80 236 q-11 -4 -13 -15" fill="none" stroke-width="3" stroke="currentColor"/>
+    <ellipse cx="206" cy="236" rx="18" ry="10"/>
+    <circle cx="224" cy="217" r="8"/>
+    <path d="M228 210 l8 -8 l-3 11 Z"/>
+    <path d="M189 240 q-12 -5 -14 -16" fill="none" stroke-width="3" stroke="currentColor"/>
+  </g>
+  <circle class="sun" cx="292" cy="206" r="10"/>
+  <circle cx="292" cy="206" r="5" fill="none" stroke-width="2" stroke="currentColor" opacity=".55" class="sun"/>
+</svg>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <h2>Оглавление (14 страниц чтения)</h2>
+      <div class="chips" role="group" aria-label="Фильтр оглавления">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button>
+        <button type="button" class="chip" data-filter="front" aria-pressed="false">Пролог и послесловие</button>
+        <button type="button" class="chip" data-filter="nov" aria-pressed="false">Двенадцать новелл</button>
+      </div>
+    </div>
+    <section class="toc-group" data-group="front"><h3>Обрамление издания</h3><ol><li><a href="prologo.html"><span class="t">Пролог. Первый в жанре: автопортрет и обещание «учить, развлекая»</span><span class="s">Сервантес заявляет первенство на кастильском языке и рисует себя: шесть зубов, орлиный нос, левая рука, оставшаяся под Лепанто.</span><span class="k">обрамление издания</span></a></li></ol></section>
+<section class="toc-group" data-group="nov"><h3>Двенадцать новелл (в порядке издания 1613 года)</h3><ol><li><a href="gitanilla.html"><span class="t">Новелла 1. «Цыганочка»: Мадрид</span><span class="s">Прекиоса — умница и песня цыганского табора; ради неё дворянин уходит жить с цыганами, а финал возвращает ей дворянскую кровь.</span><span class="k">новелла сборника</span></a></li><li><a href="amante.html"><span class="t">Новелла 2. «Великодушный поклонник»: Трапани и Кипр</span><span class="s">Сицилиец Рикардо и Констанса в плену у короля Феца; любовь дочери короля и готовность отдать всё дают герою его имя.</span><span class="k">новелла сборника</span></a></li><li><a href="rinconete.html"><span class="t">Новелла 3. «Ринконете и Кортадильо»: Севилья</span><span class="s">Два юных плута попадают в «академию воров» Мониподио — корпорацию с уставом, казной и штрафом за божбу.</span><span class="k">новелла сборника</span></a></li><li><a href="espanola.html"><span class="t">Новелла 4. «Испанка-англичанка»: Лондон</span><span class="s">Семилетнюю Исабелу увозят английские корсары из Кадиса; она вырастает в Лондоне, и сама королева Елизавета становится её покровительницей.</span><span class="k">новелла сборника</span></a></li><li><a href="vidriera.html"><span class="t">Новелла 5. «Лицензиат Видриера»: Саламанка</span><span class="s">Томас Родаха выпивает чужое приворотное зелье — и уверяется, что он стеклянный: так у него появляется дар говорить правду безнаказанно.</span><span class="k">новелла сборника</span></a></li><li><a href="fuerza.html"><span class="t">Новелла 6. «Сила крови»: Толедо</span><span class="s">Леокадия, обесчещенная Родольфо, хранит тайну семь лет — пока её сын не попадает раненым в дом невольного отца.</span><span class="k">новелла сборника</span></a></li><li><a href="celoso.html"><span class="t">Новелла 7. «Ревнивый эстремадурец»: дом-клетка</span><span class="s">Разбогатевший в Индиях старик строит для юной жены дом с одной дверью и одним ключом — и всё равно проигрывает.</span><span class="k">новелла сборника</span></a></li><li><a href="fregona.html"><span class="t">Новелла 8. «Славная судомойка»: Толедо</span><span class="s">Два знатных юноши из Бургоса бегут из дома; в Толедо один становится водовозом, второй — конюхом, а Констанса моет посуду и является славой всей Испании.</span><span class="k">новелла сборника</span></a></li><li><a href="dos-doncellas.html"><span class="t">Новелла 9. «Две девицы»: от венты до Барселоны</span><span class="s">Брошенная жена в мужском платье встречает в пути вторую брошенную — тоже в мужском платье; обе ищут одного мужчину.</span><span class="k">новелла сборника</span></a></li><li><a href="cornelia.html"><span class="t">Новелла 10. «Сеньора Корнелия»: Болонья</span><span class="s">Двум испанским студентам в ночном Болонье по ошибке вручают новорождённого — так они оказываются в тайне герцога Феррары.</span><span class="k">новелла сборника</span></a></li><li><a href="casamiento.html"><span class="t">Новелла 11. «Обманная свадьба»: Вальядолид</span><span class="s">Альферес Кампусано рассказывает другу историю брака, обманутого с обеих сторон, — и вручает рукопись, которую, по его словам, написал во сне.</span><span class="k">новелла сборника</span></a></li><li><a href="coloquio.html"><span class="t">Новелла 12. «Беседа двух собак»: ночь в больнице Воскресения</span><span class="s">Сипион и Берганса, псы вальядолидской больницы, заговорили по-человечески: Берганса вспоминает отары, бойню, цыган и ведьму.</span><span class="k">новелла сборника</span></a></li></ol></section>
+<section class="toc-group" data-group="front"><h3>Обрамление издания: послесловие</h3><ol><li><a href="epilogo.html"><span class="t">Послесловие. Судьба книги: две версии, цензура и первая критика</span><span class="s">Авельянеда называет новеллы «более сатирическими, чем назидательными» — и Сервантес соглашается, отстаивая качество.</span><span class="k">обрамление издания</span></a></li></ol></section>
+    <p class="note-about">Порядок страниц соответствует изданию 1613 года; каждая страница — подробный пересказ новеллы с ключевой сценой и списком действующих лиц, составленный по справочным разборам.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p>«Назидательные новеллы» (Novelas ejemplares) — Мигель де Сервантес, Мадрид, 1613. Многостраничное издание-путеводитель по сборнику: пролог, двенадцать новелл и послесловие с подробными аннотациями.</p>
+  <p>Тексты новелл находятся в общественном достоянии, но страницы этого издания содержат редакционный пересказ и ключевые сцены, а не текст оригинала; порядок страниц соответствует изданию 1613 года. Темы оформления, размер шрифта и закладки сохраняются в вашем браузере и работают автономно. Навигация: <a href="index.html">оглавление</a>, <a href="prologo.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>, <a href="o-knige.html">о книге</a>.</p>
+</footer><script src="assets/app.js"></script>
+</body>
+</html>
