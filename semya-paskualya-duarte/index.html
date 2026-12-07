@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Семья Паскуаля Дуарте — Камило Хосе Села — многостраничная HTML-книга</title>
+<script>(function(){try{var t=localStorage.getItem('pascual:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('pascual:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Паскуаль Дуарте</a>
+  <nav class="links" aria-label="Разделы">
+    <a href="index.html">Оглавление</a> <a href="doc-nota.html">Читать с начала</a> <a href="personazhi.html">Герои и места</a> <a href="o-knige.html">О книге</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Меньше">А−</button>
+      <button type="button" id="fs-up" aria-label="Больше">А+</button>
+    </div>
+  </div>
+</header>
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Камило Хосе Села</p>
+      <h1>Семья Паскуаля Дуарте</h1>
+      <p class="lead">Многостраничное HTML-издание: исповедь приговорённого, записанная им в тюрьме Бадахоса, — девятнадцать глав, обрамлённые шестью документами. 26 страниц чтения с лентой прогресса, закладками, ключевыми сценами и тремя темами оформления. Работает автономно в любом браузере.</p>
+      <blockquote class="epi">
+        <p>Я не злой человек, хотя причин для этого у меня хватало…</p>
+        <footer>первая строка исповеди Паскуаля Дуарте</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="doc-nota.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="personazhi.html">Герои и места</a>
+        <a class="btn" href="o-knige.html">О книге</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+    <svg class="dehesa" viewBox="0 0 400 260" role="img" aria-label="Пейзаж Эстремадуры: солнце, дубы деэсы и дорога">
+  <circle class="sun" cx="318" cy="62" r="24"/>
+  <path class="tw1" d="M0 188 C60 170 120 178 190 186 S320 168 400 176 V260 H0Z"/>
+  <path class="tw2" d="M0 222 C80 204 150 214 230 220 S340 204 400 210 V260 H0Z"/>
+  <g class="stone">
+    <rect x="84" y="176" width="7" height="26" rx="2"/>
+    <rect x="240" y="192" width="6" height="20" rx="2"/>
+    <rect x="330" y="182" width="7" height="24" rx="2"/>
+  </g>
+  <g class="oak">
+    <circle cx="87" cy="164" r="26"/><circle cx="112" cy="172" r="18"/>
+    <circle cx="243" cy="182" r="20"/><circle cx="262" cy="188" r="14"/>
+    <circle cx="334" cy="172" r="23"/><circle cx="354" cy="180" r="15"/>
+  </g>
+  <g class="glass">
+    <path d="M150 246 L158 232 L166 246 Z"/>
+    <path d="M196 252 L204 240 L212 252 Z"/>
+    <path d="M248 250 L256 238 L264 250 Z"/>
+  </g>
+  <g class="stone" opacity=".8">
+    <path d="M118 92 q6 -7 12 0" fill="none" stroke-width="2.4" stroke="currentColor"/>
+    <path d="M148 104 q6 -7 12 0" fill="none" stroke-width="2" stroke="currentColor"/>
+    <path d="M92 108 q5 -6 10 0" fill="none" stroke-width="2" stroke="currentColor"/>
+  </g>
+</svg>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <h2>Оглавление (26 страниц чтения)</h2>
+      <div class="chips" role="group" aria-label="Фильтр оглавления">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button>
+        <button type="button" class="chip" data-filter="docs" aria-pressed="false">Документы</button>
+        <button type="button" class="chip" data-filter="caps" aria-pressed="false">Главы</button>
+      </div>
+    </div>
+    <section class="toc-group" data-group="docs"><h3>Обрамление исповеди (документы)</h3><ol><li><a href="doc-nota.html"><span class="t">Документ. Записка переписчика: рукопись из аптеки Альмендралехо</span><span class="s">Найденные в чужой аптеке страницы убийцы — «образец поведения, но для того, чтобы от него бежать».</span><span class="k">документ рамки</span></a></li><li><a href="doc-carta.html"><span class="t">Документ. Письмо об отправке рукописи: исповедь из тюрьмы Бадахоса</span><span class="s">15 февраля 1937 года приговорённый шлёт в Мериду свою исповедь — и не просит помилования.</span><span class="k">документ рамки</span></a></li><li><a href="doc-testamento.html"><span class="t">Документ. Пункт завещания: пакет с именем Паскуаля предать огню</span><span class="s">Завещание велит сжечь записки, но оставляет Провидению восемнадцать месяцев на их спасение.</span><span class="k">документ рамки</span></a></li><li><a href="doc-dedicatoria.html"><span class="t">Документ. Посвящение Паскуаля: книга — памяти его жертвы</span><span class="s">Убийца посвящает записки дону Хесусу, графу де Торремехия, — человеку, которого сам убил.</span><span class="k">документ рамки</span></a></li></ol></section>
+<section class="toc-group" data-group="caps"><h3>Исповедь Паскуаля (главы I–XIX)</h3><ol><li><a href="capitulo-01.html"><span class="t">Глава I. Родная деревня, дом с больным колодцем и убийство собаки</span><span class="s">Одним приказана дорога цветов, другим — чертополоха; Паскуаль стреляет в свою собаку без причины.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-02.html"><span class="t">Глава II. Отец-контрабандист, богохульница-мать и рождение Росарио</span><span class="s">Португалец с опущенными усами и худая мать в вечном трауре: детство — климат побоев и вина.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-03.html"><span class="t">Глава III. Росарио уходит в порок и Эстирао насмехается над Паскуалем</span><span class="s">Сестра обирает дом и уходит к женщинам лёгкого поведения; её любовник объявляет Паскуаля не мужчиной.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-04.html"><span class="t">Глава IV. Смерть отца от бешенства и рождение брата-идиота</span><span class="s">Отец умирает запертым в кладовой с бешенством; новорождённый Марио не ходит и не говорит.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-05.html"><span class="t">Глава V. Марио тонет в чане с маслом и начинается любовь к Лоле</span><span class="s">Мать не плачет над утонувшим сыном; на свежей могиле брата насилие Паскуаля впервые оборачивается любовью.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-06.html"><span class="t">Глава VI. Интерлюдия в камере: бабочка, мышь и тень брата</span><span class="s">Перерыв в исповеди: у окна камеры — свобода бабочки и мыши, а на тропинке — босой мальчик, как брат Марио.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-07.html"><span class="t">Глава VII. Беременность Лолы и уговор о свадьбе</span><span class="s">В день святого Карлоса Лола признаётся, что ждёт ребёнка, — и Паскуаль тотчас ведёт дело к венчанию.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-08.html"><span class="t">Глава VIII. Свадьба 12 декабря, три дня в Мериде и первая кровь</span><span class="s">Самые счастливые дни жизни — и свадебная попойка, кончившаяся тремя ножевыми ударами.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-09.html"><span class="t">Глава IX. Ночная дорога мимо кладбища и расправа над кобылой</span><span class="s">Выкидыш Лолы после падения с кобылы — и около двадцати ножевых ран в тёмной конюшне.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-10.html"><span class="t">Глава X. Рождение Паскуалито и «дурной воздух»</span><span class="s">Год оцепенения, долгожданный сын, нежность — и в одиннадцать месяцев «предательский дурной воздух» уносит ребёнка.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-11.html"><span class="t">Глава XI. Три женщины и траурная литания по младенцу</span><span class="s">Жена, мать и сестра день за днём твердят об умершем «ангелочке», и дом наполняется тихим ужасом.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-12.html"><span class="t">Глава XII. Проклятия матери, ночь с бритвой и решение бежать</span><span class="s">Ночью с раскрытой бритвой над спящим врагом Паскуаль выбирает не убийство, а бегство из деревни.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-13.html"><span class="t">Глава XIII. Месяц молчания и первая в жизни исповедь</span><span class="s">Исповедь обрывается на месяц: капеллан Сантьяго Луренья целует Паскуаля в лоб и отпускает ему грехи.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-14.html"><span class="t">Глава XIV. Бегство: Мадрид, Ла-Корунья и несбыточная Америка</span><span class="s">Полгода пути и полтора года в порту: деньги на пароход в Америку оказываются иллюзией.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-15.html"><span class="t">Глава XV. Возвращение, беременность Лолы и её смерть</span><span class="s">Беременная Лола вымаливает прощение, называет имя — Эстирао — и умирает, не договорив.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-16.html"><span class="t">Глава XVI. Возмездие: гибель Эстирао у обочины</span><span class="s">«Гнездо скорпионов» в груди: Паскуаль выслеживает соблазнителя и давит его, выслушав лишь дерзкую угрозу.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-17.html"><span class="t">Глава XVII. Досрочное освобождение из Чинчильи и пустота свободы</span><span class="s">Примерное поведение сокращает двадцать восемь лет каторги — и Паскуаль жалеет, что вышел на волю.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-18.html"><span class="t">Глава XVIII. Эсперанса: тихая свадьба и первое взаимное чувство</span><span class="s">Росарио сватает брату набожную Эсперансу — единственная светлая пауза между двумя преступлениями.</span><span class="k">глава исповеди</span></a></li><li><a href="capitulo-19.html"><span class="t">Глава XIX. Пятница 10 февраля 1922 года: нож в горло матери</span><span class="s">Два месяца он точит нож и назначает день; ночью мать пятнадцать раз выскальзывает из его рук — и зубами вырывает ему сосок.</span><span class="k">глава исповеди</span></a></li></ol></section>
+<section class="toc-group" data-group="docs"><h3>Финальные документы</h3><ol><li><a href="doc-nota2.html"><span class="t">Документ. Вторая записка переписчика: пропавшие годы и убийство графа</span><span class="s">Аптека перевернута в поисках страниц; известно лишь одно: во время «пятнадцати дней революции» Паскуаль убил графа.</span><span class="k">документ рамки</span></a></li><li><a href="doc-capellan.html"><span class="t">Документ. Письмо капеллана: подготовка к смерти, почти святая</span><span class="s">Магасела, 9 января 1942 года: «гиена» оказалась кротким агнцем, но в последний миг дрогнул.</span><span class="k">документ рамки</span></a></li><li><a href="doc-guardia.html"><span class="t">Документ. Письмо жандарма: посты по датам убийств и казнь на гарроте</span><span class="s">Ла-Весилья, 12 января 1942 года: голодал по понедельникам за мать, по вторникам за графа — а у эшафота кричал, что не хочет умирать.</span><span class="k">документ рамки</span></a></li></ol></section>
+    <p class="note-about">Каждая страница — глава исповеди или документ рамки: редакционное заглавие, аннотация-пересказ и ключевая сцена. Исповедь охватывает жизнь рассказчика от деревни в Бадахосе до ночи 10 февраля 1922 года; документы объясняют, как записки попали в печать и чем кончилась их история.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p>«Семья Паскуаля Дуарте» (La familia de Pascual Duarte) — Камило Хосе Села, 1942. Многостраничное издание-путеводитель по роману: исповедь приговорённого в девятнадцати главах, обрамлённая шестью документами, с подробными аннотациями по испанскому оригиналу.</p>
+  <p>Роман охраняется авторским правом, поэтому страницы содержат пересказ и ключевые сцены, а не текст оригинала. Темы оформления, размер шрифта и закладки сохраняются в вашем браузере и работают автономно. Навигация: <a href="index.html">оглавление</a>, <a href="doc-nota.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>, <a href="o-knige.html">о книге</a>.</p>
+</footer><script src="assets/app.js"></script>
+</body>
+</html>
