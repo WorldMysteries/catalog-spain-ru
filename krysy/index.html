@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Крысы — Мигель Делибес — многостраничная HTML-книга</title>
+<script>(function(){try{var t=localStorage.getItem('ratas:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('ratas:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Крысы</a>
+  <nav class="links" aria-label="Разделы">
+    <a href="index.html">Оглавление</a> <a href="cap-01.html">Читать с начала</a> <a href="personazhi.html">Герои и места</a> <a href="o-knige.html">О книге</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Солома</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Меньше">А−</button>
+      <button type="button" id="fs-up" aria-label="Больше">А+</button>
+    </div>
+  </div>
+</header>
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Мигель Делибес</p>
+      <h1>Крысы</h1>
+      <p class="lead">Многостраничное HTML-издание романа о вымирающей кастильской деревне: крысолов и его сын живут на краю голода, а деревня спорит, дар или дьявол — мудрость мальчика. 8 страниц чтения, словарь героев и мест, лента прогресса, закладки и три темы оформления. Работает автономно в любом браузере.</p>
+      <blockquote class="epi">
+        <p>Однажды в Сеговии писатель увидел человека, ловившего крыс в ручье, — чтобы есть и продавать соседям. Из этой встречи родился роман о голоде, невежестве и мальчике-мудреце.</p>
+        <footer>по воспоминанию самого Делибеса · 17 глав, осень 1955 — лето 1956</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="cap-01.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="personazhi.html">Герои и места</a>
+        <a class="btn" href="o-knige.html">О книге</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+    <svg class="dehesa" viewBox="0 0 400 260" role="img" aria-label="Выгоревший кастильский пейзаж: солнце, стервятник, холм с пещерой и крысы у нор">
+  <circle class="sun" cx="322" cy="54" r="21"/>
+  <g class="stone">
+    <path d="M96 58 q14 -12 28 0 q-14 -4 -28 0 Z"/>
+    <path d="M148 78 q12 -10 24 0 q-12 -4 -24 0 Z"/>
+  </g>
+  <path class="tw1" d="M0 148 C80 128 180 140 260 130 S360 118 400 126 V260 H0Z"/>
+  <path class="tw2" d="M0 188 C90 168 200 178 300 170 S380 162 400 168 V260 H0Z"/>
+  <path class="oak" d="M110 205 Q200 92 296 205 Z"/>
+  <path class="stone" d="M184 205 Q202 152 220 205 Z"/>
+  <g class="stone">
+    <path d="M62 214 q4 -28 -8 -42 M62 214 q16 -20 30 -26 M62 214 q2 -34 8 -44" fill="none" stroke-width="3.5" stroke="currentColor"/>
+  </g>
+  <g class="glass">
+    <path d="M0 246 C60 240 120 248 180 244 S320 236 400 242 V260 H0Z"/>
+  </g>
+  <g class="stone">
+    <ellipse cx="128" cy="236" rx="11" ry="6"/>
+    <path d="M117 238 q-14 7 -25 3" fill="none" stroke-width="2.2" stroke="currentColor"/>
+    <circle cx="136" cy="230" r="2.6"/>
+    <ellipse cx="252" cy="228" rx="11" ry="6"/>
+    <path d="M263 230 q14 7 25 3" fill="none" stroke-width="2.2" stroke="currentColor"/>
+    <circle cx="244" cy="222" r="2.6"/>
+    <path d="M146 246 a7 7 0 0 1 14 0" fill="currentColor" opacity=".7"/>
+    <path d="M292 242 a7 7 0 0 1 14 0" fill="currentColor" opacity=".7"/>
+  </g>
+</svg>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <h2>Оглавление (8 страниц чтения)</h2>
+      <div class="chips" role="group" aria-label="Фильтр оглавления">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button>
+        <button type="button" class="chip" data-filter="caps" aria-pressed="false">Семь глав</button>
+        <button type="button" class="chip" data-filter="fin" aria-pressed="false">Финал</button>
+      </div>
+    </div>
+    <section class="toc-group" data-group="caps"><h3>Роман (с осени 1955 года до конца лета)</h3><ol><li><a href="cap-01.html"><span class="t">Глава 1. Пещера на отшибе: осень 1955 года</span><span class="s">Отец-крысолов, сын и пёс Фа в пещере в стороне от деревни; дед Абундио исчезает бесследно.</span><span class="k">страница чтения</span></a></li><li><a href="cap-02.html"><span class="t">Глава 2. Мудрец из пещеры: северный ветер и вороньи пугала</span><span class="s">Односельчане ходят к мальчику с вопросами о дождях и урожае; сеньора Кло видит дар, донья Ресу — дьявола.</span><span class="k">страница чтения</span></a></li><li><a href="cap-03.html"><span class="t">Глава 3. Одиннадцатая заповедь: школа, приговор и похоронная лошадь</span><span class="s">Донья Ресу тащит Нини в школу и готовит план: объявить Ратеро слабоумным и выселить из пещеры.</span><span class="k">страница чтения</span></a></li><li><a href="cap-04.html"><span class="t">Глава 4. Фуртиво: браконьер, который стреляет в лежках</span><span class="s">Матиас Селемин убивает всё подряд — и застрелил ручного лисёнка, которого выкормил Нини.</span><span class="k">страница чтения</span></a></li><li><a href="cap-05.html"><span class="t">Глава 5. Микрокосм: нефть из колодца и смерть Сентенарио</span><span class="s">Пощёчина, отомщённая бензином, заходит слишком далеко: деревня верит, что в колодце нашли нефть.</span><span class="k">страница чтения</span></a></li><li><a href="cap-06.html"><span class="t">Глава 6. Голод: соперник из Торресильориго</span><span class="s">На ручей приходит самодеятельный ловец Луйс — крысы иссякают, и мэр готовит приказ о пещерах.</span><span class="k">страница чтения</span></a></li><li><a href="cap-07.html"><span class="t">Глава 7. День святого Михаила: гроза и «пинча»</span><span class="s">29 сентября гроза бьёт посевы — и в тот же день Ратеро настигает Луйса на своих угодьях.</span><span class="k">страница чтения</span></a></li></ol></section>
+<section class="toc-group" data-group="fin"><h3>День святого Михаила и после</h3><ol><li><a href="final.html"><span class="t">Финал. Стервятники над пещерой: открытый трагический финал</span><span class="s">Нини говорит, что люди «не поймут», и ведёт псов к деревне: над полем уже кружат стервятники.</span><span class="k">финал романа</span></a></li></ol></section>
+    <p class="note-about">Семнадцать глав романа, идущих по календарю от осени 1955 года до лета 1956-го, сгруппированы редакционно в семь страниц и финал; каждая страница — пересказ блока глав с ключевой сценой и списком действующих лиц.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p>«Крысы» (Las ratas) — Мигель Делибес, 1962. Многостраничное издание-путеводитель по роману: семь глав и финал с подробными аннотациями по справочным разборам испанского оригинала.</p>
+  <p>Роман охраняется авторским правом, поэтому страницы содержат пересказ и ключевые сцены, а не текст оригинала; семнадцать глав романа сгруппированы редакционно в семь страниц и финал. Темы оформления, размер шрифта и закладки сохраняются в вашем браузере и работают автономно. Навигация: <a href="index.html">оглавление</a>, <a href="cap-01.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>, <a href="o-knige.html">о книге</a>.</p>
+</footer><script src="assets/app.js"></script>
+</body>
+</html>
