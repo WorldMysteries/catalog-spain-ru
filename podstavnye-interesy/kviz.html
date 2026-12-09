@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка внимания — двенадцать вопросов по пьесе</title>
+<meta name="description" content="Тест на внимательность по изданию пьесы Хасинто Бенавенте «Подставные интересы»: двенадцать вопросов с пояснениями и сохранением лучшего результата.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+
+<header class="site-head">
+  <a class="brand" href="index.html"><span class="brand-mark">H. <em>Benavente</em></span><span class="brand-sub">Проверка внимания</span></a>
+  <nav class="quick-links" aria-label="Разделы издания">
+    <a href="pesa.html">Пьеса</a><a href="personazhi.html">Лица</a><a href="prologo.html">Чтение</a>
+    <a href="razbor.html">Разбор</a><a href="slovar.html">Словарь</a><a href="izdaniya.html">Издания</a>
+  </nav>
+  <div class="head-actions">
+    <button class="icon-btn" data-theme-cycle><span class="dot" data-theme-dot></span><span data-theme-name>День</span></button>
+    <button class="icon-btn" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Программка</button>
+  </div>
+</header>
+<div class="drawer" id="drawer"></div>
+
+<main id="glavnoe">
+  <section class="band">
+    <div class="wrap" style="max-width:980px">
+      <p class="eyebrow reveal">Examen de atención</p>
+      <h1 class="section-title reveal">Проверка внимания</h1>
+      <p class="section-kicker reveal">Двенадцать вопросов по тексту, структуре и истории пьесы. После ответа — пояснение
+        со ссылкой на раздел; лучший результат сохраняется в браузере.</p>
+      <div class="quiz mt-m" id="quiz">
+        <div class="quiz-card" id="qcard">
+          <div class="quiz-meta"><span data-step>Вопрос 1 / 12</span><span data-score>Верно: 0</span></div>
+          <h2 class="quiz-q" data-q>Загрузка…</h2>
+          <div class="quiz-opts" data-opts></div>
+          <div class="quiz-fb" data-fb></div>
+          <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
+            <button class="btn red" data-next disabled>Дальше <span class="arw">→</span></button>
+            <button class="btn ghost" data-restart>Заново</button>
+          </div>
+          <div class="quiz-dots" data-dots></div>
+        </div>
+      </div>
+      <div class="cta-row mt-m reveal">
+        <a class="btn ghost" href="acto1.html">Ещё раз по актам</a>
+        <a class="btn ghost" href="slovar.html">Словарь</a>
+        <a class="btn ghost" href="razbor.html">Разбор</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-col"><p class="foot-big">Подставные<br><em>интересы</em></p><p class="foot-note">Двенадцать вопросов — от премьеры до верёвочек.</p></div>
+    <div class="foot-col"><h4>Чтение</h4><a href="prologo.html">Пролог</a><a href="acto1.html">Акт I</a><a href="acto2.html">Акт II</a><a href="acto3.html">Акт III</a></div>
+    <div class="foot-col"><h4>О пьесе</h4><a href="autor.html">Автор</a><a href="pesa.html">История текста</a><a href="personazhi.html">Лица</a><a href="razbor.html">Разбор</a></div>
+    <div class="foot-col"><h4>Справка</h4><a href="slovar.html">Словарь</a><a href="kviz.html">Тест</a><a href="izdaniya.html">Издания</a><a href="index.html">Афиша</a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© <span data-year>2026</span · редакционные материалы</span><span>Раздел: проверка внимания</span></div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+(function(){
+  var Q = [
+    { q: 'Как дословно называется пьеса по-испански и как она подписана автором?',
+      o: ['«Los intereses creados» — комедия в пяти актах', '«Los intereses creados» — комедия полишинелей в двух актах, трёх куадро и прологе', '«Intereses creados» — фарс в одном действии', '«La ciudad alegre» — комедия масок'],
+      a: 1, why: 'Подзаголовок важен: «комедия полишинелей» объясняет, что лица — маски, а деление на куадро (картины) старше деления на акты. См. «История текста».' },
+    { q: 'Где и когда состоялась премьера?',
+      o: ['Teatro de la Cruz, Мадрид, 1901', 'Teatro Lara, Мадрид, 9 декабря 1907', 'Teatro Real, Мадрид, 1916', 'Венеция, Teatro San Luca, 1905'],
+      a: 1, why: 'Премьера — 9 декабря 1907 года в мадридском Teatro Lara; успех был столь очевиден, что зал прерывал спектакль аплодисментами.' },
+    { q: 'Кто произносит пролог?',
+      o: ['Автор', 'Актёр, играющий Криспина', 'Полишинель', 'Доктор из Болоньи'],
+      a: 1, why: 'Пролог говорит слуга — и это первый ход интриги: представление открывает тот, кто будет им управлять. См. страницу «Пролог».' },
+    { q: 'Сколько сцен в трёх куадро — в правильном порядке?',
+      o: ['10 · 12 · 11', '4 · 10 · 19', '3 · 7 · 15', '19 · 10 · 4'],
+      a: 1, why: 'Куадро I — 4 сцены, куадро II — 10, куадро III — 19: всего 33. Ускорение к финалу видно по одному этому ряду. См. «Разбор».' },
+    { q: 'Где происходит действие?',
+      o: ['В Неаполе, в 1620 году', 'В Мадриде, в эпоху автора', 'В стране, которой нет, в начале XVII века', 'В Венеции, в конце XVI века'],
+      a: 2, why: 'Авторская ремарка помещает фарс в вымышленную страну начала XVII века — чтобы называть вещи своими именами без риска быть узнанным.' },
+    { q: 'Кто единственный персонаж, который не обманут и узнаёт Криспина?',
+      o: ['Трактирщик', 'Полишинель', 'Панталон', 'Доктор'],
+      a: 1, why: 'Полишинель вспоминает общее прошлое — скамью на галере. Знание правды ему не помогает: к финалу против него голосуют все заинтересованные.' },
+    { q: 'Что утверждает заглавная формула Криспина?',
+      o: ['«Деньги не пахнут, а репутация — нет»', '«Лучше создавать интересы, чем привязанности»', '«Кто не платит, тот не прав»', '«Слуга не имеет отечества»'],
+      a: 1, why: '«Mejor que crear afectos es crear intereses» — Акт II, сцена IX. На этой строке держится и название, и метод интриги.' },
+    { q: 'Кем на самом деле является «Доктор»?',
+      o: ['Лекарем, приглашённым к раненому', 'Юристом — доктором прав', 'Нотарием при гостинии', 'Свидетелем на свадьбе'],
+      a: 1, why: 'Doctor de leyes, учёная степень, а не медицинская: он произносит речь о возмещении как о наказании. См. «Словарь».' },
+    { q: 'Кто такие альгвасилы?',
+      o: ['Сборщики церковной десятины', 'Судебные приставы', 'Товарищи Полишинеля по галере', 'Музыканты праздника'],
+      a: 1, why: 'Alguacil — исполнитель распоряжения суда. Два альгвасила приходят арестовать должника и остаются на свадебное торжество.' },
+    { q: 'Как зовут служанку доньи Сирены и кто её возлюбленный?',
+      o: ['Коломбина и Арлекин', 'Лаура и Капитан', 'Рисела и Панталон', 'Ките и Секретарь'],
+      a: 0, why: 'Коломбина — маска остроумной служанки, Арлекин — поэт без заказа. Их пара — бедная копия Леандро и Сильвии, реприза главной линии.' },
+    { q: 'Чем кончается пьеса?',
+      o: ['Арестом Криспина', 'Сильвия выходит к залу и говорит о верёвочках', 'Дуэлью Полишинеля и Леандро', 'Молчанием всех на сцене'],
+      a: 1, why: 'Финальная реплика адресована публике: куклами и людьми правят interests, страстишки и случайности. Это та же рампа, с которой стоял Криспин.' },
+    { q: 'Как называется продолжение пьесы и когда оно написано?',
+      o: ['«La ciudad alegre y confiada», 1916', '«Señora ama», 1908', '«Rosas de otoño», 1905', '«El lobo feo», 1909'],
+      a: 0, why: '«Город весёлый и беспечный» (1916) развивает тот же механизм на масштабе политики и войны. О русской судьбе текста — в разделе «Издания».' }
+  ];
+
+  var i = 0, score = 0, answered = false, results = [];
+  var card = document.getElementById('qcard');
+  var elQ = card.querySelector('[data-q]'), elOpts = card.querySelector('[data-opts]'),
+      elFb = card.querySelector('[data-fb]'), elStep = card.querySelector('[data-step]'),
+      elScore = card.querySelector('[data-score]'), elNext = card.querySelector('[data-next]'),
+      elDots = card.querySelector('[data-dots]');
+  var LS = 'hb.quiz.v1';
+
+  function dots(){
+    elDots.innerHTML = Q.map(function(_, k){
+      var cls = results[k] === true ? 'done' : results[k] === false ? 'miss' : (k === i ? 'now' : '');
+      return '<span class="' + cls + '"></span>';
+    }).join('');
+  }
+  function render(){
+    var q = Q[i];
+    answered = false;
+    elStep.textContent = 'Вопрос ' + (i + 1) + ' / ' + Q.length;
+    elScore.textContent = 'Верно: ' + score;
+    elQ.textContent = q.q;
+    elFb.className = 'quiz-fb'; elFb.innerHTML = '';
+    elNext.disabled = true;
+    elNext.textContent = (i === Q.length - 1) ? 'Итог' : 'Дальше →';
+    elOpts.innerHTML = q.o.map(function(t, k){
+      return '<button class="quiz-opt" data-k="' + k + '"><i>' + 'абвгдежз'[k] + '</i><span>' + t + '</span></button>';
+    }).join('');
+    dots();
+  }
+  elOpts.addEventListener('click', function(e){
+    var b = e.target.closest('.quiz-opt');
+    if (!b || answered) return;
+    answered = true;
+    var k = +b.dataset.k, q = Q[i], ok = (k === q.a);
+    results[i] = ok; if (ok) score++;
+    Array.prototype.forEach.call(elOpts.children, function(c, n){
+      c.disabled = true;
+      if (n === q.a) c.classList.add('correct');
+      if (n === k && !ok) c.classList.add('wrong');
+    });
+    elFb.className = 'quiz-fb show';
+    elFb.innerHTML = '<b>' + (ok ? 'Верно' : 'Не совсем') + '</b>' + q.why;
+    elNext.disabled = false;
+    elScore.textContent = 'Верно: ' + score;
+    dots();
+  });
+  elNext.addEventListener('click', function(){
+    if (i < Q.length - 1) { i++; render(); }
+    else finish();
+  });
+  function finish(){
+    var best = +(localStorage.getItem(LS) || 0);
+    if (score > best) localStorage.setItem(LS, String(score));
+    var verdict = score >= 11 ? 'Вы читали как кукловод: видите все верёвочки.'
+      : score >= 8 ? 'Хорошее знание текста — город бы вам кредитовал.'
+      : score >= 5 ? 'Достаточно, чтобы вернуться к актам и не потерять нить.'
+      : 'Начните с пролога: Криспин объяснит, на что играть.';
+    card.innerHTML = '<div class="quiz-meta"><span>Итог</span><span>Лучший результат: ' + Math.max(best, score) + ' / ' + Q.length + '</span></div>' +
+      '<p class="score-ring">' + score + '<span style="font-size:.35em;color:var(--ink-3)"> / ' + Q.length + '</span></p>' +
+      '<p class="lead mt-s">' + verdict + '</p>' +
+      '<div class="quiz-dots">' + results.map(function(r){ return '<span class="' + (r ? 'done' : 'miss') + '"></span>'; }).join('') + '</div>' +
+      '<div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap">' +
+      '<button class="btn red" data-restart2>Пройти снова</button>' +
+      '<a class="btn ghost" href="acto1.html">К тексту</a><a class="btn ghost" href="razbor.html">К разборам</a></div>';
+    card.querySelector('[data-restart2]').addEventListener('click', reset);
+  }
+  function reset(){
+    i = 0; score = 0; results = [];
+    card.innerHTML = '<div class="quiz-meta"><span data-step></span><span data-score></span></div>' +
+      '<h2 class="quiz-q" data-q></h2><div class="quiz-opts" data-opts></div><div class="quiz-fb" data-fb></div>' +
+      '<div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap"><button class="btn red" data-next disabled>Дальше</button>' +
+      '<button class="btn ghost" data-restart>Заново</button></div><div class="quiz-dots" data-dots></div>';
+    rebind(); render();
+  }
+  function rebind(){
+    elQ = card.querySelector('[data-q]'); elOpts = card.querySelector('[data-opts]');
+    elFb = card.querySelector('[data-fb]'); elStep = card.querySelector('[data-step]');
+    elScore = card.querySelector('[data-score]'); elNext = card.querySelector('[data-next]');
+    elDots = card.querySelector('[data-dots]');
+    elNext.addEventListener('click', function(){ if (i < Q.length - 1) { i++; render(); } else finish(); });
+    elOpts.addEventListener('click', function(e){
+      var b = e.target.closest('.quiz-opt'); if (!b || answered) return;
+      answered = true;
+      var k = +b.dataset.k, q = Q[i], ok = (k === q.a);
+      results[i] = ok; if (ok) score++;
+      Array.prototype.forEach.call(elOpts.children, function(c, n){
+        c.disabled = true; if (n === q.a) c.classList.add('correct'); if (n === k && !ok) c.classList.add('wrong');
+      });
+      elFb.className = 'quiz-fb show'; elFb.innerHTML = '<b>' + (ok ? 'Верно' : 'Не совсем') + '</b>' + q.why;
+      elNext.disabled = false; elScore.textContent = 'Верно: ' + score; dots();
+    });
+  }
+  var rb = card.querySelector('[data-restart]');
+  if (rb) rb.addEventListener('click', reset);
+  render();
+})();
+</script>
+</body>
+</html>

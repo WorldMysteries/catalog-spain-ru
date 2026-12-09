@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Разбор — композиция, темы и мотивы «Подставных интересов»</title>
+<meta name="description" content="Схема пьесы Хасинто Бенавенте «Los intereses creados»: композиция по куадро, темы, мотивы, спор о концовке и лаборатория интриги Криспина.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+  .lab{border:1px solid var(--line-dk);background:var(--panel);padding:clamp(18px,3vw,30px)}
+  .lab-meters{display:grid;gap:14px;grid-template-columns:1fr;margin-top:6px}
+  @media(min-width:760px){.lab-meters{grid-template-columns:repeat(3,1fr)}}
+  .meter b{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:6px}
+  .meter .track{height:10px;background:var(--panel-2);border:1px solid var(--line);position:relative}
+  .meter .fill{position:absolute;inset:0 auto 0 0;width:0;transition:width .6s cubic-bezier(.2,.7,.3,1)}
+  .meter .fill.trust{background:var(--teal)} .meter .fill.int{background:linear-gradient(90deg,var(--garnet),var(--brass))} .meter .fill.susp{background:var(--ink-3)}
+  .lab-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .lab-log{margin-top:22px;border-top:1px dotted var(--line-dk);padding-top:14px;display:grid;gap:10px;max-height:280px;overflow:auto}
+  .lab-log p{font-size:15.5px;color:var(--ink-2);padding-left:14px;border-left:2px solid var(--brass)}
+  .lab-log p.bad{border-left-color:var(--garnet)} .lab-log p.good{border-left-color:var(--teal)}
+  .quotes{display:grid;gap:18px;grid-template-columns:1fr}
+  @media(min-width:820px){.quotes{grid-template-columns:1fr 1fr}}
+  .quote-item{border:1px solid var(--line);background:var(--panel);padding:22px}
+  .quote-item q{font-family:var(--head);font-size:20px;font-style:italic;line-height:1.4;display:block}
+  .quote-item small{display:block;margin-top:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3)}
+  .chart-legend{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin-top:14px}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+
+<header class="site-head">
+  <a class="brand" href="index.html"><span class="brand-mark">H. <em>Benavente</em></span><span class="brand-sub">Разбор</span></a>
+  <nav class="quick-links" aria-label="Разделы издания">
+    <a href="pesa.html">Пьеса</a><a href="personazhi.html">Лица</a><a href="prologo.html">Чтение</a>
+    <a href="razbor.html" aria-current="page">Разбор</a><a href="slovar.html">Словарь</a><a href="izdaniya.html">Издания</a>
+  </nav>
+  <div class="head-actions">
+    <button class="icon-btn" data-theme-cycle><span class="dot" data-theme-dot></span><span data-theme-name>День</span></button>
+    <button class="icon-btn" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Программка</button>
+  </div>
+</header>
+<div class="drawer" id="drawer"></div>
+
+<main id="glavnoe">
+  <section class="band">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <p class="eyebrow">Análisis</p>
+        <h1 class="section-title" style="font-size:clamp(32px,5vw,58px)">Как это сделано</h1>
+        <p class="lead mt-s">Пьеса, которая выглядит как импровизация слуги, на деле построена как бухгалтерия:
+          три куадро, три возрастающих по длине дня, три стадии кредита — доверие, обязательство, погашение.
+          Ниже: схема композиции, вес тем, мотивы и спор о том, чем именно кончается фарс.</p>
+      </div>
+      <div class="reveal" data-d="2">
+        <div class="stat-grid">
+          <div class="stat"><b>33</b><span>сцены</span></div>
+          <div class="stat"><b>3</b><span>куадро</span></div>
+          <div class="stat"><b>1</b><span>пролог</span></div>
+          <div class="stat"><b>16</b><span>имён в афише</span></div>
+        </div>
+        <div class="note-aside" style="max-width:none">Все числовые схемы на этой странице — редакторские: они описывают
+          структуру пьесы и устройство данного издания, а не статистику подлинного текста.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <p class="eyebrow">Composición</p>
+        <h2 class="section-title">Композиция: ускорение к приговору</h2>
+        <p class="lead">Четыре сцены первого куадро занимают один вечер и почти не двигают сюжет — они лишь создают кредит.
+          Десять сцен второго — праздник, где кредит превращается в обязательство. Девятнадцать сцен третьего — один день,
+          в который успевают разоблачение, арест, торг, судебная запись и свадьба. Чем ближе к финалу, тем короче сцены
+          и тем больше людей говорит одновременно.</p>
+        <p class="lead mt-s">Отсюда эффект «протокола»: последняя треть написана репликами по две-три строки,
+          почти как стенограмма заседания. Фарс кончается тем, что переходит в делопроизводство.</p>
+      </div>
+      <div class="reveal" data-d="1">
+        <svg id="chart" class="chart-svg" viewBox="0 0 620 300" role="img" aria-label="Число сцен по куадро: 4, 10 и 19"></svg>
+        <div class="chart-legend"><span>■ сцены в куадро</span><span>▲ суммарно пройдено сцен</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Temas</p>
+        <h2 class="section-title">Вес тем в пьесе</h2>
+        <p class="section-kicker">Оценочная схема редакции: насколько каждая линия определяет поступки лиц.</p>
+      </div>
+      <div class="bars mt-m reveal" data-d="1">
+        <div class="bar-row"><span class="lbl">Деньги как доверие</span><span class="bar-track"><i class="bar-fill" data-w="94"></i></span><span class="val">94</span></div>
+        <div class="bar-row"><span class="lbl">Лицо и маска</span><span class="bar-track"><i class="bar-fill" data-w="86"></i></span><span class="val">86</span></div>
+        <div class="bar-row"><span class="lbl">Слуга как автор</span><span class="bar-track"><i class="bar-fill" data-w="78"></i></span><span class="val">78</span></div>
+        <div class="bar-row"><span class="lbl">Брак как сделка</span><span class="bar-track"><i class="bar-fill" data-w="73"></i></span><span class="val">73</span></div>
+        <div class="bar-row"><span class="lbl">Закон как язык</span><span class="bar-track"><i class="bar-fill" data-w="64"></i></span><span class="val">64</span></div>
+        <div class="bar-row"><span class="lbl">Любовь как исключение</span><span class="bar-track"><i class="bar-fill" data-w="52"></i></span><span class="val">52</span></div>
+        <div class="bar-row"><span class="lbl">Сословие и война</span><span class="bar-track"><i class="bar-fill" data-w="38"></i></span><span class="val">38</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Motivos</p>
+        <h2 class="section-title">Шесть мотивов, которые возвращаются</h2>
+      </div>
+      <div class="idx-list mt-m">
+        <a href="prologo.html" class="reveal"><span class="idx-num">01</span>
+          <span class="idx-name">Верёвочки и ящик<small>Куклы, retablo, «дёрнуть за верёвочку» — образ, которым Криспин объясняет метод и которым Сильвия объясняет жизнь. Впервые звучит в прологе, последний раз — в финальной реплике.</small></span><span class="idx-tag">образ</span></a>
+        <a href="acto1.html" class="reveal"><span class="idx-num">02</span>
+          <span class="idx-name">Монета, вексель, счёт<small>Ни одна сделка не обходится без названной вещи: «blanca», «letra», «cuenta». Деньги в пьесе — не тема, а лексика: ими говорят о чувствах, потому что других слов нет.</small></span><span class="idx-tag">вещь</span></a>
+        <a href="acto2.html" class="reveal"><span class="idx-num">03</span>
+          <span class="idx-name">Стол и праздник<small>Обед — первая покупка репутации, вечеринка — вторая. Криспин кормит город, чтобы город его терпел; гостеприимство здесь форма соучастия.</small></span><span class="idx-tag">пьедестал</span></a>
+        <a href="acto3.html" class="reveal"><span class="idx-num">04</span>
+          <span class="idx-name">Рана, лекарь, приговор<small>Слух о «раненом Леандро» и Доктор с его «возмещением» — одна медицинская метафора вины: болезнь лечится, долг уплачивается, наказание совпадает с лечением.</small></span><span class="idx-tag">метафора</span></a>
+        <a href="acto2.html" class="reveal"><span class="idx-num">05</span>
+          <span class="idx-name">Слух и кофейни<small>Панегирик Арлекина переписывают «в трёх кофейнях» — и этого достаточно, чтобы человек стал вельможей. Общественное мнение как печатный станок.</small></span><span class="idx-tag">механизм</span></a>
+        <a href="acto3.html" class="reveal"><span class="idx-num">06</span>
+          <span class="idx-name">Бумага и подпись<small>«Пишите, господин секретарь!» — единственная команда, которую в пьесе исполняют все, кроме Полишинеля. Финал подписан, а не сыгран.</small></span><span class="idx-tag">жанр</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <p class="eyebrow">Laboratorio</p>
+        <h2 class="section-title">Лаборатория Криспина</h2>
+        <p class="section-kicker">Соберите интригу сами: каждое действие повышает кредит доверия города и число
+          вовлечённых лиц — но и подозрение тоже. Доведите до свадьбы и посмотрите, что сломается первым.</p>
+        <div class="lab mt-m">
+          <div class="lab-meters">
+            <div class="meter"><b>Кредит доверия</b><span class="track"><i class="fill trust" id="m1"></i></span></div>
+            <div class="meter"><b>Вовлечённые интересы</b><span class="track"><i class="fill int" id="m2"></i></span></div>
+            <div class="meter"><b>Подозрение</b><span class="track"><i class="fill susp" id="m3"></i></span></div>
+          </div>
+          <div class="lab-acts" id="labActs"></div>
+          <div class="lab-log" id="labLog"><p>Пустой карман, один узел, две площади. Начинайте.</p></div>
+        </div>
+      </div>
+      <div class="reveal" data-d="2">
+        <p class="eyebrow">Interés vs. afecto</p>
+        <div class="mt-s" style="overflow:auto">
+          <table class="data">
+            <caption>Что надёжнее по ходу пьесы</caption>
+            <thead><tr><th></th><th>Интерес</th><th>Чувство</th></tr></thead>
+            <tbody>
+              <tr><td><b>Кто его создаёт</b></td><td>Криспин</td><td>Случай (Леандро и Сильвия)</td></tr>
+              <tr><td><b>Как проверяется</b></td><td>подписью и векселем</td><td>побегом из дома</td></tr>
+              <tr><td><b>Кого держит</b></td><td>всех, включая суд</td><td>двоих</td></tr>
+              <tr><td><b>Что с ним случается</b></td><td>конвертируется в брак</td><td>конвертируется в версию interests</td></tr>
+              <tr><td><b>Финальная оценка</b></td><td>«толку больше»</td><td>«только она и спасла»</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="quote-rot mt-m" data-rotator>
+          <p data-quote>«Ты ошибаешься: меня спасла любовь Сильвии». <cite>Леандро · финал</cite></p>
+          <p data-quote>«Любовь — тоже своего рода интерес, только с более надёжным покрытием». <cite>Криспин · тут же</cite></p>
+          <p data-quote>«Мы держим эту верёвочку не крепче, чем он». <cite>Сильвия · последняя реплика</cite></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Tres lecturas del final</p>
+        <h2 class="section-title">Чем именно кончается фарс</h2>
+        <p class="section-kicker">Один и тот же финал читается тремя способами — и все три поддерживаются текстом.</p>
+      </div>
+      <div class="acc mt-m reveal" data-acc>
+        <div class="acc-item">
+          <button class="acc-head">I. Победа кукловода: оптимистический фарс<span class="sign">+</span></button>
+          <div class="acc-body"><div class="acc-body-inner">
+            <p>Никто не наказан, все получают своё, брак спасён, слуга уходит с поклоном. Формально это старая комедия:
+              маски восстановлены, порядок не нарушен, зритель выходит в хорошем настроении. Аплодисменты премьеры 1907 года —
+              признак того, что пьеса работала именно так.</p>
+            <p>В этой версии «верёвочки» — безобидная фигура: нас ведут, но ведут весело, и мы сами выбираем, за какую верёвочку идти.</p>
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head">II. Приговор без санкции: социальная сатира<span class="sign">+</span></button>
+          <div class="acc-body"><div class="acc-body-inner">
+            <p>Город покупает собственное разоблачение. Все знают правду — и подписывают брак, потому что иначе потеряют деньги;
+              закон участвует в торге; полиция остаётся на свадьбе. Смех здесь не разряжает, а обличает.</p>
+            <p>Продолжение 1916 года («La ciudad alegre y confiada») усиливает эту линию: там созданные интересы оказываются
+              причиной уже не свадебного скандала, а политики и войны.</p>
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head">III. Единственный выход — любовь: моральный читатель<span class="sign">+</span></button>
+          <div class="acc-body"><div class="acc-body-inner">
+            <p>Фарс держится на одном исключении: Леандро влюбляется не по плану. Именно это делает финал не торжеством
+              мошенничества, а его крахом — interests сработали, но сработали не потому, что были рассчитаны, а потому,
+              что кто-то поступил невыгодно.</p>
+            <p>Реплика Криспина «любовь — тоже интерес» часто читается как оптика циника, не как вывод пьесы:
+              автор даёт ей последнее слово Сильвии, то есть опровержение устами того, кто в эту ловушку не попал.</p>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Citatorio</p>
+        <h2 class="section-title">Цитатник</h2>
+      </div>
+      <div class="quotes mt-m">
+        <div class="quote-item reveal"><q>В каждом городе — два города: один для того, кто приезжает с деньгами.</q><small>Криспин · Акт I, I</small></div>
+        <div class="quote-item reveal" data-d="1"><q>Лучше играть на интересах, чем на чувствах: и толку больше.</q><small>Криспин · Акт II, IX</small></div>
+        <div class="quote-item reveal" data-d="2"><q>Мы не обманываем — мы только связываем.</q><small>Криспин · пролог</small></div>
+        <div class="quote-item reveal" data-d="3"><q>Стыд — единственная монета, которую ваш слуга не смог разменять.</q><small>Сильвия · Акт II, V</small></div>
+        <div class="quote-item reveal"><q>Закон не мстит — закон восстанавливает равновесие.</q><small>Доктор · Акт III</small></div>
+        <div class="quote-item reveal" data-d="1"><q>Оставьте народу верить, что вместе с Криспином и Полишинелем кончились все Криспины и все Полишинели.</q><small>Криспин · Акт III</small></div>
+      </div>
+      <div class="cta-row mt-l reveal">
+        <a class="btn red" href="kviz.html">Проверить внимание <span class="arw">→</span></a>
+        <a class="btn ghost" href="acto1.html">Перечитать акты</a>
+        <a class="btn ghost" href="izdaniya.html">Откуда всё это известно</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-col"><p class="foot-big">Подставные<br><em>интересы</em></p><p class="foot-note">Схема, мотивы и три прочтения финала.</p></div>
+    <div class="foot-col"><h4>Чтение</h4><a href="prologo.html">Пролог</a><a href="acto1.html">Акт I</a><a href="acto2.html">Акт II</a><a href="acto3.html">Акт III</a></div>
+    <div class="foot-col"><h4>О пьесе</h4><a href="autor.html">Автор</a><a href="pesa.html">История текста</a><a href="personazhi.html">Лица</a><a href="razbor.html">Разбор</a></div>
+    <div class="foot-col"><h4>Справка</h4><a href="slovar.html">Словарь</a><a href="kviz.html">Тест</a><a href="izdaniya.html">Издания</a><a href="index.html">Афиша</a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© <span data-year>2026</span · редакционные материалы</span><span>Раздел: разбор</span></div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+/* --- столбчатая схема композиции (чистый SVG) --- */
+(function(){
+  var svg = document.getElementById('chart');
+  if (!svg) return;
+  var data = [
+    { k: 'Пролог', v: 0, note: 'перед занавесом' },
+    { k: 'Куадро I', v: 4, note: 'гостиния' },
+    { k: 'Куадро II', v: 10, note: 'праздник' },
+    { k: 'Куадро III', v: 19, note: 'суд и свадьба' }
+  ];
+  var W = 620, H = 300, pad = { l: 46, r: 16, t: 24, b: 54 };
+  var max = 20, iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  var ns = 'http://www.w3.org/2000/svg';
+  function el(n, a){ var e = document.createElementNS(ns, n); for (var k in a) e.setAttribute(k, a[k]); return e; }
+
+  var grid = el('g', { class: 'grid' });
+  for (var g = 0; g <= 4; g++){
+    var y = pad.t + ih - ih * (g * 5) / max;
+    grid.appendChild(el('line', { x1: pad.l, x2: W - pad.r, y1: y, y2: y, stroke: 'currentColor', 'stroke-width': 1, opacity: .35 }));
+    var tx = el('text', { x: pad.l - 10, y: y + 4, 'text-anchor': 'end', fill: 'currentColor', opacity: .55 });
+    tx.textContent = g * 5; grid.appendChild(tx);
+  }
+  svg.appendChild(grid);
+
+  var bw = iw / data.length * .52;
+  var cum = 0, pts = [];
+  data.forEach(function(d, i){
+    var cx = pad.l + iw / data.length * (i + .5);
+    var h = ih * d.v / max;
+    var r = el('rect', { class: 'col', x: cx - bw / 2, y: pad.t + ih - h, width: bw, height: Math.max(h, 1), fill: 'url(#g1)' });
+    r.style.opacity = 0; r.style.transition = 'opacity .8s ease ' + (i * .14) + 's';
+    svg.appendChild(r);
+    requestAnimationFrame(function(){ r.style.opacity = 1; });
+    var lab = el('text', { x: cx, y: H - 30, 'text-anchor': 'middle', fill: 'currentColor', 'font-size': 12 });
+    lab.textContent = d.k; svg.appendChild(lab);
+    var nt = el('text', { x: cx, y: H - 14, 'text-anchor': 'middle', fill: 'currentColor', opacity: .55, 'font-size': 10 });
+    nt.textContent = d.note; svg.appendChild(nt);
+    var val = el('text', { x: cx, y: pad.t + ih - h - 8, 'text-anchor': 'middle', fill: 'currentColor', 'font-size': 13, 'font-weight': 700 });
+    val.textContent = d.v ? d.v + ' сц.' : '—'; svg.appendChild(val);
+    cum += d.v; pts.push(cx + ',' + (pad.t + ih - ih * cum / max));
+  });
+  svg.appendChild(el('polyline', { points: pts.join(' '), fill: 'none', stroke: 'var(--brass)', 'stroke-width': 2, 'stroke-dasharray': '5 4' }));
+  pts.forEach(function(p){ var xy = p.split(','); svg.appendChild(el('path', { d: 'M' + xy[0] + ' ' + (+xy[1] - 5) + ' l5 8 h-10 z', fill: 'var(--garnet)' })); });
+  var defs = el('defs', {});
+  defs.innerHTML = '<linearGradient id="g1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="var(--brass)"/><stop offset="1" stop-color="var(--garnet)"/></linearGradient>';
+  svg.appendChild(defs);
+})();
+
+/* --- лаборатория интриги --- */
+(function(){
+  var host = document.getElementById('labActs'), log = document.getElementById('labLog');
+  if (!host) return;
+  var steps = [
+    { t: 'Стучать молотком громче', trust: 12, int: 1, susp: 0, s: 'Трактирщик выходит сам: вежливость — уже половина кредита.', kind: 'good' },
+    { t: 'Не назвать имени', trust: 10, int: 1, susp: 6, s: 'Молчание истолковано как тайная миссия. Город сам достроил ваш портрет.', kind: 'good' },
+    { t: 'Оплатить ужин поэта и солдата', trust: 14, int: 2, susp: 3, s: 'Два союзника за счёт хозяина: самые дешёвые адвокаты в истории.', kind: 'good' },
+    { t: 'Панегирик Арлекина', trust: 12, int: 2, susp: 2, s: 'Стихи переписывают в трёх кофейнях — репутация вышла в тираж.', kind: 'good' },
+    { t: 'Взять на себя праздник Сирены', trust: 16, int: 3, susp: 8, s: 'Долг хозяйки стал её благодарностью. Салон открыт.', kind: 'good' },
+    { t: 'Показать Полишинелю, что знаете его', trust: 4, int: 2, susp: 24, s: 'Узнавание на галере: богач теперь ваш должник по молчанию.', kind: 'bad' },
+    { t: 'Советовать Полишинелю запретить свадьбу', trust: -4, int: 3, susp: 14, s: 'Запрет кормит любовь. Вы сделали за отца то, чего он боялся.', kind: 'bad' },
+    { t: 'Пустить слух о раненом Леандро', trust: 6, int: 4, susp: 20, s: 'Город предпочёл удобную версию: обвинение уже у дверей.', kind: 'bad' },
+    { t: 'Напомнить кредиторам о векселях', trust: 10, int: 5, susp: 6, s: 'Панталон и Трактирщик переходят в партию спасения брака.', kind: 'good' },
+    { t: 'Позвать секретаря', trust: 18, int: 4, susp: 2, s: '«Пишите!» — все подписали. Интрига превратилась в документ.', kind: 'good' }
+  ];
+  var st = { trust: 0, int: 0, susp: 0, i: 0 };
+  steps.forEach(function(s, i){
+    var b = document.createElement('button');
+    b.className = 'chip'; b.textContent = (i + 1) + '. ' + s.t;
+    b.addEventListener('click', function(){ if (i === st.i) run(); });
+    host.appendChild(b);
+  });
+  var reset = document.createElement('button');
+  reset.className = 'chip'; reset.textContent = 'сбросить'; reset.style.borderColor = 'var(--garnet)'; reset.style.color = 'var(--garnet)';
+  reset.addEventListener('click', function(){ st = { trust: 0, int: 0, susp: 0, i: 0 }; log.innerHTML = '<p>Пустой карман, один узел, две площади. Начинайте.</p>'; paint(); host.querySelectorAll('.chip').forEach(function(c, i){ c.disabled = false; c.style.opacity = 1; }); });
+  host.appendChild(reset);
+
+  function clamp(v){ return Math.max(0, Math.min(100, v)); }
+  function paint(){
+    document.getElementById('m1').style.width = clamp(st.trust) + '%';
+    document.getElementById('m2').style.width = clamp(st.int * 100 / 30 * 1) + '%';
+    document.getElementById('m3').style.width = clamp(st.susp) + '%';
+  }
+  function run(){
+    var s = steps[st.i];
+    st.trust += s.trust; st.int += s.int; st.susp += s.susp; st.i++;
+    var p = document.createElement('p');
+    p.className = s.kind;
+    p.innerHTML = '<b style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)">Ход ' + st.i + '</b><br>' + s.s;
+    log.appendChild(p); log.scrollTop = log.scrollHeight;
+    var btn = host.querySelectorAll('.chip')[st.i - 1];
+    if (btn) { btn.disabled = true; btn.style.opacity = .45; }
+    paint();
+    if (st.i === steps.length) {
+      var r = document.createElement('p');
+      r.innerHTML = st.susp > 70
+        ? '<b>Итог:</b> подозрение зашкалило — но кредит доверия всё ещё выше. Свадьба состоится всё равно: город предпочтёт не замечать. Так и кончается пьеса.'
+        : '<b>Итог:</b> слишком честно для фарса. Попробуйте снова: в этом ящике выигрывает тот, кто не боится верёвочек.';
+      log.appendChild(r);
+    }
+  }
+  paint();
+})();
+</script>
+</body>
+</html>

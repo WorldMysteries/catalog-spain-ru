@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Действующие лица — маски, город и власть</title>
+<meta name="description" content="Программка лиц комедии «Los intereses creados»: шестнадцать имён, амплуа комедии дель арте, функции в интриге и кто за какую верёвочку держит.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+  .face.is-open{border-color:var(--brass);box-shadow:var(--shadow)}
+  .face-more ul{margin-top:8px;display:grid;gap:6px}
+  .face-more li{font-size:15px;color:var(--ink-2);padding-left:16px;position:relative}
+  .face-more li::before{content:"—";position:absolute;left:0;color:var(--brass)}
+  .faces-legend{display:flex;flex-wrap:wrap;gap:14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin-top:18px}
+  .faces-legend i{display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--brass)}
+  .lg-mask i{background:var(--garnet)} .lg-city i{background:var(--brass)}
+  .lg-power i{background:var(--teal)} .lg-house i{background:var(--ink-3)}
+  .face[data-group="mask"]{border-top:3px solid var(--garnet)}
+  .face[data-group="city"]{border-top:3px solid var(--brass)}
+  .face[data-group="power"]{border-top:3px solid var(--teal)}
+  .face[data-group="house"]{border-top:3px solid var(--ink-3)}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+
+<header class="site-head">
+  <a class="brand" href="index.html"><span class="brand-mark">H. <em>Benavente</em></span><span class="brand-sub">Действующие лица</span></a>
+  <nav class="quick-links" aria-label="Разделы издания">
+    <a href="pesa.html">Пьеса</a><a href="personazhi.html" aria-current="page">Лица</a><a href="prologo.html">Чтение</a>
+    <a href="razbor.html">Разбор</a><a href="slovar.html">Словарь</a><a href="izdaniya.html">Издания</a>
+  </nav>
+  <div class="head-actions">
+    <button class="icon-btn" data-theme-cycle><span class="dot" data-theme-dot></span><span data-theme-name>День</span></button>
+    <button class="icon-btn" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Программка</button>
+  </div>
+</header>
+<div class="drawer" id="drawer"></div>
+
+<main id="glavnoe">
+  <section class="band">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <p class="eyebrow">Personajes · «gentes de toda condición»</p>
+        <h1 class="section-title" style="font-size:clamp(32px,5vw,58px)">Программка лиц</h1>
+        <p class="lead mt-s">Шестнадцать имён из афиши. Половина из них — маски с вековой биографией, половина — город,
+          который согласился себя купить. Нажмите на карточку, чтобы увидеть функцию лица в интриге, его выгоду и реплику,
+          по которой его можно узнать.</p>
+      </div>
+      <div class="reveal" data-d="2">
+        <dl class="rail">
+          <div><dt>Масок дель арте</dt><dd>6</dd></div>
+          <div><dt>Лиц города</dt><dd>6</dd></div>
+          <div><dt>Представителей закона</dt><dd>4</dd></div>
+          <div><dt>Кто держит верёвочки</dt><dd>Криспин</dd></div>
+        </dl>
+        <div class="filter-bar" role="group" aria-label="Фильтр по группам">
+          <button class="chip" aria-pressed="true" data-filter="all">Все</button>
+          <button class="chip" aria-pressed="false" data-filter="mask">Маски</button>
+          <button class="chip" aria-pressed="false" data-filter="city">Город</button>
+          <button class="chip" aria-pressed="false" data-filter="power">Закон</button>
+          <button class="chip" aria-pressed="false" data-filter="house">Дом</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap faces mt-m" id="faces">
+
+      <article class="face reveal" data-group="mask" id="crispin">
+        <span class="face-role">zanni · слуга-интриган</span><h2 class="face-name">Криспин</h2><p class="face-es">Crispín</p>
+        <p class="face-blurb">Слуга без хозяина, который за один вечер делает хозяина из бродяги. Единственный персонаж, который знает, что пьеса — пьеса.</p>
+        <p class="face-thread">Нить: <b>тянет за все</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Продаёт не ложь, а недосказанность: имени, звания и денег — просто не называет.</li>
+          <li>Его метод — создавать интересы: каждый новый персонаж получает долг, выгоду или страх, связывающий его с Леандро.</li>
+          <li>Проигрывает один раз — когда понимает, что влюблённость хозяина не поддаётся расчёту.</li>
+          <li>Уходит не побеждённым, а сослужившим: «пора кончать этот фарс».</li></ul>
+          <p style="margin-top:10px;font-family:var(--head);font-style:italic;color:var(--garnet)">«Лучше играть на интересах, чем на чувствах».</p>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="mask" id="leandro">
+        <span class="face-role">galán · молодой человек</span><h2 class="face-name">Леандро</h2><p class="face-es">Leandro</p>
+        <p class="face-blurb">Бродяга с хорошей наружностью и дурной совестью; в прошлом городе его искали за долги.</p>
+        <p class="face-thread">Нить: <b>его ведут</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Раздвоенный герой старинной комедии: в нём остались красота и колебание, а воля переехала в слугу.</li>
+          <li>Его «роль» — не завладеть наследницей, а быть тем, в кого поверили; он не выдерживает этого и влюбляется.</li>
+          <li>В финале требует правды и принимает богатство «противное его душе».</li></ul>
+          <p style="margin-top:10px;font-family:var(--head);font-style:italic;color:var(--garnet)">«Я не создан для лжи» — и лжёт каждым жестом.</p>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="mask" id="polichinela">
+        <span class="face-role">Polichinela · богач</span><h2 class="face-name">Полишинель</h2><p class="face-es">Señor de Polichinela</p>
+        <p class="face-blurb">Богатейший человек города, отец Сильвии; сколотил состояние не самым чистым способом и потому узнаёт плута сразу.</p>
+        <p class="face-thread">Нить: <b>его переигрывают</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Единственный, кто не обманут: он узнаёт Криспина по общему прошлому — скамье на галере.</li>
+          <li>Но правда без выгоды бессильна: к финалу против него голосуют все, кому он нужен как должник.</li>
+          <li>Наказан не судом, а общественным мнением, которое слуга слепил за одну ночь.</li></ul>
+          <p style="margin-top:10px;font-family:var(--head);font-style:italic;color:var(--garnet)">«Ты здесь слуга? Ты, который умел быть хозяином?»</p>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="mask" id="silvia">
+        <span class="face-role">innamorata · дочь</span><h2 class="face-name">Сильвия</h2><p class="face-es">Silvia</p>
+        <p class="face-blurb">Невеста, которую выставили как вывеску; оказывается самой трезвой головой в пьесе.</p>
+        <p class="face-thread">Нить: <b>видит нити</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Её решение бежать из дома переворачивает расчёт: добродетель становится скандалом, а скандал — обеспечением брака.</li>
+          <li>Она единственная говорит Леандро правду раньше, чем тот успевает её подготовить.</li>
+          <li>Финальную реплику адресует залу — и этим превращает фарс в теорему о куклах.</li></ul>
+          <p style="margin-top:10px;font-family:var(--head);font-style:italic;color:var(--garnet)">«Стыд — единственная монета, которую ваш слуга не смог разменять».</p>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="mask" id="arlequin">
+        <span class="face-role">Arlequín · поэт</span><h2 class="face-name">Арлекин</h2><p class="face-es">Arlequín</p>
+        <p class="face-blurb">Стихотворец без заказа и без обеда; первый, кого Криспин приобретает на чужие деньги.</p>
+        <p class="face-thread">Нить: <b>его покупают обедом</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Отвечает за «третьестепенную прессу» фарса: его панегирик переписывают в трёх кофейнях — и репутация готова.</li>
+          <li>Влюблён в Коломбину и беден настолько, что не может этого себе позволить: комический двойник главной пары.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="mask" id="capitan">
+        <span class="face-role">Il Capitano · хвастун</span><h2 class="face-name">Капитан</h2><p class="face-es">El Capitán</p>
+        <p class="face-blurb">Военный на жалованье, которое город хотел бы сберечь.</p>
+        <p class="face-thread">Нить: <b>его кредитуют долгом</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Его монолог о войне, проигранной «торгашами», — самое горькое место пьесы: Испания 1907 года читается в реплике XVII века.</li>
+          <li>Даёт фарсу физическую угрозу, которой никогда не воспользуется.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="mask" id="pantalon">
+        <span class="face-role">Pantalone · ростовщик</span><h2 class="face-name">Панталон</h2><p class="face-es">Pantalón</p>
+        <p class="face-blurb">Деньги в движении: векселя, проценты и совесть, которую он носит как чужое пальто.</p>
+        <p class="face-thread">Нить: <b>его держит счёт</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Ключевой винт механизма: он ссудил Леандро, а значит — заинтересован в браке больше, чем отец невесты.</li>
+          <li>Формула его честности: «он честный человек до тех пор, пока вексель не пришёл».</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="city" id="sirena">
+        <span class="face-role">донья Сирена · хозяйка салона</span><h2 class="face-name">Донья Сирена</h2><p class="face-es">Doña Sirena</p>
+        <p class="face-blurb">Женщина с домом, полным долгов и приглашений; ей нужен кредит, а не любовь.</p>
+        <p class="face-thread">Нить: <b>её держит праздник</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Через неё Криспин входит в свет: она продаёт знакомство за оплату своих счетов.</li>
+          <li>Имя — намёк: Сирена заманивает голосом, но в фарсе у неё нет ни одной песни, только смета.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="city" id="laura">
+        <span class="face-role">подруги · сплетницы</span><h2 class="face-name">Лаура и Рисела</h2><p class="face-es">Laura · Risela</p>
+        <p class="face-blurb">Две светские дамы, которые приходят узнать, кто же таинственный приезжий.</p>
+        <p class="face-thread">Нить: <b>их держит любопытство</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Их догадки (венецианский посол? франк? сват великого турка?) — единственный источник «слухов» в пьесе: репутация растёт из пересудов.</li>
+          <li>В финале голосуют за свадьбу как за благоприятную новость.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="city" id="hostelero">
+        <span class="face-role">Трактирщик</span><h2 class="face-name">Трактирщик</h2><p class="face-es">El Hostelero</p>
+        <p class="face-blurb">Хозяин hospedería: гордится тем, что у него останавливались «великие господа», и торгует этим.</p>
+        <p class="face-thread">Нить: <b>его держит вывеска</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Первая жертва и первый союзник: он даёт стол в обмен на право говорить о постояльце.</li>
+          <li>Его кредит — это его реклама.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="house" id="colombina">
+        <span class="face-role">Colombina · служанка</span><h2 class="face-name">Коломбина</h2><p class="face-es">Colombina</p>
+        <p class="face-blurb">Горничная доньи Сирены: считает свечи, передаёт отказы, говорит истину в три слова.</p>
+        <p class="face-thread">Нить: <b>ей платят словами</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Слуга низшего ранга — и потому единственный источник бытовых фактов: «верят в то, что у вас есть».</li>
+          <li>Её любовь к Арлекину — бедная копия главной пары, как реприза.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="house" id="sepolichinela">
+        <span class="face-role">донья Полишинель · мать</span><h2 class="face-name">Донья Полишинель</h2><p class="face-es">La Señora de Polichinela</p>
+        <p class="face-blurb">Жена богача; ставит дочь к свече так, чтобы она была картиной, а не лавкой.</p>
+        <p class="face-thread">Нить: <b>её держит страх</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Тихая оппозиция мужу: в решающие минуты она на стороне дочери, потому что знает цену браку без любви.</li>
+          <li>Её реплики — единственные, где Полишинель звучит человеком, а не мешком.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="power" id="doctor">
+        <span class="face-role">Доктор из Болоньи · юрист</span><h2 class="face-name">Доктор</h2><p class="face-es">El Doctor</p>
+        <p class="face-blurb">Учёная степень, явившаяся арестовать должника и ушедшая с проектом свадьбы.</p>
+        <p class="face-thread">Нить: <b>его держит формулировка</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Произносит мораль сделки: убыток, восстановимый деньгами, исчерпывает наказание.</li>
+          <li>Его язык — тот же, что у Криспина, только в мантии: фарс выигран не силой, а юридической техникой.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="power" id="secreto">
+        <span class="face-role">Секретарь</span><h2 class="face-name">Секретарь</h2><p class="face-es">El Secretario</p>
+        <p class="face-blurb">Человек с бумагой: в финале по нему голосует весь город.</p>
+        <p class="face-thread">Нить: <b>его держит перо</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>«Пишите, господин секретарь!» — реплика, превращающая комедию в протокол.</li>
+          <li>Закон у Бенавенте не персонаж, а канцелярия: он не решает, он записывает согласное.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="power" id="alguaciles">
+        <span class="face-role">Альгвасилы</span><h2 class="face-name">Два альгвасила</h2><p class="face-es">Dos Alguaciles</p>
+        <p class="face-blurb">Сила правопорядка в фарсе: приходит за должником и остаётся на свадьбу.</p>
+        <p class="face-thread">Нить: <b>их держат на пороге</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Их появление доказывает тезис пьесы: принуждение легко превращается в соучастие, если у всех есть интерес.</li></ul>
+        </div>
+      </article>
+
+      <article class="face reveal" data-group="house" id="mozos">
+        <span class="face-role">Слуги гостинии</span><h2 class="face-name">Двое слуг</h2><p class="face-es">Mozos 1 y 2</p>
+        <p class="face-blurb">Народ на заднем плане: приносят солому, слышат больше, чем говорят, и не подписывают ничего.</p>
+        <p class="face-thread">Нить: <b>их не за что держать</b></p>
+        <button class="face-toggle" aria-expanded="false">функция в интриге</button>
+        <div class="face-more">
+          <ul><li>Единственные, у кого в пьесе нет интереса — и потому единственные, кто не участвует в голосовании.</li></ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="wrap faces-legend">
+      <span class="lg-mask"><i></i>маска дель арте</span>
+      <span class="lg-city"><i></i>город и кредит</span>
+      <span class="lg-power"><i></i>закон и бумага</span>
+      <span class="lg-house"><i></i>дом и прислуга</span>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <p class="eyebrow">Quién mueve a quién</p>
+        <h2 class="section-title">Кто кем играет</h2>
+        <p class="section-kicker">Таблица верёвочек: в первой колонке — тот, кто дёргает; во второй — кукла;
+          в средней — то, чем её держат. Наведите курсор на строку.</p>
+      </div>
+      <div class="reveal threads-map" data-d="1">
+        <div class="thread-row"><span class="from">Криспин</span><span class="cord"></span><span class="to">Трактирщик</span></div>
+        <div class="thread-row"><span class="from">Криспин</span><span class="cord"><span class="thread-what">стол и реклама</span></span><span class="to">Арлекин</span></div>
+        <div class="thread-row"><span class="from">Криспин</span><span class="cord"><span class="thread-what">обед за чужой счёт</span></span><span class="to">Капитан</span></div>
+        <div class="thread-row"><span class="from">Криспин</span><span class="cord"><span class="thread-what">оплаченный праздник</span></span><span class="to">донья Сирена</span></div>
+        <div class="thread-row"><span class="from">донья Сирена</span><span class="cord"><span class="thread-what">знакомство с невестой</span></span><span class="to">Сильвия</span></div>
+        <div class="thread-row"><span class="from">Полишинель</span><span class="cord"><span class="thread-what">страх за дочь</span></span><span class="to">Сильвия</span></div>
+        <div class="thread-row"><span class="from">Полишинель</span><span class="cord"><span class="thread-what">приданое</span></span><span class="to">Леандро</span></div>
+        <div class="thread-row"><span class="from">Панталон</span><span class="cord"><span class="thread-what">векселя</span></span><span class="to">Криспин</span></div>
+        <div class="thread-row"><span class="from">Криспин</span><span class="cord"><span class="thread-what">общее прошлое</span></span><span class="to">Полишинель</span></div>
+        <div class="thread-row"><span class="from">Доктор</span><span class="cord"><span class="thread-what">формулировка</span></span><span class="to">Альгвасилы</span></div>
+        <div class="thread-row"><span class="from">Сильвия</span><span class="cord"><span class="thread-what">любовь</span></span><span class="to">Леандро</span></div>
+        <div class="thread-row"><span class="from">Зал</span><span class="cord"><span class="thread-what">смех</span></span><span class="to">Все</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Tabla de máscaras</p>
+        <h2 class="section-title">Амплуа и их работа в фарсе</h2>
+      </div>
+      <div class="mt-m reveal" data-d="1" style="overflow:auto">
+        <table class="data">
+          <caption>Традиционная маска → функция у Бенавенте</caption>
+          <thead><tr><th>Маска</th><th>Традиция</th><th>У Бенавенте</th><th>Выгода, на которой её держат</th></tr></thead>
+          <tbody>
+            <tr><td><b>Криспин</b></td><td>хитрый слуга, мотор интриги</td><td>режиссёр и единственный «человек» пьесы</td><td>чужая нужда</td></tr>
+            <tr><td><b>Полишинель</b></td><td>болтливый хвастун-простофиля</td><td>богач, который слишком много знает</td><td>страх за репутацию</td></tr>
+            <tr><td><b>Панталон</b></td><td>скупой старик, padre</td><td>кредитор, голосующий за свадьбу</td><td>возврат долга</td></tr>
+            <tr><td><b>Арлекин</b></td><td>слуга-обжора, танцор</td><td>поэт без заказа</td><td>обед и слушатель</td></tr>
+            <tr><td><b>Капитан</b></td><td>bragado, трусливый храбрец</td><td>военный без жалованья</td><td>признание его сословия</td></tr>
+            <tr><td><b>Коломбина</b></td><td>остроумная служанка</td><td>экономка факта</td><td>нечего терять</td></tr>
+            <tr><td><b>Влюблённые</b></td><td>innamorati, красивые и правильные</td><td>Леандро и Сильвия — единственный шанс на правду</td><td>брак как спасение других</td></tr>
+            <tr><td><b>Доктор</b></td><td>учёный педант</td><td>язык закона</td><td>деловая элегантность</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cta-row mt-m reveal">
+        <a class="btn red" href="prologo.html">Читать пролог <span class="arw">→</span></a>
+        <a class="btn ghost" href="slovar.html">Словарь масок</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-col"><p class="foot-big">Подставные<br><em>интересы</em></p><p class="foot-note">Шестнадцать лиц, шестнадцать выгод.</p></div>
+    <div class="foot-col"><h4>Чтение</h4><a href="prologo.html">Пролог</a><a href="acto1.html">Акт I</a><a href="acto2.html">Акт II</a><a href="acto3.html">Акт III</a></div>
+    <div class="foot-col"><h4>О пьесе</h4><a href="autor.html">Автор</a><a href="pesa.html">История текста</a><a href="personazhi.html">Лица</a><a href="razbor.html">Разбор</a></div>
+    <div class="foot-col"><h4>Справка</h4><a href="slovar.html">Словарь</a><a href="kviz.html">Тест</a><a href="izdaniya.html">Издания</a><a href="index.html">Афиша</a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© <span data-year>2026</span · редакционные материалы</span><span>Раздел: действующие лица</span></div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+(function(){
+  var faces = Array.prototype.slice.call(document.querySelectorAll('#faces .face'));
+  var chips = document.querySelectorAll('[data-filter]');
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      var f = ch.dataset.filter;
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === ch)); });
+      faces.forEach(function(card){
+        var show = (f === 'all') || card.dataset.group === f;
+        card.hidden = !show;
+        if (show) { card.classList.add('in'); }
+      });
+    });
+  });
+  faces.forEach(function(card){
+    var btn = card.querySelector('.face-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', function(){
+      var open = card.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'свернуть' : 'функция в интриге';
+    });
+  });
+  function openFromHash(){
+    var id = location.hash.slice(1);
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (el && el.classList.contains('face')) {
+      var t = el.querySelector('.face-toggle');
+      el.classList.add('is-open');
+      if (t) { t.setAttribute('aria-expanded','true'); t.textContent = 'свернуть'; }
+      setTimeout(function(){ el.scrollIntoView({block:'center', behavior:'smooth'}); }, 150);
+    }
+  }
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
+})();
+</script>
+</body>
+</html>

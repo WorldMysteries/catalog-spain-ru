@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хасинто Бенавенте · «Подставные интересы» — читательское издание</title>
+<meta name="description" content="Многостраничное издание пьесы Хасинто Бенавенте «Подставные интересы» (Los intereses creados, 1907): пролог и три куадро, маски и кукловоды, словарь, разбор, темы и мотивы, проверка внимания, библиография. Три темы оформления, закладки и поиск — всё сохраняется в браузере.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+  .continue{display:flex;flex-direction:column;gap:8px;padding:22px;border:1px solid var(--line-dk);background:var(--panel);box-shadow:var(--shadow-sm);transition:transform .3s,box-shadow .3s}
+  .continue:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .continue small{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+  .continue b{font-family:var(--head);font-weight:700;font-size:22px;line-height:1.25}
+  .steps{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);grid-template-columns:1fr}
+  @media(min-width:720px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1080px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{background:var(--panel);padding:26px 24px 30px;position:relative;overflow:hidden;transition:background .3s}
+  .step:hover{background:var(--paper)}
+  .step i{font-family:var(--display);font-style:normal;font-size:62px;line-height:1;color:color-mix(in srgb,var(--brass) 42%,transparent);display:block;margin-bottom:8px}
+  .step h3{font-family:var(--head);font-weight:700;font-size:23px;margin-bottom:8px}
+  .step p{color:var(--ink-2);font-size:16px}
+  .step kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line-dk);background:var(--paper);padding:2px 6px;margin:0 2px}
+</style>
+</head>
+<body>
+<a class="skip" href="#glavnoe">К содержанию</a>
+<div class="ambient" aria-hidden="true"></div>
+
+<header class="site-head">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">H. <em>Benavente</em></span>
+    <span class="brand-sub">Подставные интересы · 1907</span>
+  </a>
+  <nav class="quick-links" aria-label="Разделы издания">
+    <a href="pesa.html">Пьеса</a>
+    <a href="personazhi.html">Лица</a>
+    <a href="prologo.html">Чтение</a>
+    <a href="razbor.html">Разбор</a>
+    <a href="slovar.html">Словарь</a>
+    <a href="izdaniya.html">Издания</a>
+  </nav>
+  <div class="head-actions">
+    <button class="icon-btn" data-theme-cycle title="Сменить тему"><span class="dot" data-theme-dot></span><span data-theme-name>День</span></button>
+    <button class="icon-btn" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Программка</button>
+  </div>
+  <div class="read-progress"></div>
+</header>
+<div class="drawer" id="drawer"></div>
+
+<main id="glavnoe">
+
+  <!-- ================= АФИША ================= -->
+  <section class="afiche">
+    <div class="curtain" aria-hidden="true"></div>
+    <div class="threads" aria-hidden="true">
+      <svg viewBox="0 0 300 620" preserveAspectRatio="xMidYMin slice">
+        <g><path class="th" d="M30 -10 C 36 160, 22 320, 34 520"/><circle class="bead" cx="34" cy="520" r="7"/></g>
+        <g><path class="th" d="M105 -10 C 96 180, 118 340, 100 560"/><circle class="bead" cx="100" cy="560" r="5"/></g>
+        <g><path class="th" d="M185 -10 C 196 150, 172 330, 190 500"/><path class="bead" d="M190 500 l-11 22 h22 z"/></g>
+        <g><path class="th" d="M262 -10 C 252 200, 274 380, 258 590"/><circle class="bead" cx="258" cy="590" r="9"/></g>
+      </svg>
+    </div>
+
+    <div class="wrap afiche-grid">
+      <div class="afiche-frame">
+        <p class="eyebrow">Madrid · Teatro Lara · 9 de diciembre de 1907</p>
+        <h1 class="afiche-title">Подставные<span class="l2">интересы</span></h1>
+        <p class="afiche-es">Los intereses creados — «комедия полишинелей в двух актах, трёх куадро и прологе»</p>
+        <p class="lead mt-m">Двое оборванцев входят в город, где за деньги всё продаётся и всё покупается, — и за один вечер
+          приобретывают репутацию, кредит, друзей и невесту. Никто их не обманывал: каждый обманул себя сам,
+          потому что ему это стало <strong>выгодно</strong>. Хасинто Бенавенте возобновил старинный фарс кукол,
+          чтобы показать, за какие ниточки держится всякая почтенная жизнь.</p>
+        <div class="cta-row">
+          <a class="btn red" href="prologo.html">Начать чтение <span class="arw">→</span></a>
+          <a class="btn ghost" href="personazhi.html">Кто есть кто</a>
+          <a class="btn ghost" href="pesa.html">История текста</a>
+        </div>
+        <div class="afiche-meta">
+          <span>Автор <b>Хасинто Бенавенте</b></span>
+          <span>Жанр <b>comedia de máscaras</b></span>
+          <span>Место <b>не существующая страна</b></span>
+          <span>Время <b>начало XVII века</b></span>
+        </div>
+      </div>
+
+      <div>
+        <dl class="rail">
+          <div><dt>Премьера</dt><dd>9.XII.1907</dd></div>
+          <div><dt>Театр</dt><dd>Teatro Lara</dd></div>
+          <div><dt>Пролог + сцены</dt><dd>1 + 33</dd></div>
+          <div><dt>Лиц в программе</dt><dd>17</dd></div>
+          <div><dt>Нобелевская премия</dt><dd>1916</dd></div>
+          <div><dt>Русский пер. (П. Морозов)</dt><dd>1919</dd></div>
+          <div><dt>Продолжение</dt><dd>La ciudad alegre… 1916</dd></div>
+        </dl>
+        <div class="continue mt-s" data-continue></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= БЕГУЩАЯ СТРОКА ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Криспин</span><span>Леандро</span><span>Полишинель</span><span>Сильвия</span><span>донья Сирена</span><span>Арлекин</span><span>Капитан</span><span>Панталон</span><span>Коломбина</span><span>Лаура</span><span>Рисела</span><span>Доктор из Болоньи</span><span>Трактирщик</span><span>Секретарь</span><span>два альгвасила</span>
+      <span>Криспин</span><span>Леандро</span><span>Полишинель</span><span>Сильвия</span><span>донья Сирена</span><span>Арлекин</span><span>Капитан</span><span>Панталон</span><span>Коломбина</span><span>Лаура</span><span>Рисела</span><span>Доктор из Болоньи</span><span>Трактирщик</span><span>Секретарь</span><span>два альгвасила</span>
+    </div>
+  </div>
+
+  <!-- ================= О ЧЁМ ЭТО ================= -->
+  <section class="band">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <p class="eyebrow">Пьеса в одном абзаце</p>
+        <h2 class="section-title">Меньше всего здесь важна любовь.<br>Важно то, что её покупает.</h2>
+        <p class="lead mt-s">Криспин — слуга без хозяина и без обеда. Леандро — бродяга, которого в прошлом городе
+          искали за долги. У них нет ни денег, ни имени, ни покровителя; у них есть два товара: наглость и язык.
+          Криспин объявляет Леандро вельможей, прибывшим инкогнито, — и город, не задумываясь, кредитует выдумку:
+          трактирщик даёт стол, поэт и солдат дают восхищение, кокетка даёт салон, богач даёт дочь,
+          судья даёт бумагу. К третьему акту все знают, что перед ними мошенники, — и именно поэтому
+          каждый настаивает на свадьбе.</p>
+        <p class="lead">Бенавенте не обличает: он показывает механизм. Фарс XVII века служит ему схемой
+          современной ему Испании — страны, где «лицо» делается раньше, чем за него платят,
+          а честность оценивается по тому, на какой срок хватает кредита.</p>
+        <div class="rule-dbl mt-m"></div>
+      </div>
+      <div class="reveal" data-d="2">
+        <div class="quote-rot" data-rotator>
+          <p data-quote>«Лучше играть на интересах, чем на чувствах: и толку больше».<cite>Криспин · Акт II, сцена IX</cite></p>
+          <p data-quote>«В каждом городе — два города: один для того, кто приезжает с деньгами, другой — для тех, кто приезжает, как мы».<cite>Криспин · Акт I, сцена I</cite></p>
+          <p data-quote>«И куклами, и настоящими людьми управляют, дёргая за верёвочки из интересов, страстишек и случайностей».<cite>Сильвия · финал</cite></p>
+          <p data-quote>«Я всегда отдавал должное идеалам. Но всему своё время».<cite>Криспин · последняя реплика</cite></p>
+        </div>
+        <div class="stat-grid mt-m">
+          <div class="stat"><b>1907</b><span>год премьеры</span></div>
+          <div class="stat"><b>33</b><span>сцены в трёх куадро</span></div>
+          <div class="stat"><b>150+</b><span>пьес Бенавенте</span></div>
+          <div class="stat"><b>1916</b><span>Нобелевская премия</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= КАК ЧИТАТЬ ================= -->
+  <section class="band alt">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Инструменты издания</p>
+        <h2 class="section-title">Как устроено чтение</h2>
+        <p class="section-kicker">Каждая страница текста снабжена боковым оглавлением, поиском, закладками и настройками полосы.
+          Всё сохраняется в вашем браузере — можно закрыть вкладку и вернуться завтра с того же места.</p>
+      </div>
+      <div class="steps mt-m reveal" data-d="2">
+        <div class="step"><i>01</i><h3>Три темы оформления</h3><p>День, сепия и ночь. Переключатель — в шапке, или клавиша <kbd>T</kbd>. Тёмная тема бережёт глаза при вечернем чтении.</p></div>
+        <div class="step"><i>02</i><h3>Кегль, интервал, ширина</h3><p>Панель над текстом: кнопки <kbd>A</kbd>− / <kbd>A</kbd>+ меняют кегль, стрелки — интервал строк, «уже/шире» — ширину полосы.</p></div>
+        <div class="step"><i>03</i><h3>Испанский оригинал</h3><p>Кнопка «Оригинал» (или <kbd>E</kbd>) показывает под русскими репликами подлинные строки Бенавенте там, где они сверены по изданию Sucesores de Hernando.</p></div>
+        <div class="step"><i>04</i><h3>Закладки и поиск</h3><p>★ помечает текущую сцену; поиск по странице — клавиша <kbd>/</kbd>, переход по совпадениям — <kbd>Enter</kbd>.</p></div>
+        <div class="step"><i>05</i><h3>Оглавление и прогресс</h3><p>Слева — сцены акта с подсветкой той, что читается; тонкая линия под шапкой показывает, сколько пройдено.</p></div>
+        <div class="step"><i>06</i><h3>Что можно трогать</h3><p>Лица, верёвочки кукловода, схему композиций и тест на внимательность — всё это интерактивные разделы, а не картинки.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= СОДЕРЖАНИЕ ================= -->
+  <section class="band">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Contenido</p>
+        <h2 class="section-title">Содержание издания</h2>
+      </div>
+      <div class="idx-list mt-m">
+        <a href="autor.html" class="reveal"><span class="idx-num">01</span>
+          <span class="idx-name">Хасинто Бенавенте<small>Инженер, ставший драматургом: от газетной сатиры 1890-х до нобелевской речи. Хронология жизни и театр, который он перестроил.</small></span>
+          <span class="idx-tag">биография</span></a>
+        <a href="pesa.html" class="reveal"><span class="idx-num">02</span>
+          <span class="idx-name">История «Подставных интересов»<small>Премьера в Teatro Lara, споры о заимствованиях у Лопе де Вега и Юнга, продолжение 1916 года и русские судьбы текста.</small></span>
+          <span class="idx-tag">текст</span></a>
+        <a href="personazhi.html" class="reveal"><span class="idx-num">03</span>
+          <span class="idx-name">Действующие лица<small>Семнадцать имён из программы: маски комедии дель арте, город и власть. Кто кем играет и кто держит верёвочку.</small></span>
+          <span class="idx-tag">маски</span></a>
+        <a href="prologo.html" class="reveal"><span class="idx-num">04</span>
+          <span class="idx-name">Пролог<small>Криспин выходит перед занавесом и предупреждает: перед вами обломок старинного фарса. Все сходства случайны.</small></span>
+          <span class="idx-tag">чтение</span></a>
+        <a href="acto1.html" class="reveal"><span class="idx-num">05</span>
+          <span class="idx-name">Акт I · Куадро I<small>Площадь перед гостинией: четыре сцены, в которых из ничего делается репутация.</small></span>
+          <span class="idx-tag">чтение</span></a>
+        <a href="acto2.html" class="reveal"><span class="idx-num">06</span>
+          <span class="idx-name">Акт II · Куадро II<small>Праздник доньи Сирены: десять сцен, знакомство с Сильвией и первый признак опасности.</small></span>
+          <span class="idx-tag">чтение</span></a>
+        <a href="acto3.html" class="reveal"><span class="idx-num">07</span>
+          <span class="idx-name">Акт III · Куадро III<small>Девятнадцать сцен: разоблачение, альгвасилы, сделка юристов и речь Сильвии публике.</small></span>
+          <span class="idx-tag">чтение</span></a>
+        <a href="slovar.html" class="reveal"><span class="idx-num">08</span>
+          <span class="idx-name">Словарь и примечания<small>Альгвасил, куадро, hospedería, blanca, loa и retablo: что стоит за словами и реалиями.</small></span>
+          <span class="idx-tag">справки</span></a>
+        <a href="razbor.html" class="reveal"><span class="idx-num">09</span>
+          <span class="idx-name">Разбор<small>Композиция по сценам, темы и мотивы, две несогласимые концовки, цитатник. С графиками и таблицами.</small></span>
+          <span class="idx-tag">анализ</span></a>
+        <a href="kviz.html" class="reveal"><span class="idx-num">10</span>
+          <span class="idx-name">Проверка внимания<small>Двенадцать вопросов по тексту — с пояснениями и сохранением лучшего результата.</small></span>
+          <span class="idx-tag">тест</span></a>
+        <a href="izdaniya.html" class="reveal"><span class="idx-num">11</span>
+          <span class="idx-name">Издания и источники<small>По каким книгам сверялся текст, где читать по-русски и по-испански, как оформлять ссылки.</small></span>
+          <span class="idx-tag">библиография</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= НИТИ ================= -->
+  <section class="band dark">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <p class="eyebrow">Titiriteros</p>
+        <h2 class="section-title">«Мы не обманываем —<br>мы только связываем»</h2>
+        <p class="lead" style="color:#e7d5cc">Вся пьеса построена как кукольный ящик: полишинель, панталон, арлекин,
+          капитан-хвастун, влюблённые — и один, кто знает, что куклы не живут без верёвочек.
+          Этот один — слуга. Он единственный персонаж, который меняется; остальные, по словам Ласаро Карретера,
+          «схематичные предлоги, служащие главному герою».</p>
+      </div>
+      <div class="reveal" data-d="2">
+        <figure class="plate" style="aspect-ratio:4/5">
+          <img src="https://images.pexels.com/photos/6899775/pexels-photo-6899775.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=720" alt="Актёр в старинном костюме отдвигает тяжёлый красный занавес" loading="lazy">
+          <figcaption>Занавес, который в финале отодвигает Сильвия · фото из открытого собрания</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ХРОНОЛОГИЯ ОДНОГО ТЕКСТА ================= -->
+  <section class="band">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <p class="eyebrow">Cronología de un texto</p>
+        <h2 class="section-title">Одна пьеса,<br>четыре столетия в кармане</h2>
+        <p class="lead">Действие происходит «в стране, которой нет», в начале XVII века; написано в 1907-м;
+          переведено на русский в 1911-м под именем «Изнанка жизни»; переиздано в 1919-м Петром Морозовым
+          как «Игра интересов»; в советском справочнике 1930 года значится как «Созданные интересы».
+          Четыре названия — и один и тот же механизм.</p>
+        <p class="lead mt-s">Издание, которое вы читаете, следует авторской структуре: пролог и три куадро.
+          Испанский оригинал 1907 года находится в общественном достоянии; русские реплики —
+          редакторский пересказ и сверка с первыми изданиями, а не воспроизведение чужого перевода.</p>
+      </div>
+      <div class="reveal" data-d="2">
+        <div class="timeline">
+          <div class="tl-item"><span class="tl-year">1905 · Madrid</span><h3>Бенавенте бросает сатиру</h3><p>Смерть брата Мануэла меняет его план: вместо фельетонов — «серьёзный» театр, но фарс он не забросит никогда.</p></div>
+          <div class="tl-item"><span class="tl-year">9.XII.1907</span><h3>Премьера в Teatro Lara</h3><p>«Los intereses creados». Публика несколько раз прерывает спектакль аплодисментами; пьеса идёт в сезоне за сезоном.</p></div>
+          <div class="tl-item"><span class="tl-year">1908–1914</span><h3>Печатается в «Teatro»</h3><p>Суерес де Эрнандо выпускают собрание пьес; «Интересы» попадают в шестнадцатый том (4-е издание — 1914).</p></div>
+          <div class="tl-item"><span class="tl-year">1911–1912</span><h3>Первое чтение по-русски</h3><p>Журнал «Северные записки» печатает пьесу как «Изнанку жизни», затем выходит отдельной книгой.</p></div>
+          <div class="tl-item"><span class="tl-year">1916 → 1922</span><h3>Нобелевская премия</h3><p>Присуждена за 1916 год; вручена лишь после войны. Формулировка: «как законный представитель глубоко укоренённой в испанском театре прекрасной традиции».</p></div>
+          <div class="tl-item"><span class="tl-year">1919 · Петербург — Москва</span><h3>«Игра интересов»</h3><p>Театральный отдел Наркомпроса выпускает перевод Петра Морозова — «Репертуар иностранного театра», № 3.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-col">
+      <p class="foot-big">Подставные<br><em>интересы</em></p>
+      <p class="foot-note">Читательское издание пьесы Хасинто Бенавенте-и-Мартинеса «Los intereses creados» (1907) с комментарием, словарём и разбором.</p>
+    </div>
+    <div class="foot-col"><h4>Чтение</h4>
+      <a href="prologo.html">Пролог</a><a href="acto1.html">Акт I · Куадро I</a><a href="acto2.html">Акт II · Куадро II</a><a href="acto3.html">Акт III · Куадро III</a>
+    </div>
+    <div class="foot-col"><h4>О пьесе</h4>
+      <a href="autor.html">Автор</a><a href="pesa.html">История текста</a><a href="personazhi.html">Действующие лица</a><a href="razbor.html">Разбор</a>
+    </div>
+    <div class="foot-col"><h4>Справка</h4>
+      <a href="slovar.html">Словарь</a><a href="kviz.html">Проверка внимания</a><a href="izdaniya.html">Издания и источники</a><a href="index.html">Афиша издания</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© <span data-year>2026</span · редакционные материалы</span>
+    <span>Испанский текст: общественное достояние</span>
+    <span>Работает без сервера · localStorage</span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
