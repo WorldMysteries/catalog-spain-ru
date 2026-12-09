@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Символы и заметки — Кровавая свадьба — Федерико Гарсиа Лорка</title>
+    <meta name="description" content="Историческая основа трагедии Лорки «Кровавая свадьба» (драма в Нихаре 1928 года), система символов и композиционные особенности пьесы." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function(){try{var t=localStorage.getItem('bodas_theme');if(t)document.documentElement.setAttribute('data-theme',t);var s=localStorage.getItem('bodas_font_size');if(s)document.documentElement.style.setProperty('--reader-font-size',s+'px');var l=localStorage.getItem('bodas_line_height');if(l)document.documentElement.style.setProperty('--reader-line-height',l);}catch(e){}})();
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="index.css" />
+    <script defer src="reader.js"></script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <div id="reading-progress-bar" class="fixed top-0 left-0 right-0 h-[2px] bg-[var(--accent)] z-50 pointer-events-none" aria-hidden="true"></div>
+
+    <header class="sticky top-0 z-40 border-b border-[var(--border-hairline)] bg-[var(--bg-page)]/95 backdrop-blur-sm">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8">
+        <a href="index.html" class="font-display text-xl sm:text-2xl font-semibold tracking-tight text-[var(--text-primary)] whitespace-nowrap shrink-0">
+          Кровавая свадьба
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 font-ui text-sm text-[var(--text-secondary)]" aria-label="Основная навигация">
+          <a href="index.html#contents" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Оглавление</a>
+          <a href="characters.html" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Действующие лица</a>
+          <a href="notes.html" class="text-[var(--text-primary)] font-medium whitespace-nowrap shrink-0 underline underline-offset-4">Символы и заметки</a>
+          <a href="act-1-scene-1.html" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Начать чтение</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0 relative">
+          <button type="button" data-open-settings class="font-ui px-4 py-2 text-xs font-medium rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[var(--accent)] transition-colors whitespace-nowrap shrink-0 cursor-pointer min-h-[40px]">
+            Вид и шрифт
+          </button>
+
+          <div id="reader-settings-panel" class="hidden absolute right-0 top-12 w-72 sm:w-80 p-5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] shadow-lg z-50 font-ui" aria-hidden="true">
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-[var(--border-hairline)]">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">Настройки чтения</span>
+              <button type="button" data-close-settings class="text-xs text-[var(--text-muted)] hover:text-[var(--text-primary)] px-2 py-1 cursor-pointer">Закрыть</button>
+            </div>
+            <div class="mb-4">
+              <div class="text-xs font-medium text-[var(--text-secondary)] mb-2">Оформление страницы</div>
+              <div class="grid grid-cols-3 gap-2">
+                <button type="button" data-set-theme="paper" class="py-2 px-2 text-xs rounded border border-[#e5dfd5] bg-[#fbf9f5] text-[#1c1917] cursor-pointer">Бумага</button>
+                <button type="button" data-set-theme="sepia" class="py-2 px-2 text-xs rounded border border-[#ddd0b8] bg-[#f3ead8] text-[#2b2118] cursor-pointer">Сепия</button>
+                <button type="button" data-set-theme="night" class="py-2 px-2 text-xs rounded border border-[#3e3730] bg-[#141210] text-[#e7e1d8] cursor-pointer">Ночь</button>
+              </div>
+            </div>
+            <div class="mb-4">
+              <div class="text-xs font-medium text-[var(--text-secondary)] mb-2">Размер шрифта</div>
+              <div class="grid grid-cols-4 gap-1.5 p-1 rounded-md bg-[var(--bg-surface)]">
+                <button type="button" data-set-size="16" class="py-1.5 text-xs rounded cursor-pointer">16</button>
+                <button type="button" data-set-size="18" class="py-1.5 text-sm rounded cursor-pointer">18</button>
+                <button type="button" data-set-size="20" class="py-1.5 text-base rounded cursor-pointer">20</button>
+                <button type="button" data-set-size="22" class="py-1.5 text-lg rounded cursor-pointer">22</button>
+              </div>
+            </div>
+            <div class="mb-4">
+              <div class="text-xs font-medium text-[var(--text-secondary)] mb-2">Межстрочный интервал</div>
+              <div class="grid grid-cols-3 gap-1.5 p-1 rounded-md bg-[var(--bg-surface)]">
+                <button type="button" data-set-lh="1.62" class="py-1.5 text-xs rounded cursor-pointer">Плотный</button>
+                <button type="button" data-set-lh="1.78" class="py-1.5 text-xs rounded cursor-pointer">Обычный</button>
+                <button type="button" data-set-lh="1.95" class="py-1.5 text-xs rounded cursor-pointer">Свободный</button>
+              </div>
+            </div>
+            <button type="button" data-reset-reader class="w-full py-2 text-xs text-[var(--text-muted)] hover:text-[var(--text-primary)] border-t border-[var(--border-hairline)] pt-3 cursor-pointer">
+              Сбросить настройки по умолчанию
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-4xl mx-auto w-full px-5 sm:px-8 py-12 md:py-16">
+      <div class="mb-10 pb-8 border-b border-[var(--border-hairline)]">
+        <div class="font-ui text-xs uppercase tracking-widest text-[var(--text-muted)] mb-3">
+          <a href="index.html" class="hover:text-[var(--text-primary)]">Кровавая свадьба</a>
+          <span class="mx-2">/</span>
+          <span>Архивный комментарий</span>
+        </div>
+        <h1 class="font-display text-4xl sm:text-5xl font-semibold text-[var(--text-primary)] text-balance mb-4">
+          Символы, цветопись и история создания
+        </h1>
+        <p class="font-book text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed">
+          «Кровавая свадьба» (исп. <em>Bodas de sangre</em>) написана летом 1932 года и впервые поставлена в мадридском театре «Беатрис» 8 марта 1933 года. Это первая часть задуманной Лоркой трилогии о земле и несвободе, продолженной драмами «Йерма» и «Дом Бернарды Альбы».
+        </p>
+      </div>
+
+      <article class="play-prose space-y-12">
+        <section>
+          <h2 class="font-display text-3xl font-semibold text-[var(--text-primary)] mb-4">
+            1. Преступление на хуторе Эль-Фрайле (июль 1928)
+          </h2>
+          <p class="drop-cap">
+            В июле 1928 года Федерико Гарсиа Лорка прочёл в мадридской газете «АВС» краткую хронику из провинции Альмерия: накануне свадьбы двадцатилетняя Франсиска Каньядас Моралес бежала из отчего дома с двоюродным братом Франсиско Монтесом Каньядасом. На горной дороге у фермы Эль-Фрайле беглецов настиг брат отвергнутого жениха и тремя выстрелами убил любовника.
+          </p>
+          <p class="mt-4">
+            Лорка хранил газетную вырезку четыре года, пока не понял, что бытовая хроника требует не бытописания, а античной трагедии: вместо огнестрельного оружия в пьесу вошёл нож, а вместо полицейской погони — ночной лес, где действуют хор дровосеков, белая Луна и Нищенка-Смерть.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-3xl font-semibold text-[var(--text-primary)] mb-6">
+            2. Словарь поэтических символов
+          </h2>
+
+          <div class="space-y-6">
+            <div class="pb-6 border-b border-[var(--border-hairline)]">
+              <h3 class="font-display text-2xl font-semibold text-[var(--accent)] mb-2">Нож (Navaja)</h3>
+              <p>
+                Открывает и замыкает трагедию. Для Матери нож — не хозяйственное орудие, а злое существо с собственной волей: крошечный кусок холодного железа, который «проходит сквозь плоть так же легко, как через хлеб, и останавливается там, где бьётся сердце».
+              </p>
+            </div>
+
+            <div class="pb-6 border-b border-[var(--border-hairline)]">
+              <h3 class="font-display text-2xl font-semibold text-[var(--accent)] mb-2">Конь (Caballo)</h3>
+              <p>
+                Воплощение тёмной мужской стихии, инстинкта и смерти. В колыбельной первого акта раненый конь с ледяными копытами отказывается пить из реки, где вода превращается в кровь. Загнанный конь Леонардо связывает оба дома, словно вестник неминуемой беды.
+              </p>
+            </div>
+
+            <div class="pb-6 border-b border-[var(--border-hairline)]">
+              <h3 class="font-display text-2xl font-semibold text-[var(--accent)] mb-2">Луна (La Luna)</h3>
+              <p>
+                Вопреки романтической традиции, у Лорки Луна — безжалостный союзник смерти. Она является в облике бледного лесоруба и сама просит крови, чтобы согреться её живым жаром. Её белый свет не даёт беглецам укрыться в чаще.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="font-display text-2xl font-semibold text-[var(--accent)] mb-2">Флёрдоранж (Azahar)</h3>
+              <p>
+                Традиционный испанский венок из белых цветов апельсинового дерева — знак чистоты невесты и плодородия. У Лорки искусственный восковой венок давит на виски, превращаясь в терновый венец притворства, и Невеста срывает его в отчаянии перед венчанием.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="p-6 sm:p-8 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+          <h2 class="font-display text-2xl font-semibold text-[var(--text-primary)] mb-3">
+            3. Цветовая драматургия сцен
+          </h2>
+          <p class="text-base text-[var(--text-secondary)]">
+            Каждая картина трагедии окрашена Лоркой в особый цветовой ключ: от жёлтой, выжженной солнцем комнаты первого акта и розовато-охристой комнаты Леонардо — к белым известковым стенам пустоши, серебристо-синему мраку ночного леса и ослепительно белой комнате финала, где горят лишь красные клубки нитей судьбы.
+          </p>
+        </section>
+      </article>
+
+      <div class="mt-14 pt-8 border-t border-[var(--border-hairline)] flex flex-wrap items-center justify-between gap-4 font-ui">
+        <a href="characters.html" class="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)]">← Действующие лица</a>
+        <a href="act-1-scene-1.html" class="px-5 py-2.5 text-sm font-medium rounded-md bg-[var(--accent)] text-white hover:bg-[var(--accent-hover)] transition-colors">
+          Перейти к тексту пьесы →
+        </a>
+      </div>
+    </main>
+
+    <footer class="border-t border-[var(--border-hairline)] py-10 mt-8">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-ui text-xs text-[var(--text-muted)]">
+        <div>Федерико Гарсиа Лорка · «Кровавая свадьба»</div>
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="index.html" class="hover:text-[var(--text-primary)]">Главная</a>
+          <a href="characters.html" class="hover:text-[var(--text-primary)]">Персонажи</a>
+          <a href="act-1-scene-1.html" class="hover:text-[var(--text-primary)]">Первая картина</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

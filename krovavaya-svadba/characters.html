@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Действующие лица — Кровавая свадьба — Федерико Гарсиа Лорка</title>
+    <meta name="description" content="Все действующие лица трагедии Федерико Гарсиа Лорки «Кровавая свадьба»: характеры, родовая вражда и символические фигуры." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function(){try{var t=localStorage.getItem('bodas_theme');if(t)document.documentElement.setAttribute('data-theme',t);var s=localStorage.getItem('bodas_font_size');if(s)document.documentElement.style.setProperty('--reader-font-size',s+'px');var l=localStorage.getItem('bodas_line_height');if(l)document.documentElement.style.setProperty('--reader-line-height',l);}catch(e){}})();
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="index.css" />
+    <script defer src="reader.js"></script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <div id="reading-progress-bar" class="fixed top-0 left-0 right-0 h-[2px] bg-[var(--accent)] z-50 pointer-events-none" aria-hidden="true"></div>
+
+    <header class="sticky top-0 z-40 border-b border-[var(--border-hairline)] bg-[var(--bg-page)]/95 backdrop-blur-sm">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8">
+        <a href="index.html" class="font-display text-xl sm:text-2xl font-semibold tracking-tight text-[var(--text-primary)] whitespace-nowrap shrink-0">
+          Кровавая свадьба
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 font-ui text-sm text-[var(--text-secondary)]" aria-label="Основная навигация">
+          <a href="index.html#contents" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Оглавление</a>
+          <a href="characters.html" class="text-[var(--text-primary)] font-medium whitespace-nowrap shrink-0 underline underline-offset-4">Действующие лица</a>
+          <a href="notes.html" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Символы и заметки</a>
+          <a href="act-1-scene-1.html" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Начать чтение</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0 relative">
+          <button type="button" data-open-settings class="font-ui px-4 py-2 text-xs font-medium rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[var(--accent)] transition-colors whitespace-nowrap shrink-0 cursor-pointer min-h-[40px]">
+            Вид и шрифт
+          </button>
+
+          <div id="reader-settings-panel" class="hidden absolute right-0 top-12 w-72 sm:w-80 p-5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] shadow-lg z-50 font-ui" aria-hidden="true">
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-[var(--border-hairline)]">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">Настройки чтения</span>
+              <button type="button" data-close-settings class="text-xs text-[var(--text-muted)] hover:text-[var(--text-primary)] px-2 py-1 cursor-pointer">Закрыть</button>
+            </div>
+            <div class="mb-4">
+              <div class="text-xs font-medium text-[var(--text-secondary)] mb-2">Оформление страницы</div>
+              <div class="grid grid-cols-3 gap-2">
+                <button type="button" data-set-theme="paper" class="py-2 px-2 text-xs rounded border border-[#e5dfd5] bg-[#fbf9f5] text-[#1c1917] cursor-pointer">Бумага</button>
+                <button type="button" data-set-theme="sepia" class="py-2 px-2 text-xs rounded border border-[#ddd0b8] bg-[#f3ead8] text-[#2b2118] cursor-pointer">Сепия</button>
+                <button type="button" data-set-theme="night" class="py-2 px-2 text-xs rounded border border-[#3e3730] bg-[#141210] text-[#e7e1d8] cursor-pointer">Ночь</button>
+              </div>
+            </div>
+            <div class="mb-4">
+              <div class="text-xs font-medium text-[var(--text-secondary)] mb-2">Размер шрифта</div>
+              <div class="grid grid-cols-4 gap-1.5 p-1 rounded-md bg-[var(--bg-surface)]">
+                <button type="button" data-set-size="16" class="py-1.5 text-xs rounded cursor-pointer">16</button>
+                <button type="button" data-set-size="18" class="py-1.5 text-sm rounded cursor-pointer">18</button>
+                <button type="button" data-set-size="20" class="py-1.5 text-base rounded cursor-pointer">20</button>
+                <button type="button" data-set-size="22" class="py-1.5 text-lg rounded cursor-pointer">22</button>
+              </div>
+            </div>
+            <div class="mb-4">
+              <div class="text-xs font-medium text-[var(--text-secondary)] mb-2">Межстрочный интервал</div>
+              <div class="grid grid-cols-3 gap-1.5 p-1 rounded-md bg-[var(--bg-surface)]">
+                <button type="button" data-set-lh="1.62" class="py-1.5 text-xs rounded cursor-pointer">Плотный</button>
+                <button type="button" data-set-lh="1.78" class="py-1.5 text-xs rounded cursor-pointer">Обычный</button>
+                <button type="button" data-set-lh="1.95" class="py-1.5 text-xs rounded cursor-pointer">Свободный</button>
+              </div>
+            </div>
+            <button type="button" data-reset-reader class="w-full py-2 text-xs text-[var(--text-muted)] hover:text-[var(--text-primary)] border-t border-[var(--border-hairline)] pt-3 cursor-pointer">
+              Сбросить настройки по умолчанию
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl mx-auto w-full px-5 sm:px-8 py-12 md:py-16">
+      <div class="mb-10 pb-8 border-b border-[var(--border-hairline)]">
+        <div class="font-ui text-xs uppercase tracking-widest text-[var(--text-muted)] mb-3">
+          <a href="index.html" class="hover:text-[var(--text-primary)]">Кровавая свадьба</a>
+          <span class="mx-2">/</span>
+          <span>Список действующих лиц</span>
+        </div>
+        <h1 class="font-display text-4xl sm:text-5xl font-semibold text-[var(--text-primary)] text-balance mb-4">
+          Действующие лица трагедии
+        </h1>
+        <p class="font-book text-base sm:text-lg text-[var(--text-secondary)] max-w-2xl leading-relaxed">
+          Из всех земных персонажей лишь Леонардо наделён собственным именем — как знак его обособленной, мятежной воли. Остальные носят имена семейных и мифологических ролей.
+        </p>
+      </div>
+
+      <!-- Relationship Schematic SVG -->
+      <section class="mb-14 p-6 sm:p-8 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+        <div class="font-ui text-xs uppercase tracking-widest text-[var(--text-muted)] mb-5">Узел судеб и родовой вражды</div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center text-center font-book">
+          <div class="p-4 rounded border border-[var(--border-strong)] bg-[var(--bg-page)]">
+            <div class="font-ui text-xs uppercase tracking-wider text-[var(--text-muted)] mb-1">Дом Жениха</div>
+            <div class="font-display text-2xl font-semibold text-[var(--text-primary)]">Мать и Жених</div>
+            <p class="text-xs text-[var(--text-secondary)] mt-2">Хранят память об убитых отце и старшем брате от руки рода Феликсов.</p>
+          </div>
+
+          <div class="p-5 rounded border border-[var(--accent)] bg-[var(--bg-page)]">
+            <div class="font-ui text-xs uppercase tracking-wider text-[var(--accent)] font-semibold mb-1">Средоточие трагедии</div>
+            <div class="font-display text-2xl font-semibold text-[var(--text-primary)]">Невеста</div>
+            <p class="text-xs text-[var(--text-secondary)] mt-2">Между долгом перед Отцом и земным порядком с Женихом — и тёмным зовом крови к Леонардо.</p>
+          </div>
+
+          <div class="p-4 rounded border border-[var(--border-strong)] bg-[var(--bg-page)]">
+            <div class="font-ui text-xs uppercase tracking-wider text-[var(--text-muted)] mb-1">Род Феликсов</div>
+            <div class="font-display text-2xl font-semibold text-[var(--text-primary)]">Леонардо, Жена, Тёща</div>
+            <p class="text-xs text-[var(--text-secondary)] mt-2">Единственный персонаж с именем. Бывший возлюбленный Невесты, привязанный к земле и коню.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Characters -->
+      <section class="mb-14">
+        <h2 class="font-display text-3xl font-semibold text-[var(--text-primary)] mb-6 pb-3 border-b border-[var(--border-strong)]">
+          Главные действующие лица
+        </h2>
+
+        <div class="divide-y divide-[var(--border-hairline)]">
+          <article class="py-6 grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div class="md:col-span-4">
+              <h3 class="font-display text-2xl font-semibold text-[var(--text-primary)]">Мать</h3>
+              <div class="font-ui text-xs text-[var(--accent)] mt-1">Голос рода и памяти</div>
+            </div>
+            <div class="md:col-span-8 font-book text-base text-[var(--text-secondary)] leading-relaxed">
+              Женщина, потерявшая мужа и старшего сына в кровной вражде с семьёй Феликсов. Всё её существование сосредоточено на страхе за последнего сына и ненависти к любому лезвию — ножу, бритве, серпу. В финале она достигает трагического покоя скорби, когда терять уже нечего.
+            </div>
+          </article>
+
+          <article class="py-6 grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div class="md:col-span-4">
+              <h3 class="font-display text-2xl font-semibold text-[var(--text-primary)]">Невеста</h3>
+              <div class="font-ui text-xs text-[var(--accent)] mt-1">Дочь зажиточного хозяина, 22 года</div>
+            </div>
+            <div class="md:col-span-8 font-book text-base text-[var(--text-secondary)] leading-relaxed">
+              Выросшая в сухой, безлюдной степи вдали от деревни, она пытается укротить внутреннюю бурю послушанием и браком с честным Женихом. Но в самый день венчания её уносит стихийное притяжение к Леонардо — сила, которую она сама называет «течением тёмной реки».
+            </div>
+          </article>
+
+          <article class="py-6 grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div class="md:col-span-4">
+              <h3 class="font-display text-2xl font-semibold text-[var(--text-primary)]">Леонардо</h3>
+              <div class="font-ui text-xs text-[var(--accent)] mt-1">Из рода Феликсов, всадник</div>
+            </div>
+            <div class="md:col-span-8 font-book text-base text-[var(--text-secondary)] leading-relaxed">
+              Олицетворение необузданной страсти и рока. Хотя он сам три года назад не смог жениться на Невесте из-за бедности и взял в жёны её двоюродную сестру, мысль о свадьбе Невесты жжёт его, словно разбитое стекло под языком. Его неразлучный спутник — загнанный тёмный конь.
+            </div>
+          </article>
+
+          <article class="py-6 grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div class="md:col-span-4">
+              <h3 class="font-display text-2xl font-semibold text-[var(--text-primary)]">Жених</h3>
+              <div class="font-ui text-xs text-[var(--accent)] mt-1">Молодой виноградарь</div>
+            </div>
+            <div class="md:col-span-8 font-book text-base text-[var(--text-secondary)] leading-relaxed">
+              Прямодушный, трудолюбивый, любящий землю и воду. Он верит, что брак даст матери долгожданных внуков и принесёт в дом тишину. Когда честь его семьи оскорблена побегом Невесты, он без колебаний следует за беглецами в ночной лес навстречу неизбежной гибели.
+            </div>
+          </article>
+
+          <article class="py-6 grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div class="md:col-span-4">
+              <h3 class="font-display text-2xl font-semibold text-[var(--text-primary)]">Жена Леонардо</h3>
+              <div class="font-ui text-xs text-[var(--text-muted)] mt-1">Двоюродная сестра Невесты</div>
+            </div>
+            <div class="md:col-span-8 font-book text-base text-[var(--text-secondary)] leading-relaxed">
+              Тихая и преданная молодая мать, предчувствующая измену задолго до свадьбы. Именно она первой замечает ночные выезды мужа и поднимает тревогу на свадебном дворе.
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Secondary & Mythological Figures -->
+      <section class="mb-12">
+        <h2 class="font-display text-3xl font-semibold text-[var(--text-primary)] mb-6 pb-3 border-b border-[var(--border-strong)]">
+          Родственники, народный хор и мифологические образы
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 font-book">
+          <div class="p-5 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+            <h3 class="font-display text-xl font-semibold text-[var(--text-primary)] mb-1">Отец Невесты</h3>
+            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+              Хозяйственный старик, желающий объединить сухие земли вокруг своего пещерного дома с плодородными виноградниками Жениха.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+            <h3 class="font-display text-xl font-semibold text-[var(--text-primary)] mb-1">Тёща Леонардо</h3>
+            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+              Пожилая женщина, поющая страшную колыбельную о раненом коне и открыто укоряющая зятя за его жестокость и нетерпеливость.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+            <h3 class="font-display text-xl font-semibold text-[var(--text-primary)] mb-1">Служанка и Соседка</h3>
+            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+              Носительницы деревенской молвы и житейской правды: Соседка приносит Матери первые слухи о прошлом Невесты; Служанка пытается удержать Невесту от рокового шага.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+            <h3 class="font-display text-xl font-semibold text-[var(--text-primary)] mb-1">Трое Дровосеков</h3>
+            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+              Появляются в ночном лесу подобно античному хору. Они сочувствуют беглецам, ведомым кровью, но знают, что схватка с Женихом неизбежна.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+            <h3 class="font-display text-xl font-semibold text-[var(--text-primary)] mb-1">Луна (Юноша с белым лицом)</h3>
+            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+              В третьем акте выходит в образе бледного дровосека. Она не терпит тьмы и жаждет крови, чтобы согреть свои ледяные щёки, освещая ночным лучом путь к ножам.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+            <h3 class="font-display text-xl font-semibold text-[var(--text-primary)] mb-1">Нищенка (Смерть)</h3>
+            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+              Не указана в начале пьесы, чтобы стать потрясением в третьем акте. Босая, закутанная в тёмно-зелёную ткань, она ведёт Жениха к месту дуэли, а в финале раскрывает крылья плаща над телами.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="pt-8 border-t border-[var(--border-hairline)] flex flex-wrap items-center justify-between gap-4 font-ui">
+        <a href="index.html" class="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)]">← К оглавлению</a>
+        <a href="act-1-scene-1.html" class="px-5 py-2.5 text-sm font-medium rounded-md bg-[var(--accent)] text-white hover:bg-[var(--accent-hover)] transition-colors">
+          Перейти к чтению (Акт I · Картина 1) →
+        </a>
+      </div>
+    </main>
+
+    <footer class="border-t border-[var(--border-hairline)] py-10 mt-8">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-ui text-xs text-[var(--text-muted)]">
+        <div>Федерико Гарсиа Лорка · «Кровавая свадьба»</div>
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="index.html" class="hover:text-[var(--text-primary)]">Главная</a>
+          <a href="notes.html" class="hover:text-[var(--text-primary)]">Символы и заметки</a>
+          <a href="act-1-scene-1.html" class="hover:text-[var(--text-primary)]">Первая картина</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

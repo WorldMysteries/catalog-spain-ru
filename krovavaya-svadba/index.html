@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кровавая свадьба — Федерико Гарсиа Лорка</title>
+    <meta name="description" content="Литературное издание трагедии Федерико Гарсиа Лорки «Кровавая свадьба» (1933) с разбивкой по актам и картинам, действующими лицами и комментариями на полях." />
+    <meta property="og:title" content="Кровавая свадьба — Федерико Гарсиа Лорка" />
+    <meta property="og:description" content="Трагедия в трёх актах и семи картинах. Удобное издание для чтения с настройкой шрифта, ночной темой и примечаниями." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function(){try{var t=localStorage.getItem('bodas_theme');if(t)document.documentElement.setAttribute('data-theme',t);var s=localStorage.getItem('bodas_font_size');if(s)document.documentElement.style.setProperty('--reader-font-size',s+'px');var l=localStorage.getItem('bodas_line_height');if(l)document.documentElement.style.setProperty('--reader-line-height',l);}catch(e){}})();
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="index.css" />
+    <script defer src="reader.js"></script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <div id="reading-progress-bar" class="fixed top-0 left-0 right-0 h-[2px] bg-[var(--accent)] z-50 pointer-events-none" aria-hidden="true"></div>
+
+    <header class="sticky top-0 z-40 border-b border-[var(--border-hairline)] bg-[var(--bg-page)]/95 backdrop-blur-sm">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8">
+        <a href="index.html" class="font-display text-xl sm:text-2xl font-semibold tracking-tight text-[var(--text-primary)] whitespace-nowrap shrink-0">
+          Кровавая свадьба
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 font-ui text-sm text-[var(--text-secondary)]" aria-label="Основная навигация">
+          <a href="index.html#contents" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Оглавление</a>
+          <a href="characters.html" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Действующие лица</a>
+          <a href="notes.html" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Символы и заметки</a>
+          <a href="act-1-scene-1.html" class="hover:text-[var(--text-primary)] transition-colors whitespace-nowrap shrink-0 underline-offset-4 hover:underline">Начать чтение</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0 relative">
+          <button type="button" data-open-settings class="font-ui px-4 py-2 text-xs font-medium rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[var(--accent)] transition-colors whitespace-nowrap shrink-0 cursor-pointer min-h-[40px]">
+            Вид и шрифт
+          </button>
+
+          <div id="reader-settings-panel" class="hidden absolute right-0 top-12 w-72 sm:w-80 p-5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] shadow-lg z-50 font-ui" aria-hidden="true">
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-[var(--border-hairline)]">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">Настройки чтения</span>
+              <button type="button" data-close-settings class="text-xs text-[var(--text-muted)] hover:text-[var(--text-primary)] px-2 py-1 cursor-pointer">Закрыть</button>
+            </div>
+
+            <div class="mb-4">
+              <div class="text-xs font-medium text-[var(--text-secondary)] mb-2">Оформление страницы</div>
+              <div class="grid grid-cols-3 gap-2">
+                <button type="button" data-set-theme="paper" class="py-2 px-2 text-xs rounded border border-[#e5dfd5] bg-[#fbf9f5] text-[#1c1917] cursor-pointer">Бумага</button>
+                <button type="button" data-set-theme="sepia" class="py-2 px-2 text-xs rounded border border-[#ddd0b8] bg-[#f3ead8] text-[#2b2118] cursor-pointer">Сепия</button>
+                <button type="button" data-set-theme="night" class="py-2 px-2 text-xs rounded border border-[#3e3730] bg-[#141210] text-[#e7e1d8] cursor-pointer">Ночь</button>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="text-xs font-medium text-[var(--text-secondary)] mb-2">Размер шрифта</div>
+              <div class="grid grid-cols-4 gap-1.5 p-1 rounded-md bg-[var(--bg-surface)]">
+                <button type="button" data-set-size="16" class="py-1.5 text-xs rounded cursor-pointer transition-colors">16</button>
+                <button type="button" data-set-size="18" class="py-1.5 text-sm rounded cursor-pointer transition-colors">18</button>
+                <button type="button" data-set-size="20" class="py-1.5 text-base rounded cursor-pointer transition-colors">20</button>
+                <button type="button" data-set-size="22" class="py-1.5 text-lg rounded cursor-pointer transition-colors">22</button>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="text-xs font-medium text-[var(--text-secondary)] mb-2">Межстрочный интервал</div>
+              <div class="grid grid-cols-3 gap-1.5 p-1 rounded-md bg-[var(--bg-surface)]">
+                <button type="button" data-set-lh="1.62" class="py-1.5 text-xs rounded cursor-pointer transition-colors">Плотный</button>
+                <button type="button" data-set-lh="1.78" class="py-1.5 text-xs rounded cursor-pointer transition-colors">Обычный</button>
+                <button type="button" data-set-lh="1.95" class="py-1.5 text-xs rounded cursor-pointer transition-colors">Свободный</button>
+              </div>
+            </div>
+
+            <button type="button" data-reset-reader class="w-full py-2 text-xs text-[var(--text-muted)] hover:text-[var(--text-primary)] border-t border-[var(--border-hairline)] pt-3 cursor-pointer">
+              Сбросить настройки по умолчанию
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Archival Front-Page Hero -->
+      <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-10 pb-14 md:pt-14 md:pb-20 border-b border-[var(--border-hairline)]">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
+          <div class="lg:col-span-7 flex flex-col justify-between">
+            <div>
+              <div class="font-ui text-xs tracking-widest uppercase text-[var(--text-muted)] mb-5 flex flex-wrap items-center gap-2">
+                <span>Федерико Гарсиа Лорка</span>
+                <span aria-hidden="true">·</span>
+                <span>Испанская драматургия</span>
+                <span aria-hidden="true">·</span>
+                <span>1933</span>
+              </div>
+
+              <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.06] tracking-tight text-[var(--text-primary)] text-balance mb-5">
+                Кровавая свадьба
+              </h1>
+
+              <p class="font-display italic text-xl sm:text-2xl text-[var(--text-secondary)] mb-7 leading-snug">
+                Трагедия в трёх актах и семи картинах
+              </p>
+
+              <p class="font-book text-base sm:text-lg leading-relaxed text-[var(--text-secondary)] max-w-2xl mb-8">
+                Первая часть знаменитой «сельской трилогии» Лорки, выросшая из газетной заметки о реальной андалузской драме в местечке Нихар. Это история о страсти, сильнее рассудка, о древнем законе крови и чести, о белой луне, освещающей путь ножу, и о свадьбе, где венок из флёрдоранжа оборачивается саваном.
+              </p>
+            </div>
+
+            <div>
+              <!-- Smart Resume Banner (shown by reader.js when reading progress exists) -->
+              <div id="resume-reading-banner" class="hidden mb-6 p-4 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <div class="font-ui text-xs uppercase tracking-wider text-[var(--accent)] font-semibold mb-1" data-resume-percent>Начато чтение</div>
+                  <div class="font-display text-xl font-semibold text-[var(--text-primary)]" data-resume-title>Акт первый</div>
+                  <div class="font-ui text-xs text-[var(--text-muted)]" data-resume-subtitle></div>
+                </div>
+                <a href="act-1-scene-1.html" data-resume-link class="font-ui px-5 py-2.5 text-xs font-semibold rounded-md bg-[var(--accent)] text-white hover:bg-[var(--accent-hover)] transition-colors whitespace-nowrap shrink-0 text-center">
+                  Продолжить чтение
+                </a>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-4">
+                <a href="act-1-scene-1.html" class="font-ui px-6 py-3 text-sm font-medium rounded-md bg-[var(--accent)] text-white hover:bg-[var(--accent-hover)] transition-colors whitespace-nowrap shrink-0">
+                  Читать с первой картины
+                </a>
+                <a href="characters.html" class="font-ui px-5 py-3 text-sm font-medium rounded-md border border-[var(--border-strong)] text-[var(--text-primary)] hover:border-[var(--accent)] transition-colors whitespace-nowrap shrink-0">
+                  Действующие лица
+                </a>
+                <a href="#contents" class="font-ui px-3 py-3 text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] underline-offset-4 hover:underline whitespace-nowrap shrink-0">
+                  Все семь картин ↓
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col">
+            <figure class="h-full flex flex-col justify-between p-4 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+              <div class="overflow-hidden rounded bg-[var(--bg-page)] aspect-[3/4] flex items-center justify-center">
+                <img
+                  src="images/cover_bodas_de_sangre_1796833845200.jpg"
+                  alt="Гравюра к трагедии «Кровавая свадьба»: андалузское селение под луной, оливковая роща и алая гвоздика"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <figcaption class="font-book italic text-xs text-[var(--text-muted)] mt-3 leading-relaxed">
+                Илл. 1 — Белая деревня под серпом луны, всадник среди олив и алая гвоздика судьбы.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Quantitative Edition Strip -->
+        <div class="mt-12 pt-8 border-t border-[var(--border-hairline)] grid grid-cols-2 md:grid-cols-4 gap-6 font-ui">
+          <div>
+            <div class="text-xs uppercase tracking-wider text-[var(--text-muted)] mb-1">Структура</div>
+            <div class="font-display text-2xl font-semibold text-[var(--text-primary)] tabular-nums">3 акта · 7 картин</div>
+          </div>
+          <div>
+            <div class="text-xs uppercase tracking-wider text-[var(--text-muted)] mb-1">Время чтения</div>
+            <div class="font-display text-2xl font-semibold text-[var(--text-primary)] tabular-nums">~ 45 минут</div>
+          </div>
+          <div>
+            <div class="text-xs uppercase tracking-wider text-[var(--text-muted)] mb-1">Первая постановка</div>
+            <div class="font-display text-2xl font-semibold text-[var(--text-primary)] tabular-nums">Мадрид, 1933</div>
+          </div>
+          <div>
+            <div class="text-xs uppercase tracking-wider text-[var(--text-muted)] mb-1">Стиль чтения</div>
+            <div class="font-display text-2xl font-semibold text-[var(--text-primary)]">Пояснения на полях</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Table of Contents (7 Separate Pages) -->
+      <section id="contents" class="max-w-6xl mx-auto px-5 sm:px-8 py-14 md:py-20 border-b border-[var(--border-hairline)]">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <div class="font-ui text-xs uppercase tracking-widest text-[var(--text-muted)] mb-2">Оглавление издания</div>
+            <h2 class="font-display text-3xl sm:text-4xl font-semibold text-[var(--text-primary)]">Акты и картины</h2>
+          </div>
+          <p class="font-ui text-sm text-[var(--text-secondary)] max-w-md">
+            Каждая картина открывается на отдельной странице с удобным переходом вперёд и назад, выделением реплик выбранного героя и комментариями.
+          </p>
+        </div>
+
+        <div class="space-y-12">
+          <!-- Act 1 -->
+          <div>
+            <div class="flex items-baseline justify-between pb-3 mb-5 border-b border-[var(--border-strong)]">
+              <h3 class="font-display text-2xl font-semibold text-[var(--text-primary)]">Акт первый</h3>
+              <span class="font-ui text-xs uppercase tracking-wider text-[var(--text-muted)]">Завязка и предчувствие</span>
+            </div>
+            <div class="divide-y divide-[var(--border-hairline)]">
+              <a href="act-1-scene-1.html" data-scene-link class="group py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[var(--bg-surface)]/60 px-3 -mx-3 rounded-md transition-colors">
+                <div class="max-w-2xl">
+                  <div class="font-ui text-xs text-[var(--text-muted)] mb-1 flex items-center gap-2">
+                    <span class="tabular-nums font-semibold text-[var(--accent)]">Картина 1</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Комната в доме Жениха</span>
+                    <span aria-hidden="true">·</span>
+                    <span>7 мин</span>
+                    <span data-read-status class="hidden text-[var(--accent)] font-semibold"></span>
+                  </div>
+                  <div class="font-display text-2xl font-semibold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                    Мать, нож и разговор о будущем браке
+                  </div>
+                  <p class="font-book text-sm text-[var(--text-secondary)] mt-1 leading-relaxed">
+                    Монолог Матери о гибели мужа и старшего сына, её проклятие всем ножам и первая весть о прошлой связи Невесты с родом Феликсов.
+                  </p>
+                </div>
+                <span class="font-ui text-xs font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] whitespace-nowrap shrink-0">
+                  Читать картину →
+                </span>
+              </a>
+
+              <a href="act-1-scene-2.html" data-scene-link class="group py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[var(--bg-surface)]/60 px-3 -mx-3 rounded-md transition-colors">
+                <div class="max-w-2xl">
+                  <div class="font-ui text-xs text-[var(--text-muted)] mb-1 flex items-center gap-2">
+                    <span class="tabular-nums font-semibold text-[var(--accent)]">Картина 2</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Комната в доме Леонардо</span>
+                    <span aria-hidden="true">·</span>
+                    <span>6 мин</span>
+                    <span data-read-status class="hidden text-[var(--accent)] font-semibold"></span>
+                  </div>
+                  <div class="font-display text-2xl font-semibold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                    Колыбельная о большом коне и тревога в доме
+                  </div>
+                  <p class="font-book text-sm text-[var(--text-secondary)] mt-1 leading-relaxed">
+                    Тёща и Жена поют ребёнку загадочную колыбельную о раненом коне, который не пьёт серебряную воду. Возвращение Леонардо и новость о свадьбе.
+                  </p>
+                </div>
+                <span class="font-ui text-xs font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] whitespace-nowrap shrink-0">
+                  Читать картину →
+                </span>
+              </a>
+
+              <a href="act-1-scene-3.html" data-scene-link class="group py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[var(--bg-surface)]/60 px-3 -mx-3 rounded-md transition-colors">
+                <div class="max-w-2xl">
+                  <div class="font-ui text-xs text-[var(--text-muted)] mb-1 flex items-center gap-2">
+                    <span class="tabular-nums font-semibold text-[var(--accent)]">Картина 3</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Пещерный дом Невесты в сухой степи</span>
+                    <span aria-hidden="true">·</span>
+                    <span>8 мин</span>
+                    <span data-read-status class="hidden text-[var(--accent)] font-semibold"></span>
+                  </div>
+                  <div class="font-display text-2xl font-semibold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                    Сговор в пустоши и ночной всадник под окном
+                  </div>
+                  <p class="font-book text-sm text-[var(--text-secondary)] mt-1 leading-relaxed">
+                    Жених и Мать приезжают просить руки Невесты. Отец мечтает о землях и внуках, а ночью к решётке окна подъезжает всадник на взмыленном коне.
+                  </p>
+                </div>
+                <span class="font-ui text-xs font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] whitespace-nowrap shrink-0">
+                  Читать картину →
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Act 2 -->
+          <div>
+            <div class="flex items-baseline justify-between pb-3 mb-5 border-b border-[var(--border-strong)]">
+              <h3 class="font-display text-2xl font-semibold text-[var(--text-primary)]">Акт второй</h3>
+              <span class="font-ui text-xs uppercase tracking-wider text-[var(--text-muted)]">Свадьба и побег</span>
+            </div>
+            <div class="divide-y divide-[var(--border-hairline)]">
+              <a href="act-2-scene-1.html" data-scene-link class="group py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[var(--bg-surface)]/60 px-3 -mx-3 rounded-md transition-colors">
+                <div class="max-w-2xl">
+                  <div class="font-ui text-xs text-[var(--text-muted)] mb-1 flex items-center gap-2">
+                    <span class="tabular-nums font-semibold text-[var(--accent)]">Картина 1</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Сени в доме Невесты перед рассветом</span>
+                    <span aria-hidden="true">·</span>
+                    <span>9 мин</span>
+                    <span data-read-status class="hidden text-[var(--accent)] font-semibold"></span>
+                  </div>
+                  <div class="font-display text-2xl font-semibold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                    Предрассветное объяснение и песня о венке
+                  </div>
+                  <p class="font-book text-sm text-[var(--text-secondary)] mt-1 leading-relaxed">
+                    Леонардо является первым до рассвета, нарушая покой Невесты. Девушки плетут свадебную песню, а Невеста бросает в угол венок из флёрдоранжа.
+                  </p>
+                </div>
+                <span class="font-ui text-xs font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] whitespace-nowrap shrink-0">
+                  Читать картину →
+                </span>
+              </a>
+
+              <a href="act-2-scene-2.html" data-scene-link class="group py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[var(--bg-surface)]/60 px-3 -mx-3 rounded-md transition-colors">
+                <div class="max-w-2xl">
+                  <div class="font-ui text-xs text-[var(--text-muted)] mb-1 flex items-center gap-2">
+                    <span class="tabular-nums font-semibold text-[var(--accent)]">Картина 2</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Двор дома Невесты после венчания</span>
+                    <span aria-hidden="true">·</span>
+                    <span>8 мин</span>
+                    <span data-read-status class="hidden text-[var(--accent)] font-semibold"></span>
+                  </div>
+                  <div class="font-display text-2xl font-semibold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                    Свадебный пир, исчезновение и час крови
+                  </div>
+                  <p class="font-book text-sm text-[var(--text-secondary)] mt-1 leading-relaxed">
+                    Гости славят молодых и праздник в разгаре, пока не звучит отчаянный крик Жены Леонардо: «Они ускакали! Вместе!» Мать объявляет погоню.
+                  </p>
+                </div>
+                <span class="font-ui text-xs font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] whitespace-nowrap shrink-0">
+                  Читать картину →
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Act 3 -->
+          <div>
+            <div class="flex items-baseline justify-between pb-3 mb-5 border-b border-[var(--border-strong)]">
+              <h3 class="font-display text-2xl font-semibold text-[var(--text-primary)]">Акт третий</h3>
+              <span class="font-ui text-xs uppercase tracking-wider text-[var(--text-muted)]">Ночной лес и плач</span>
+            </div>
+            <div class="divide-y divide-[var(--border-hairline)]">
+              <a href="act-3-scene-1.html" data-scene-link class="group py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[var(--bg-surface)]/60 px-3 -mx-3 rounded-md transition-colors">
+                <div class="max-w-2xl">
+                  <div class="font-ui text-xs text-[var(--text-muted)] mb-1 flex items-center gap-2">
+                    <span class="tabular-nums font-semibold text-[var(--accent)]">Картина 1</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Тёмный лес в ночи</span>
+                    <span aria-hidden="true">·</span>
+                    <span>9 мин</span>
+                    <span data-read-status class="hidden text-[var(--accent)] font-semibold"></span>
+                  </div>
+                  <div class="font-display text-2xl font-semibold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                    Дровосеки, белая Луна и Нищенка-Смерть
+                  </div>
+                  <p class="font-book text-sm text-[var(--text-secondary)] mt-1 leading-relaxed">
+                    Реализм переходит в миф: Луна требует тёплой крови на свои холодные щёки, Нищенка ведёт Жениха по следу, а влюблённые находят друг друга перед гибелью.
+                  </p>
+                </div>
+                <span class="font-ui text-xs font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] whitespace-nowrap shrink-0">
+                  Читать картину →
+                </span>
+              </a>
+
+              <a href="act-3-scene-2.html" data-scene-link class="group py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[var(--bg-surface)]/60 px-3 -mx-3 rounded-md transition-colors">
+                <div class="max-w-2xl">
+                  <div class="font-ui text-xs text-[var(--text-muted)] mb-1 flex items-center gap-2">
+                    <span class="tabular-nums font-semibold text-[var(--accent)]">Картина 2</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Белая комната с арками</span>
+                    <span aria-hidden="true">·</span>
+                    <span>7 мин</span>
+                    <span data-read-status class="hidden text-[var(--accent)] font-semibold"></span>
+                  </div>
+                  <div class="font-display text-2xl font-semibold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                    Красный клубок нитей и погребальный плач
+                  </div>
+                  <p class="font-book text-sm text-[var(--text-secondary)] mt-1 leading-relaxed">
+                    Девушки сматывают багровую пряжу судьбы. Невеста приходит к Матери просить смерти и клянётся в своей чистоте. Финальный реквием о крошечном ноже.
+                  </p>
+                </div>
+                <span class="font-ui text-xs font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] whitespace-nowrap shrink-0">
+                  Читать картину →
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Companion Sections (Characters + Notes Preview) -->
+      <section class="max-w-6xl mx-auto px-5 sm:px-8 py-14 md:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <a href="characters.html" class="group block p-8 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)] hover:border-[var(--accent)] transition-colors">
+            <div class="font-ui text-xs uppercase tracking-widest text-[var(--text-muted)] mb-3">Галерея образов</div>
+            <h3 class="font-display text-3xl font-semibold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors mb-3">
+              Действующие лица
+            </h3>
+            <p class="font-book text-sm text-[var(--text-secondary)] leading-relaxed mb-5">
+              Почему в пьесе лишь один герой носит собственное имя — Леонардо, а остальные названы ролями судьбы: Мать, Жених, Невеста, Луна и Нищенка.
+            </p>
+            <span class="font-ui text-xs font-semibold text-[var(--accent)]">Открыть список персонажей →</span>
+          </a>
+
+          <a href="notes.html" class="group block p-8 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)] hover:border-[var(--accent)] transition-colors">
+            <div class="font-ui text-xs uppercase tracking-widest text-[var(--text-muted)] mb-3">Архивный комментарий</div>
+            <h3 class="font-display text-3xl font-semibold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors mb-3">
+              Символы и реальная история 1928 года
+            </h3>
+            <p class="font-book text-sm text-[var(--text-secondary)] leading-relaxed mb-5">
+              Преступление на ферме Эль-Фрайле в Альмерии, поэтика ножа и коня, обрядовая символика флёрдоранжа и музыкальный строй трагедии.
+            </p>
+            <span class="font-ui text-xs font-semibold text-[var(--accent)]">Читать исследование →</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-[var(--border-hairline)] py-10 mt-8">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-ui text-xs text-[var(--text-muted)]">
+        <div>
+          Федерико Гарсиа Лорка · «Кровавая свадьба» (Bodas de sangre, 1933)
+        </div>
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="index.html" class="hover:text-[var(--text-primary)]">Главная</a>
+          <a href="characters.html" class="hover:text-[var(--text-primary)]">Персонажи</a>
+          <a href="notes.html" class="hover:text-[var(--text-primary)]">Символы и заметки</a>
+          <a href="act-1-scene-1.html" class="hover:text-[var(--text-primary)]">К первой картине</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

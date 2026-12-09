@@ -1,0 +1,205 @@
+:root {
+  --bg-page: #fbf9f5;
+  --bg-surface: #f4f0e8;
+  --bg-elevated: #ffffff;
+  --text-primary: #1c1917;
+  --text-secondary: #57534e;
+  --text-muted: #78716c;
+  --border-hairline: #e5dfd5;
+  --border-strong: #d6cebe;
+  --accent: #8b261d;
+  --accent-hover: #6e1c14;
+  --accent-soft: rgba(139, 38, 29, 0.07);
+  --highlight-bg: rgba(139, 38, 29, 0.06);
+
+  --reader-font-size: 18px;
+  --reader-line-height: 1.78;
+}
+
+html[data-theme="sepia"] {
+  --bg-page: #f3ead8;
+  --bg-surface: #eae0ca;
+  --bg-elevated: #f8f1e3;
+  --text-primary: #2b2118;
+  --text-secondary: #5c4b3b;
+  --text-muted: #7b6855;
+  --border-hairline: #ddd0b8;
+  --border-strong: #c9b99c;
+  --accent: #7f231a;
+  --accent-hover: #5f1811;
+  --accent-soft: rgba(127, 35, 26, 0.08);
+  --highlight-bg: rgba(127, 35, 26, 0.08);
+}
+
+html[data-theme="night"] {
+  --bg-page: #141210;
+  --bg-surface: #1d1a17;
+  --bg-elevated: #221f1b;
+  --text-primary: #e7e1d8;
+  --text-secondary: #b5aca0;
+  --text-muted: #8b8278;
+  --border-hairline: #2d2823;
+  --border-strong: #3e3730;
+  --accent: #d95b4e;
+  --accent-hover: #eb7367;
+  --accent-soft: rgba(217, 91, 78, 0.12);
+  --highlight-bg: rgba(217, 91, 78, 0.14);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: "Lora", Georgia, "Times New Roman", serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  margin: 0;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-book {
+  font-family: "Lora", Georgia, serif;
+}
+
+.font-ui {
+  font-family: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Reading column typography */
+.play-prose {
+  font-family: "Lora", Georgia, serif;
+  font-size: var(--reader-font-size);
+  line-height: var(--reader-line-height);
+  color: var(--text-primary);
+}
+
+.stage-direction {
+  font-style: italic;
+  color: var(--text-secondary);
+  font-size: calc(var(--reader-font-size) * 0.92);
+  line-height: 1.65;
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.speech-block {
+  margin-top: 1.15rem;
+  margin-bottom: 1.15rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  transition: opacity 180ms ease, background-color 180ms ease;
+}
+
+.speech-block.is-dimmed {
+  opacity: 0.34;
+}
+
+.speech-block.is-spotlight {
+  background-color: var(--highlight-bg);
+}
+
+.speaker-name {
+  font-family: "Manrope", sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: inline-block;
+  margin-bottom: 0.25rem;
+}
+
+.speech-direction {
+  font-style: italic;
+  color: var(--text-muted);
+  font-size: 0.92em;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: normal;
+  margin-left: 0.35rem;
+}
+
+.verse-stanza {
+  margin: 1.15rem 0 1.15rem 1.25rem;
+  font-style: italic;
+  line-height: 1.72;
+}
+
+@media (min-width: 640px) {
+  .verse-stanza {
+    margin-left: 2rem;
+  }
+}
+
+.drop-cap::first-letter {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 3.35rem;
+  font-weight: 600;
+  line-height: 0.85;
+  float: left;
+  margin-right: 0.6rem;
+  margin-top: 0.2rem;
+  color: var(--accent);
+}
+
+/* Note reference & margin highlight */
+.note-ref {
+  font-family: "Manrope", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent);
+  vertical-align: super;
+  padding: 0 0.2rem;
+  cursor: pointer;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: background-color 150ms ease;
+}
+
+.note-ref:hover {
+  background-color: var(--accent-soft);
+}
+
+.margin-note-card {
+  transition: background-color 200ms ease, border-color 200ms ease;
+}
+
+.margin-note-card.is-active {
+  background-color: var(--highlight-bg);
+  border-color: var(--accent);
+}
+
+/* Reading progress bar */
+#reading-progress-bar {
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 80ms linear;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
