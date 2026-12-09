@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="pergament" data-size="m" data-measure="std">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фуэнте Овехуна — Лопе де Вега</title>
+<meta name="description" content="Фуэнте Овехуна, трагикомедия Лопе де Веги: чтение по явлениям, от Альмагро до королевского прощения. Люди, места, честь и одно имя на всё село.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="reader.css">
+<script>
+try {
+  var t = JSON.parse(localStorage.getItem("fo-theme") || "null");
+  var s = JSON.parse(localStorage.getItem("fo-size") || '"m"');
+  var m = JSON.parse(localStorage.getItem("fo-measure") || '"std"');
+  if (!t && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) t = "noche";
+  if (t) document.documentElement.dataset.theme = t;
+  if (s) document.documentElement.dataset.size = s;
+  if (m) document.documentElement.dataset.measure = m;
+} catch (e) {}
+</script>
+</head>
+<body data-page="index">
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#text">К тексту</a>
+<header class="topbar">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M14.2 2.2h3.6V11H29v3.6H17.8V29h-3.6V14.6H3V11h11.2V2.2z"/></svg>
+    <span class="brand-text">
+      <span class="brand-author">Лопе де Вега</span>
+      <span class="brand-title">Фуэнте Овехуна</span>
+    </span>
+  </a>
+  <p class="crumb">Оглавление</p>
+  <div class="tools">
+    <button class="tool hide-sm" type="button" data-action="size-down" aria-label="Мельче">А−</button>
+    <button class="tool hide-sm" type="button" data-action="size-up" aria-label="Крупнее">А+</button>
+    <button class="tool hide-sm" type="button" data-action="theme">Тема</button>
+    <button class="tool hide-sm" type="button" data-action="measure">Строка</button>
+    <a class="tool" href="personazhi.html">Люди</a>
+    <a class="tool" href="index.html#spisok" data-action="contents">Главы</a>
+    <button class="tool hide-sm" type="button" data-action="help" aria-label="Клавиши">?</button>
+  </div>
+</header>
+<nav class="spine" id="spine" aria-label="Ход чтения"></nav>
+
+<main class="wrap" id="text">
+  <header class="hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Лопе де Вега · трагикомедия в трёх действиях</p>
+        <div class="hero-title">
+          <p class="ghost-year" aria-hidden="true">1476</p>
+          <h1>Фуэнте<br>Овехуна</h1>
+        </div>
+        <p class="subtitle">Овечий источник</p>
+        <blockquote class="epigraph">
+          <p lang="es"><i>Fuente Ovejuna lo hizo.</i></p>
+          <cite>Это сделала Фуэнте Овехуна.</cite>
+        </blockquote>
+        <p class="hero-actions">
+          <a class="begin" href="almagro.html">Начать с Альмагро</a>
+          <a class="ghost-link" href="o-pese.html">Сначала — как устроена пьеса</a>
+        </p>
+      </div>
+      <figure class="plate">
+        <svg viewBox="0 0 420 320" role="img" aria-label="Источник, овца, крест Калатравы и сломанный посох">
+          <rect width="420" height="320" fill="#f7f1e6"/>
+          <path d="M0 210 C70 180 140 230 210 200 C280 170 340 210 420 176 V320 H0 Z" fill="#e7d7c0"/>
+          <path d="M0 236 C90 214 160 250 240 226 C310 206 360 230 420 210 V320 H0 Z" fill="#d9c4a6"/>
+          <circle cx="78" cy="62" r="18" fill="#c4a46a"/>
+          <path d="M250 250 V132 h18 v118 Z" fill="#8d7352"/>
+          <path d="M241 132 h36 v14 h-36 Z" fill="#9c2f2c"/>
+          <path d="M253 90 h12 v56 h-12 Z" fill="#9c2f2c"/>
+          <path d="M40 168 h70 v8 H40 Z" fill="#8d7352"/>
+          <path d="M108 168 l28 -6 l4 8 l-28 8 Z" fill="#6e5840"/>
+          <path d="M168 168 c0 -28 22 -46 40 -46 c10 0 16 6 16 14 v18 h-8 c-8 0 -14 8 -14 16 v28 h-34 Z" fill="#cfc3b2"/>
+          <path d="M188 150 c10 8 22 8 32 0" fill="none" stroke="#9c2f2c" stroke-width="2"/>
+          <ellipse cx="300" cy="214" rx="34" ry="16" fill="#f4f0e8"/>
+          <circle cx="328" cy="204" r="11" fill="#f7f3ec"/>
+          <circle cx="332" cy="202" r="1.4" fill="#211c17"/>
+          <path d="M336 206 q8 2 10 8" fill="none" stroke="#211c17" stroke-width="1"/>
+          <path d="M286 214 q-16 2 -18 10" fill="none" stroke="#c4b49a" stroke-width="2"/>
+          <path d="M292 228 l-4 14 M312 228 l4 14" stroke="#8d7352" stroke-width="2"/>
+          <text x="24" y="300" fill="#9c2f2c" font-family="Palatino, Georgia, serif" font-size="15">Fuente Ovejuna</text>
+        </svg>
+      </figure>
+    </div>
+  </header>
+
+  <a class="continue" id="continue" hidden href="almagro.html"></a>
+
+  <section class="intro">
+    <p>23 апреля 1476 года жители селения Фуэнте Овехуна убили своего сеньора — командора ордена Калатравы Фернана Гомеса де Гусмана. Хроника записала жестокий бунт неблагодарных вассалов. Лопе де Вега берёт те же факты и переставляет ударение: не измена, а ответ. Деревня, которую сеньор считает стадом, говорит одним именем. Пока это имя держат даже под пыткой, судья не может записать виновного.</p>
+    <p>В пьесе две интриги, связанные одним человеком. В деревне командор охотится на женщин и ломает посох алькальда. В королевстве он толкает юного магистра Калатравы на сторону Хуаны и португальского короля — против Изабеллы и Фернандо. Тирания и измена рифмуются. Развязка у обеих одна: слово короля.</p>
+    <p>Чтение идёт по явлениям, собранным в главы. В каждой — место, люди, ход сцены и заметка на полях. Стихотворный перевод сюда не перенесён: испанский оригинал принадлежит всем, а русские стихи — своим переводчикам. Здесь проводник по пьесе, чтобы её было удобно читать не спеша и не терять нитей.</p>
+  </section>
+
+  <section class="catalog" id="spisok">
+    <label class="skip" for="q">Поиск</label>
+    <input class="search" id="q" type="search" placeholder="Имя, место, глава — или клавиша /" autocomplete="off">
+    <div class="filters" role="tablist">
+      <button type="button" data-action="filter" data-filter="all" class="is-on">Все</button>
+      <button type="button" data-action="filter" data-filter="1">Действие I</button>
+      <button type="button" data-action="filter" data-filter="2">Действие II</button>
+      <button type="button" data-action="filter" data-filter="3">Действие III</button>
+      <button type="button" data-action="filter" data-filter="0">Послесловие</button>
+      <button type="button" data-action="filter" data-filter="s">Справка</button>
+    </div>
+    <p class="readstat" id="readstat"></p>
+    <p class="empty-quiet" id="empty" hidden>Такой главы нет. Попробуйте «Лауренсия», «вара», «Альмагро».</p>
+
+    <section class="act" data-act-block="1" id="act-1">
+      <h2>Действие первое <span>Завязка. Частная смелость ещё успевает победить.</span></h2>
+      <div class="entries">
+        <a class="entry" data-id="almagro" href="almagro.html" data-keys="альмагро магистр хирон командор фернан сьюдад-реаль калатрава ортуньо флорес">
+          <span class="num">I · 1</span>
+          <div><h3>Альмагро: крест и война за корону</h3><p>Холодный приём в резиденции магистра. Фернан Гомес уговаривает юного Родриго взять Сьюдад-Реаль — и впервые роняет презрение к собственной деревне.</p></div>
+          <span class="tag">завязка</span>
+        </a>
+        <a class="entry" data-id="devushki" href="devushki.html" data-keys="лауренсия паскуала менго баррильдо фрондосо любовь платон аристотель площадь">
+          <span class="num">I · 2</span>
+          <div><h3>Площадь: гордость Лауренсии</h3><p>Подарки, сводники и спор о любви: Аристотель, Пифагор, Платон. Флорес приносит весть о победе, которой деревня должна радоваться.</p></div>
+          <span class="tag">деревня</span>
+        </a>
+        <a class="entry" data-id="vstrecha" href="vstrecha.html" data-keys="встреча песня мавры эстебан алонсо дары конюшня лауренсия">
+          <span class="num">I · 3</span>
+          <div><h3>Встреча, которую ждали не так</h3><p>Песня про войну с маврами, дары совета — и конюшня, куда командор велит запереть Лауренсию и Паскуалу.</p></div>
+          <span class="tag">приём</span>
+        </a>
+        <a class="entry" data-id="medina" href="medina.html" data-keys="медина дель кампо изабелла фернандо манрике сьюдад-реаль короли">
+          <span class="num">I · 4</span>
+          <div><h3>Медина-дель-Кампо: короли слушают</h3><p>Изабелла и Фернандо. Рехидоры взятого города просят защиты. Вторая интрига выходит на свет.</p></div>
+          <span class="tag">короли</span>
+        </a>
+        <a class="entry" data-id="ruchei" href="ruchei.html" data-keys="ручей арбалет фрондосо лауренсия охота оскорбление">
+          <span class="num">I · 5</span>
+          <div><h3>У ручья: чужой арбалет</h3><p>Объяснение Фрондосо, охота командора и крестьянская рука на спусковом крючке. Действие кончается частной победой.</p></div>
+          <span class="tag">поворот</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="act" data-act-block="2" id="act-2">
+      <h2>Действие второе <span>Узел. Обиды становятся системой. Свадьба ломается вместе с посохом.</span></h2>
+      <div class="entries">
+        <a class="entry" data-id="chest" href="chest.html" data-keys="честь печатный станок леонело эстебан кровь симбранос">
+          <span class="num">II · 1</span>
+          <div><h3>Честь, которой «не бывает»</h3><p>Неурожай, печатный станок, ответ Эстебана. Командор гонит совет с площади — и узнаёт, что короли уже у стен Сьюдад-Реаля.</p></div>
+          <span class="tag">честь</span>
+        </a>
+        <a class="entry" data-id="hasinta" href="hasinta.html" data-keys="хасинта ясинта менго плети солдаты поле">
+          <span class="num">II · 2</span>
+          <div><h3>Хасинта и плети</h3><p>Менго встаёт между солдатами и девушкой. Его секут. Хасинту отдают отряду.</p></div>
+          <span class="tag">обида</span>
+        </a>
+      </div>
+      <div class="entries">
+        <a class="entry" data-id="slovo" href="slovo.html" data-keys="сватовство фрондосо эстебан вара согласие лауренсия">
+          <span class="num">II · 3</span>
+          <div><h3>Слово, которое ещё можно дать</h3><p>Лауренсия говорит «да». В доме алькальда просят руки, и посох власти кажется бесполезным деревом.</p></div>
+          <span class="tag">согласие</span>
+        </a>
+        <a class="entry" data-id="svadba" href="svadba.html" data-keys="свадьба поражение вара песни командор арест">
+          <span class="num">II · 4</span>
+          <div><h3>Свадьба и сломанная вара</h3><p>Поражение под Сьюдад-Реалем. Песни, танец — и командор, который бьёт алькальда его собственным посохом и уводит невесту.</p></div>
+          <span class="tag">узел</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="act" data-act-block="3" id="act-3">
+      <h2>Действие третье <span>Развязка. Село берёт одно имя. Король не находит, чьё записать.</span></h2>
+      <div class="entries">
+        <a class="entry" data-id="rech" href="rech.html" data-keys="речь лауренсия совет хуnta овцы женщины восстание">
+          <span class="num">III · 1</span>
+          <div><h3>Вы овцы, а не люди</h3><p>Ночной совет не решается. Лауренсия входит растрёпанная и зажигает восстание. Женщины собирают свой отряд.</p></div>
+          <span class="tag">речь</span>
+        </a>
+        <a class="entry" data-id="shturm" href="shturm.html" data-keys="штурм смерть командор виселица фрондосо дом">
+          <span class="num">III · 2</span>
+          <div><h3>Дом, где готовили виселицу</h3><p>Фрондосо связан. Двери не держат. Крик села и смерть командора в ту минуту, когда он собирался вешать жениха.</p></div>
+          <span class="tag">восстание</span>
+        </a>
+        <a class="entry" data-id="donos" href="donos.html" data-keys="флорес донос король судья сьюдад-реаль">
+          <span class="num">III · 3</span>
+          <div><h3>Донос единственного уцелевшего</h3><p>Флорес у ног королей рассказывает удобную повесть. В деревню едет судья.</p></div>
+          <span class="tag">суд</span>
+        </a>
+        <a class="entry" data-id="formula" href="formula.html" data-keys="фраза фуэнте овехуна герб голова копьё уговор">
+          <span class="num">III · 4</span>
+          <div><h3>Одна фраза на всех</h3><p>Голова на копье, королевский герб на доме совета и уговор: отвечать только именем села.</p></div>
+          <span class="tag">уговор</span>
+        </a>
+        <a class="entry" data-id="pytki" href="pytki.html" data-keys="пытка менго сонет судья магистр лауренсия">
+          <span class="num">III · 5</span>
+          <div><h3>То, что слышно из-за двери</h3><p>Магистр ищет выход для себя. Лауренсия боится за жениха. Менго почти признаётся — и произносит уменьшительное.</p></div>
+          <span class="tag">пытка</span>
+        </a>
+        <a class="entry" data-id="milost" href="milost.html" data-keys="тордесильяс прощение король гранада милость">
+          <span class="num">III · 6</span>
+          <div><h3>Тордесильяс: прощение поневоле</h3><p>Магистра милуют как юношу. Судья не приносит имён. Король осуждает дело и прощает, потому что записать некого.</p></div>
+          <span class="tag">милость</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="act" data-act-block="0" id="act-0">
+      <h2>Послесловие <span>Откуда Лопе взял сюжет и что с ним сделал театр.</span></h2>
+      <div class="entries">
+        <a class="entry" data-id="posleslovie" href="posleslovie.html" data-keys="хроника радес ермолова балет лауренсия осuna послесловие">
+          <span class="num">·</span>
+          <div><h3>Хроника, сцена, толкования</h3><p>1476-й, Радес и Паленсия, герцог Осуна, Ермолова, Марджанишвили и балет «Лауренсия».</p></div>
+          <span class="tag">послесловие</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="act" data-act-block="s" id="spravka">
+      <h2>Рядом с чтением <span>Чтобы не перепутать двух Родриго и двух Фернандо.</span></h2>
+      <div class="entries">
+        <a class="entry" href="personazhi.html" data-keys="люди места словарь командор магистр алькальд вара">
+          <span class="num">→</span>
+          <div><h3>Люди и места</h3><p>Кто чей отец, чем командор отличается от магистра и где стоят Альмагро, Медина и Тордесильяс.</p></div>
+          <span class="tag">словарь</span>
+        </a>
+        <a class="entry" href="o-pese.html" data-keys="о пьесе комедия честь любовь две интриги как читать">
+          <span class="num">→</span>
+          <div><h3>Как устроена пьеса</h3><p>Почему это трагикомедия, а не «комедия» в сегодняшнем смысле. Честь, любовь и королевское слово.</p></div>
+          <span class="tag">путеводитель</span>
+        </a>
+      </div>
+    </section>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p>Лопе де Вега. «Фуэнте Овехуна» — трагикомедия, написанная, вероятно, между 1612 и 1614 годами и напечатанная в 1619-м. Испанский оригинал — общее достояние. Эти главы — последовательное чтение сцен, а не чей-либо стихотворный перевод. В пьесе есть насилие сеньора, порка и пытка: чтение их не прячет и не растягивает.</p>
+  <nav>
+    <a href="almagro.html">Начало</a>
+    <a href="personazhi.html">Люди и места</a>
+    <a href="o-pese.html">О пьесе</a>
+    <a href="posleslovie.html">Послесловие</a>
+  </nav>
+</footer>
+
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-panel" role="dialog" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <h2 id="drawer-title">Главы</h2>
+      <button class="iconx" type="button" data-action="close-drawer" aria-label="Закрыть">×</button>
+    </div>
+    <div class="setrow">
+      <button type="button" data-action="theme-set" data-theme-id="pergament">Пергамен</button>
+      <button type="button" data-action="theme-set" data-theme-id="noche">Ночь</button>
+      <button type="button" data-action="theme-set" data-theme-id="campo">Поле</button>
+      <button type="button" data-action="size-down">А−</button>
+      <button type="button" data-action="size-up">А+</button>
+      <button type="button" data-action="measure">Строка</button>
+    </div>
+    <input class="drawer-search" id="drawer-q" type="search" placeholder="Найти главу" aria-label="Найти главу">
+    <ol class="dlist" id="drawer-list"></ol>
+    <h3 class="subhead">Закладки</h3>
+    <ul class="dlist" id="mark-list"></ul>
+    <h3 class="subhead">Заметки</h3>
+    <ul class="dlist" id="note-list"></ul>
+  </div>
+</div>
+<div class="help" id="help" hidden>
+  <div class="help-card" role="dialog" aria-labelledby="help-title">
+    <div class="drawer-head">
+      <h2 id="help-title">Клавиши</h2>
+      <button class="iconx" type="button" data-action="close-help" aria-label="Закрыть">×</button>
+    </div>
+    <ul class="keys">
+      <li><span>Следующая глава</span><kbd>N</kbd></li>
+      <li><span>Предыдущая</span><kbd>P</kbd></li>
+      <li><span>Закладка</span><kbd>B</kbd></li>
+      <li><span>Тема</span><kbd>T</kbd></li>
+      <li><span>Кегль</span><kbd>+ −</kbd></li>
+      <li><span>Ширина строки</span><kbd>M</kbd></li>
+      <li><span>Главы</span><kbd>C</kbd></li>
+      <li><span>Слушать</span><kbd>L</kbd></li>
+      <li><span>Поиск</span><kbd>/</kbd></li>
+    </ul>
+    <p class="empty-quiet">Кегль, тема, ширина строки, закладки и заметки остаются на этом устройстве.</p>
+  </div>
+</div>
+<button class="totop" type="button" data-action="top" hidden>Наверх</button>
+<p id="live" class="skip" aria-live="polite"></p>
+<script src="reader.js"></script>
+</body>
+</html>
