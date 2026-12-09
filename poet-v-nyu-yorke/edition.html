@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru" data-theme="parchment" data-fsize="m">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>О издании · Поэт в Нью-Йорке</title>
+<meta name="description" content="Что это — редакционные очерки, инструменты чтения, правила цитирования, краткая история публикаций." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,600;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+<script src="./theme-init.js"></script>
+</head>
+<body data-page="edition" data-nav-key="edition">
+<a class="skip" href="#main">Перейти к содержанию</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="./index.html"><span class="mark">✦</span><span class="word">Поэт в Нью-Йорке</span></a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a class="nav-home" data-nav-key="home" href="./index.html">Оглавление</a>
+      <a data-nav-key="bio" href="./bio.html">Поэт</a>
+      <a data-nav-key="people" href="./people.html">Персонажи и места</a>
+      <a data-nav-key="edition" href="./edition.html">О издании</a>
+    </nav>
+    <div class="tools" role="group" aria-label="Настройки чтения">
+      <button class="theme-btn" data-theme="parchment" aria-pressed="true" title="Пергамент" aria-label="Тема: Пергамент"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
+      <button class="theme-btn" data-theme="sepia" aria-pressed="false" title="Сепия" aria-label="Тема: Сепия"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.5 6 7.6 6 10.2A6 6 0 0 1 6 13.2C6 10.6 8.5 7.5 12 3Z"/></svg></button>
+      <button class="theme-btn" data-theme="midnight" aria-pressed="false" title="Ночь" aria-label="Тема: Ночь"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.8A8.5 8.5 0 1 1 11.2 3.6 7 7 0 0 0 20 12.8Z"/></svg></button>
+      <span class="fz-sep" aria-hidden="true"></span>
+      <button class="fz-btn" data-fs="in" title="Уменьшить шрифт" aria-label="Уменьшить шрифт"><span class="fz">А−</span></button>
+      <button class="fz-btn" data-fs="out" title="Увеличить шрифт" aria-label="Увеличить шрифт"><span class="fz">А+</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">О издании</p>
+      <h1><span class="ru">Как устроена эта книга</span><span class="es">Colophon</span></h1>
+      <p class="def">Редакционный очерк — не перевод, не адаптация, не публикация. Это самостоятельное чтение о путешествии, которое изменило Лорка, и о его поэме.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <article class="measure prose">
+      <h2><span class="hn">а</span>Что это</h2>
+      <p>Это многостраничное издание — десять эпизодов поэмы, плюс биография, хронология, персонажи, судьба книги, страницы цитат и это колофон. Каждый эпизод — подробный очерк: не пересказ текста, а попытка сказать, что видел и чувствовал Лорка.</p>
+
+      <h2><span class="hn">б</span>Как читать</h2>
+      <ul class="plain">
+        <li><strong>Слева вверху</strong> — логотип: «Поэт в Нью-Йорке».</li>
+        <li><strong>В шапке справа</strong> — темы, размер шрифта и инструменты чтения.</li>
+        <li><strong>Сверху</strong> — полоса прогресса: сколько вы уже прочитали.</li>
+        <li><strong>Внизу страницы</strong> — предыдущий и следующий эпизод.</li>
+        <li><strong>Отметка «Прочитано»</strong> — появляется автоматически, когда вы приходите к концу страницы.</li>
+      </ul>
+
+      <h2><span class="hn">в</span>Как цитировать</h2>
+      <p>Цитаты в этом издании приведены кратко, с указанием источника (название стиха, автор, раздел) и с интерпретативной целью. Русские переводы в очерках — редакционные, не тождественны переводам официальных изданий.</p>
+
+      <h2><span class="hn">г</span>Историчность</h2>
+      <p>Исторические даты и факты основаны на публичных источниках: выставке «Back Tomorrow» в Нью-Йоркской Публичной Библиотеке (Fundación Federico García Lorca, 2013) и на академических и справочных материалах о поездке.</p>
+
+      <h2><span class="hn">д</span>Источники</h2>
+      <p>Издание · по мотивам NYPL/Fundación «Back Tomorrow» (2013), Fundación Federico García Lorca и NYPL. Редакционные очерки — по следам этих материалов, свежие, но честно отмеченные.</p>
+
+      <div class="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+        <span><strong>Заметь.</strong> Это редакционный очерк — не произведение или официальное издание. При цитировании ссылайтесь на него как на самостоятельный очерк, не как на «сокращенный перевод поэмы».</span>
+      </div>
+    </article>
+  </div>
+
+  <nav class="pn wrap" aria-label="Навигация">
+    <a class="prev" href="./quotes.html"><span class="k">← Назад</span><span class="t">Строки и очерки</span></a>
+    <a class="next" href="./index.html"><span class="k">Завершить →</span><span class="t">Оглавление</span></a>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div><h4>Федерико Гарсиа Лорка</h4><p>Гранада, 1898–1936. Поэт, драматург, рисовальщик.</p></div>
+    <div><h4>Навигация</h4><ul><li><a href="./index.html">Оглавление</a></li><li><a href="./v1.html">Начало чтения</a></li><li><a href="./people.html">Персонажи и места</a></li></ul></div>
+    <div><h4>Об издании</h4><ul><li><a href="./bio.html">Поэт</a></li><li><a href="./manuscript.html">Рукопись и судьба книги</a></li><li><a href="./quotes.html">Строки и очерки</a></li></ul></div>
+    <div class="foot-bottom"><span>Издание-путешествие · короткие цитаты из оригинала с атрибуцией</span><span>Поэт в Нью-Йорке · 1929–1930</span></div>
+  </div>
+</footer>
+
+<script src="./site.js" defer></script>
+</body>
+</html>

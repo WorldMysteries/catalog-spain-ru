@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru" data-theme="parchment" data-fsize="m">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>07 · Возвращение в город · Поэт в Нью-Йорке</title>
+<meta name="description" content="Седьмая часть поэмы — Vuelta a la ciudad: три стиха о Нью-Йорке, еврейском кладбище и распятии; посвящение Antonio Hernández Soriano." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,600;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+<script src="./theme-init.js"></script>
+</head>
+<body data-page="v7" data-nav-key="part">
+<a class="skip" href="#main">Перейти к содержанию</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="./index.html"><span class="mark">✦</span><span class="word">Поэт в Нью-Йорке</span></a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a class="nav-home" data-nav-key="home" href="./index.html">Оглавление</a>
+      <a data-nav-key="bio" href="./bio.html">Поэт</a>
+      <a data-nav-key="people" href="./people.html">Персонажи и места</a>
+      <a data-nav-key="edition" href="./edition.html">О издании</a>
+    </nav>
+    <div class="tools" role="group" aria-label="Настройки чтения">
+      <button class="theme-btn" data-theme="parchment" aria-pressed="true" title="Пергамент" aria-label="Тема: Пергамент"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
+      <button class="theme-btn" data-theme="sepia" aria-pressed="false" title="Сепия" aria-label="Тема: Сепия"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.5 6 7.6 6 10.2A6 6 0 0 1 6 13.2C6 10.6 8.5 7.5 12 3Z"/></svg></button>
+      <button class="theme-btn" data-theme="midnight" aria-pressed="false" title="Ночь" aria-label="Тема: Ночь"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.8A8.5 8.5 0 1 1 11.2 3.6 7 7 0 0 0 20 12.8Z"/></svg></button>
+      <span class="fz-sep" aria-hidden="true"></span>
+      <button class="fz-btn" data-fs="in" title="Уменьшить шрифт" aria-label="Уменьшить шрифт"><span class="fz">А−</span></button>
+      <button class="fz-btn" data-fs="out" title="Увеличить шрифт" aria-label="Увеличить шрифт"><span class="fz">А+</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Эпизод 07 · Vuelta a la ciudad</p>
+      <h1><span class="ru">Возвращение в город</span><span class="es">Vuelta a la ciudad</span></h1>
+      <p class="def">Три стиха о городе, в который Лорка волёю вернулся: еврейское кладбище, город и распятие — те же образы, которые он видел полгода назад.</p>
+    </div>
+  </section>
+  <div class="meta-strip">
+    <div class="wrap">
+      <span class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>3 стиха</span>
+      <span class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2.5"/></svg>6 мин чтения</span>
+      <span class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 3l2.4 5.2 5.6.5-4.2 3.7 1.3 5.5L12 15.4l-5.1 2.5 1.3-5.5L4 8.7l5.6-.5z"/></svg>Посвящается Antonio Hernández Soriano</span>
+      <span class="spacer"></span>
+      <button class="bm-btn" id="bmBtn" type="button" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 2.5h12a1 1 0 0 1 1 1V21l-7-5.2L5 21V3.5a1 1 0 0 1 1-1Z"/></svg>
+        <span class="lbl">В закладки</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <article class="measure prose">
+      <p class="dropcap">21 сентября 1929 года Лорка вернулся в Columbia — в John Jay Hall — и с тех пор пишет уже о том, что видел и понял в Нью-Йорке. Эту часть нельзя считать возвращением к месту: это возвращение к городу, где он остался, где выразил себя и где остался с сильной медитацией.</p>
+
+      <h2><span class="hn">а</span>Три стиха</h2>
+      <ul class="poem-list">
+        <li><span class="n">1</span><span class="nm">Nueva York</span><span class="rt">«Нью-Йорк»</span></li>
+        <li><span class="n">2</span><span class="nm">Cementerio judío</span><span class="rt">«Еврейское кладбище»</span></li>
+        <li><span class="n">3</span><span class="nm">Crucifixión</span><span class="rt">«Распятие»</span></li>
+      </ul>
+
+      <blockquote class="stanza">
+        <p class="es">Las alegres fiebres huyeron a las maromas de los barcos<br />y el judío empujó la verja con el pudor helado<br />del interior de la lechuga.</p>
+        <p>«Cementerio judío»: первое, что приходит в голову — не смерть, а стыд. Еврей, который почувствовал леденящий стыд своего тела среди густоты, — это одновременно и антично, и современно.</p>
+      </blockquote>
+
+      <blockquote class="stanza">
+        <p class="es">Los niños de Cristo dormían,<br />y el agua era una paloma,<br />y la madera era una garza,<br />y el plomo era un colibrí.</p>
+        <p>Стихотворение здесь движется к одному и тому же: мир, в котором дети не понимают происходящего — и видят чудеса.</p>
+      </blockquote>
+
+      <h2><span class="hn">б</span>Что стоит заметить</h2>
+      <p>«Cementerio judío» — в большинстве изданий одна из глав этой части. Но оно не есть описание смерти: это описание того, что смерть, приходя, не уступает. Интересно, что «Crucifixión», хотя и наиболее религиозный из этой группы, остаётся осторожным в своей форме: здесь нет жеста жертвы, есть лишь жест, который мы видите в зеркале.</p>
+      <p>Эти стихи не принадлежат к «героическим» — они принадлежат к внутреннему состоянию человека, который снова видел город, но уже не может быть в нём доволен.</p>
+
+      <div class="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+        <span><strong>Примечание.</strong> Дата написания «Cementerio judío» (New York, 18 января 1930) заставляет думать, что книга была не только местом тяжёлых воспоминаний, но и — тем, что Лорка хотел в ней оставить.</span>
+      </div>
+    </article>
+  </div>
+
+  <nav class="pn wrap" aria-label="Навигация по эпизодам">
+    <a class="prev" href="./v6.html"><span class="k">← Назад</span><span class="t">06 · Введение в смерть</span></a>
+    <a class="next" href="./v8.html"><span class="k">Далее →</span><span class="t">08 · Две оды</span></a>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div><h4>Федерико Гарсиа Лорка</h4><p>Гранада, 1898–1936. Поэт, драматург, рисовальщик. Три темы у него: город, страсть и смерть.</p></div>
+    <div><h4>Навигация</h4><ul><li><a href="./index.html">Оглавление</a></li><li><a href="./v1.html">Начало чтения</a></li><li><a href="./people.html">Персонажи и места</a></li><li><a href="./edition.html">О издании</a></li></ul></div>
+    <div><h4>Об издании</h4><ul><li><a href="./timeline.html">Хронология путешествия</a></li><li><a href="./manuscript.html">Рукопись и судьба книги</a></li><li><a href="./quotes.html">Строки и очерки</a></li></ul></div>
+    <div class="foot-bottom"><span>Издание-путешествие · короткие цитаты из оригинала с атрибуцией</span><span>Поэт в Нью-Йорке · 1929–1930</span></div>
+  </div>
+</footer>
+
+<script src="./site.js" defer></script>
+</body>
+</html>
