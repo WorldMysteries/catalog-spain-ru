@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Антонио Мачадо — Поля Кастилии</title>
+<meta name="description" content="Антонио Мачадо, «Поля Кастилии» (Campos de Castilla): испанский оригинал и русский перевод, удобное чтение.">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f0; --fg:#2a251e; --muted:#7d7263; --accent:#8c3b1e;
+  --card:#fffdf8; --line:#e5dccb; --side:#f1ebdd; --fs:20px;
+}
+[data-theme="sepia"]{
+  --bg:#f3e9d2; --fg:#3a2e1d; --muted:#86775b; --accent:#8c3b1e;
+  --card:#f8f0dc; --line:#d9c9a6; --side:#ebdfc4;
+}
+[data-theme="dark"]{
+  --bg:#16140f; --fg:#e8e1d2; --muted:#9a8f7b; --accent:#e3a577;
+  --card:#201c15; --line:#3a3328; --side:#1c1912;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:"PT Serif",Georgia,serif;min-height:100vh;transition:background .3s,color .3s;-webkit-font-smoothing:antialiased}
+.ui{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.muted{color:var(--muted)}
+a{color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+a.card{display:block;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(40,30,10,.09)}
+.btn-primary{background:var(--accent);color:#fff;padding:.7rem 1.25rem;border-radius:10px;font-family:Inter,sans-serif;font-weight:500;text-decoration:none;display:inline-block}
+.btn-ghost{border:1px solid var(--line);padding:.7rem 1.25rem;border-radius:10px;font-family:Inter,sans-serif;color:var(--fg);text-decoration:none;display:inline-block;background:transparent}
+.btn-primary:hover,.btn-ghost:hover{opacity:.88}
+
+header.site{position:sticky;top:0;z-index:40;height:3.5rem;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.site .wrap{max-width:1200px;margin:0 auto;padding:0 1rem;height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header.site a.brand{font-family:Inter,sans-serif;font-weight:600;color:var(--fg);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.site nav{display:flex;align-items:center;gap:1.1rem;font-family:Inter,sans-serif;font-size:.9rem}
+header.site nav a{color:var(--fg);text-decoration:none;opacity:.8}
+header.site nav a:hover{opacity:1;color:var(--accent)}
+#toc-btn{display:none;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:.3rem .7rem;font-family:Inter,sans-serif;font-size:.85rem;cursor:pointer}
+
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:60;transition:width .1s linear}
+
+.layout{max-width:1200px;margin:0 auto;display:flex;gap:2.5rem;padding:0 1rem;align-items:flex-start}
+#sidebar{width:16.5rem;flex-shrink:0;position:sticky;top:4.5rem;max-height:calc(100vh - 5.5rem);overflow-y:auto;padding:1.5rem 0 2rem;scrollbar-width:thin}
+main#app{flex:1;min-width:0;padding:2.5rem 0 4rem}
+.toc-head{font-family:Inter,sans-serif;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:1.3rem 0 .4rem;padding-left:.6rem}
+.toc-head:first-child{margin-top:0}
+.toc-link{display:block;padding:.4rem .6rem;border-radius:8px;font-size:.93rem;line-height:1.35;text-decoration:none;color:var(--fg);font-family:"PT Serif",Georgia,serif}
+.toc-link:hover{background:var(--side)}
+.toc-link.active{background:var(--accent);color:#fff}
+.toc-link .n{font-family:Inter,sans-serif;font-size:.7rem;opacity:.6;margin-right:.35rem}
+
+.seg{display:inline-flex;align-items:center;gap:.2rem;border:1px solid var(--line);border-radius:10px;padding:.2rem;background:var(--card);flex-wrap:wrap}
+.seg button{border:0;background:transparent;color:var(--fg);padding:.35rem .7rem;border-radius:7px;font-family:Inter,sans-serif;font-size:.85rem;cursor:pointer;min-width:2rem}
+.seg button:hover{background:var(--side)}
+.seg button.active{background:var(--accent);color:#fff}
+.seg .fsv{font-family:Inter,sans-serif;font-size:.8rem;min-width:2.2rem;text-align:center;color:var(--muted)}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;padding:.7rem;margin-top:1.8rem}
+
+.row{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.lbl{font-family:Inter,sans-serif;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:.6rem;border-bottom:1px solid var(--line);margin-bottom:1.2rem}
+.col-es,.col-ru{font-size:var(--fs);line-height:1.8;white-space:pre-line;color:var(--fg)}
+.col-es{font-style:normal}
+.col-ru{font-family:"PT Serif",Georgia,serif}
+.stanza{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;padding:0 0 1.9rem;margin-bottom:1.9rem;border-bottom:1px dashed var(--line)}
+.stanza:last-child{border-bottom:0;margin-bottom:0}
+body[data-mode="es"] .stanza,body[data-mode="ru"] .stanza{grid-template-columns:1fr}
+body[data-mode="es"] .row,body[data-mode="ru"] .row{grid-template-columns:1fr}
+body[data-mode="es"] .col-ru,body[data-mode="ru"] .col-es{display:none}
+body[data-mode="es"] .lbl.col-ru,body[data-mode="ru"] .lbl.col-es{display:none}
+body[data-mode="es"] .col-es,body[data-mode="ru"] .col-ru{font-size:calc(var(--fs) + 2px)}
+@media (max-width:767px){
+  body[data-mode="both"] .stanza,body[data-mode="both"] .row{grid-template-columns:1fr;gap:1rem}
+  body[data-mode="both"] .stanza .col-ru{color:var(--muted)}
+  .toolbar{justify-content:center}
+}
+
+.note{margin-top:2.5rem;padding:1.2rem 1.4rem;border-left:3px solid var(--accent);background:var(--side);border-radius:0 10px 10px 0;font-size:1rem;line-height:1.7}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:3.5rem}
+.pn a{padding:1rem 1.2rem}
+
+.doc{font-size:1.1rem;line-height:1.85}
+.doc p{margin:1rem 0}
+.doc h2{font-family:Inter,sans-serif;font-weight:700;font-size:1.45rem;margin:2.6rem 0 .6rem;line-height:1.25}
+.doc h2:first-child{margin-top:0}
+.doc .lead{font-size:1.25rem;line-height:1.7}
+.doc ul{list-style:none;padding:0;margin:1rem 0}
+.doc ul li{padding:.55rem 0 .55rem 1.2rem;position:relative;border-bottom:1px solid var(--line)}
+.doc ul li:before{content:"";position:absolute;left:0;top:1.2rem;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.timeline li{display:grid;grid-template-columns:5.2rem 1fr;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.timeline .y{font-family:Inter,sans-serif;font-weight:600;color:var(--accent);font-size:1rem;padding-top:.15rem}
+.timeline p{margin:0;font-size:1.04rem;line-height:1.65}
+.timeline{list-style:none;padding:0;margin:1rem 0}
+.quote{border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1.3rem;margin:1.6rem 0;font-style:italic}
+
+footer.site{border-top:1px solid var(--line);margin-top:2rem}
+
+@media (max-width:1023px){
+  #toc-btn{display:inline-block}
+  #sidebar{display:none;position:fixed;top:3.5rem;left:0;right:0;bottom:0;width:auto;max-height:none;background:var(--bg);z-index:45;padding:1rem 1.25rem 3rem;border-top:1px solid var(--line)}
+  #sidebar.open{display:block}
+  .layout{gap:0}
+  header.site nav a.hide-sm{display:none}
+}
+@media (max-width:640px){
+  .pn{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+}
+.hl{background:color-mix(in srgb,var(--accent) 20%,transparent);border-radius:3px}
+</style>
+</head>
+<body data-mode="both">
+
+<div id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#/">Антонио Мачадо · Поля Кастилии</a>
+    <nav>
+      <a class="hide-sm" href="#/book">О книге</a>
+      <a class="hide-sm" href="#/author">Об авторе</a>
+      <button id="toc-btn" type="button">Содержание</button>
+    </nav>
+  </div>
+</header>
+
+<div class="layout">
+  <aside id="sidebar" aria-label="Содержание"></aside>
+  <main id="app"></main>
+</div>
+
+<footer class="site">
+  <div class="layout" style="display:block;padding-top:2rem;padding-bottom:2.5rem">
+    <p class="ui text-sm muted" style="font-family:Inter,sans-serif;font-size:.85rem;line-height:1.7;max-width:60rem">
+      Испанские тексты — Antonio Machado, <em>Campos de Castilla</em> (1912–1917), по открытому изданию <em>Poesías completas</em> (Espasa-Calpe, 1955). Русские переводы подготовлены для этого издания. Некоторые стихотворения даны в сокращении — это отмечено в примечаниях.
+    </p>
+  </div>
+</footer>
+
+<script>
+/* ===================== ДАННЫЕ ===================== */
+
+const SECTIONS = [
+  { id: 'portrait', title: 'Автопортрет' },
+  { id: 'castile',  title: 'Кастилия' },
+  { id: 'soria',    title: 'Поля Сории' },
+  { id: 'elegy',    title: 'Элегии' },
+  { id: 'proverbs', title: 'Пословицы и песни' },
+  { id: 'parables', title: 'Параболы' }
+];
+
+const st = (es, ru) => ({ es, ru });
+
+const POEMS = [
+  {
+    id: 'retrato', section: 'portrait', title: 'Портрет', original: 'Retrato',
+    stanzas: [
+      st(`Mi infancia son recuerdos
+de un patio de Sevilla,
+y un huerto claro donde madura el limonero;
+mi juventud, veinte años en tierras de Castilla;
+mi historia, algunos casos que recordar no quiero.`,
+`Моё детство — воспоминания
+о дворике в Севилье
+и светлом садике, где зреет лимонное дерево;
+моя юность — двадцать лет на кастильских землях;
+моя история — случаи, что вспоминать не хочу.`),
+      st(`Ni un seductor Mañara, ni un Bradomín he sido
+-ya conocéis mi torpe aliño indumentario-,
+más recibí la flecha que me asignó Cupido,
+y amé cuanto ellas puedan tener de hospitalario.`,
+`Ни соблазнитель Маньара, ни Брадомин — я не был
+(вы знаете мой неуклюжий наряд),
+но стрелу, что назначил мне Купидон, я принял
+и любил всё, что в них есть гостеприимного.`),
+      st(`Hay en mis venas gotas de sangre jacobina,
+pero mi verso brota de manantial sereno;
+y, más que un hombre al uso que sabe su doctrina,
+soy, en el buen sentido de la palabra, bueno.`,
+`В моих жилах — капли якобинской крови,
+но стих мой бьёт из безмятежного родника;
+и больше, чем человек, что знает свою доктрину,
+я, в добром смысле слова, — добр.`),
+      st(`Adoro la hermosura, y en la moderna estética
+corté las viejas rosas del huerto de Ronsard;
+mas no amo los afeites de la actual cosmética,
+ni soy un ave de esas del nuevo gay-trinar.`,
+`Обожаю красоту, и в современной эстетике
+срезал я старые розы из сада Ронсара;
+но не люблю румян нынешней косметики
+и не я из тех пташек, что щебечут на новомодный лад.`),
+      st(`Desdeño las romanzas de los tenores huecos
+y el coro de los grillos que cantan a la luna.
+A distinguir me paro las voces de los ecos,
+y escucho solamente, entre las voces, una.`,
+`Презираю романсы пустых теноров
+и хор сверчков, что поют луне.
+Различать голоса эха я не стану —
+и слушаю среди голосов лишь один.`),
+      st(`¿Soy clásico o romántico? No sé. Dejar quisiera
+mi verso, como deja el capitán su espada:
+famosa por la mano viril que la blandiera,
+no por el docto oficio del forjador preciada.`,
+`Классик я или романтик? Не знаю. Хотел бы оставить
+свой стих, как капитан оставляет свой меч:
+прославленный рукой мужественной, что его держала,
+а не искусством кузнеца, ценимый.`),
+      st(`Converso con el hombre que siempre va conmigo
+-quien habla solo espera hablar a Dios un día-;
+mi soliloquio es plática con ese buen amigo
+que me enseñó el secreto de la filantropía.`,
+`Беседую с человеком, что всегда идёт со мной —
+ведь тот, кто говорит сам с собой, надеется однажды говорить с Богом;
+мой монолог — беседа с тем добрым другом,
+что научил меня секрету человеколюбия.`),
+      st(`Y al cabo, nada os debo; debéisme cuanto he escrito.
+A mi trabajo acudo, con mi dinero pago
+el traje que me cubre y la mansión que habito,
+el pan que me alimenta y el lecho en donde yago.`,
+`И в конце концов, я ничего вам не должен; вам должно всё, что я написал.
+К своему труду я обращаюсь, на свои деньги плачу
+за одежду, что меня укрывает, и за дом, где живу,
+за хлеб, что меня кормит, и за ложе, где лежу.`),
+      st(`Y cuando llegue el día del último viaje,
+y esté al partir la nave que nunca ha de tornar,
+me encontraréis a bordo ligero de equipaje,
+casi desnudo, como los hijos de la mar.`,
+`И когда придёт день последнего плавания
+и корабль, что никогда не вернётся, будет готов отплыть,
+вы найдёте меня на борту, налегке, без багажа,
+почти нагим, как сыновья моря.`)
+    ]
+  },
+
+  {
+    id: 'orillas-duero', section: 'castile', title: 'На берегах Дуэро', original: 'A orillas del Duero',
+    note: 'Публикуется в сокращении: даны ключевые части поэмы, описательные строфы опущены.',
+    stanzas: [
+      st(`Mediaba el mes de julio. Era un hermoso día.
+Yo, solo, por las quiebras del pedregal subía,
+buscando los recodos de sombra, lentamente.
+A trechos me paraba para enjugar mi frente
+y dar algún respiro al pecho jadeante;`,
+`Была середина июля. Прекрасный выдался день.
+Один, по расщелинам каменистой кручи я поднимался,
+медленно выискивая уголки тени.
+Порой останавливался, чтобы отереть лоб
+и перевести дух в груди, что тяжело вздымалась;`),
+      st(`El Duero cruza el corazón
+de roble de Iberia y de Castilla.
+¡Oh, tierra triste y noble,
+la de los altos llanos y yermos y roquedas,
+de campos sin arados, regatos ni arboledas;
+decrépitas ciudades, caminos sin mesones,
+y atónitos palurdos sin danzas ni canciones
+que aun van, abandonando el mortecino hogar,
+como tus largos ríos, Castilla, hacia la mar!`,
+`Дуэро пересекает дубовое сердце
+Иберии и Кастилии.
+О, печальная и благородная земля,
+высоких равнин, пустошей и скал,
+полей без плуга, без ручьёв и рощ;
+дряхлых городов, дорог без постоялых дворов
+и ошеломлённых мужиков без плясок и песен,
+что всё ещё уходят, покидая тусклый очаг,
+как твои длинные реки, Кастилия, — к морю!`),
+      st(`Castilla miserable, ayer dominadora,
+envuelta en sus andrajos desprecia cuanto ignora.
+¿Espera, duerme o sueña? ¿La sangre derramada
+recuerda, cuando tuvo la fiebre de la espada?`,
+`Кастилия, несчастная, некогда владычица,
+в своих лохмотьях презирает всё, чего не знает.
+Ждёт, спит или грезит? Помнит ли пролитую кровь,
+когда в ней горела лихорадка меча?`),
+      st(`Todo se mueve, fluye, discurre, corre o gira;
+cambian la mar y el monte y el ojo que los mira.`,
+`Всё движется, течёт, бежит, мчится или вертится;
+меняются море и гора, и взгляд, что на них смотрит.`),
+      st(`El sol va declinando. De la ciudad lejana
+me llega un armonioso tañido de campana
+-ya irán a su rosario las enlutadas viejas-.
+De entre las peñas salen dos lindas comadrejas;
+me miran y se alejan, huyendo, y aparecen
+de nuevo ¡tan curiosas!... Los campos se obscurecen.
+Hacia el camino blanco está el mesón abierto
+al campo ensombrecido y al pedregal desierto.`,
+`Солнце клонится к закату. Из далёкого города
+доносится мне мелодичный звон колокола —
+уже старухи в трауре идут к вечерней молитве.
+Из-за камней выбегают две хорошенькие ласки;
+смотрят на меня, убегают, и снова появляются —
+такие любопытные!.. Поля темнеют.
+К белой дороге обращена открытая гостиница,
+к тёмному полю и пустынной щебёнке.`)
+    ]
+  },
+
+  {
+    id: 'loco', section: 'castile', title: 'Безумец', original: 'Un loco',
+    stanzas: [
+      st(`Es una tarde mustia y desabrida
+de un otoño sin frutos, en la tierra estéril y raída
+donde la sombra de un centauro yerra.`,
+`Тусклый и унылый вечер
+бесплодной осени, на земле иссохшей и выцветшей,
+где блуждает тень кентавра.`),
+      st(`Por un camino en la árida llanura,
+entre álamos marchitos,
+a solas con su sombra y su locura
+va el loco, hablando a gritos.`,
+`По дороге через иссохшую равнину,
+меж увядших тополей,
+наедине со своей тенью и своим безумием
+идёт безумец, крича во весь голос.`),
+      st(`Lejos se ven sombríos estepares,
+colinas con malezas y cambrones,
+y ruinas de viejos encinares,
+coronando los agrios serrijones.`,
+`Вдали видны мрачные степи,
+холмы, заросшие бурьяном и дроком,
+и руины старых дубрав,
+венчающих суровые гряды.`),
+      st(`El loco vocifera
+a solas con su sombra y su quimera.
+Es horrible y grotesca su figura;
+flaco, sucio, maltrecho y mal rapado,
+ojos de calentura
+iluminan su rostro demacrado.`,
+`Безумец кричит
+наедине со своей тенью и химерой.
+Ужасна и гротескна его фигура:
+худой, грязный, израненный и плохо остриженный,
+глаза в лихорадке
+освещают его изнурённое лицо.`),
+      st(`Huye de la ciudad... Pobres maldades,
+misérrimas virtudes y quehaceres
+de chulos aburridos, y ruindades
+de ociosos mercaderes.`,
+`Бежит из города... Жалкие пороки,
+ничтожные добродетели и занятия
+скучающих щёголей и подлости
+праздных торговцев.`),
+      st(`Por los campos de Dios el loco avanza.
+Tras la tierra esquelética y sequiza
+—rojo de herrumbre y pardo de ceniza—
+hay un sueño de lirio en lontananza.`,
+`По Божьим полям идёт безумец.
+За иссохшей, истощённой землёй —
+ржавой от ржавчины, серой от пепла —
+вдали мерещится лилейный сон.`),
+      st(`Huye de la ciudad. ¡El tedio urbano!
+—¡carne triste y espíritu villano!—.
+No fue por una trágica amargura
+esta alma errante desgajada y rota;
+purga un pecado ajeno: la cordura,
+la terrible cordura del idiota.`,
+`Бежит из города. Городская скука!
+— грустная плоть и подлая душа! —
+Не от трагической горечи
+эта блуждающая душа, оторванная и сломленная:
+она искупает чужой грех — здравомыслие,
+страшное здравомыслие идиота.`)
+    ]
+  },
+
+  {
+    id: 'campos-soria', section: 'soria', title: 'Поля Сории', original: 'Campos de Soria',
+    stanzas: [
+      st(`¡Oh, sí! Conmigo vais, campos de Soria,
+tardes tranquilas, montes de violeta,
+alamedas del río, verde sueño
+del suelo gris y de la parda tierra,
+agria melancolía
+de la ciudad decrépita.
+
+Me habéis llegado al alma,
+¿o acaso estabais en el fondo de ella?`,
+`О, да! Вы со мной, поля Сории,
+тихие вечера, фиалковые горы,
+тополиные аллеи у реки, зелёный сон
+серой земли и бурой почвы,
+горькая меланхолия
+дряхлого города.
+
+Вы дошли до моей души —
+или же были на её дне?`),
+      st(`¡Gentes del alto llano
+numantino
+que a Dios guardáis como cristianas viejas,
+que el sol de España os llene
+de alegría, de luz y de riqueza!`,
+`Люди высокой нумантинской равнины,
+что храните Бога, как старые христиане,
+пусть испанское солнце наполнит вас
+радостью, светом и богатством!`)
+    ]
+  },
+
+  {
+    id: 'caminos', section: 'soria', title: 'Дороги', original: 'Caminos',
+    stanzas: [
+      st(`Yo voy soñando caminos
+de la tarde. ¡Las colinas
+doradas, los verdes pinos,
+las polvorientas encinas!
+¿Adónde el camino irá?
+Yo voy cantando, viajero,
+a lo largo del sendero...
+—La tarde cayendo está—.`,
+`Я иду, мечтая о дорогах
+вечернего часа. Золотые холмы,
+зелёные сосны,
+пыльные дубы!
+Куда же ведёт дорога?
+Я иду, путник, напевая
+вдоль тропы...
+— Вечер уже ложится. —`),
+      st(`En el corazón tenía
+la espina de una pasión;
+logré arrancármela un día;
+ya no siento el corazón.`,
+`В сердце моём была
+заноза страсти;
+однажды я сумел её вырвать —
+и больше не чувствую сердца.`),
+      st(`Y todo el campo un momento
+se queda, mudo y sombrío,
+meditando. Suena el viento
+en los álamos del río.`,
+`И всё поле на миг
+замирает, немое и хмурое,
+размышляя. Шумит ветер
+в тополях у реки.`)
+    ]
+  },
+
+  {
+    id: 'senor', section: 'elegy', title: '«Господи, ты вырвал у меня…»', original: 'Señor, ya me arrancaste',
+    stanzas: [
+      st(`Señor, ya me arrancaste lo que yo más quería.
+Oye otra vez, Dios mío, mi corazón clamar.
+Tu voluntad se hizo, Señor, contra la mía.
+Señor, ya estamos solos mi corazón y el mar.`,
+`Господи, ты вырвал у меня то, что я любил больше всего.
+Услышь же снова, Боже мой, как кричит моё сердце.
+Твоя воля исполнилась, Господи, вопреки моей.
+Господи, мы остались одни — моё сердце и море.`)
+    ]
+  },
+
+  {
+    id: 'olmo-seco', section: 'elegy', title: 'Старому вязу', original: 'A un olmo seco',
+    note: 'Стихотворение написано в Сории, в годы болезни Леоноры. Вяз, расколотый молнией, но пустивший зелёную ветвь, — образ надежды на весеннее чудо.',
+    stanzas: [
+      st(`Al olmo viejo, hendido por el rayo
+y en su mitad podrido,
+con las lluvias de abril y el sol de mayo
+algunas hojas verdes le han salido.`,
+`Старому вязу, расколотому молнией
+и в сердцевине гнилому,
+весенние дожди апреля и майское солнце
+вывели несколько зелёных листочков.`),
+      st(`¡El olmo centenario en la colina
+que lame el Duero! Un musgo amarillento
+le mancha la corteza blanquecina
+al tronco carcomido y polvoriento.
+No será, cual los álamos cantores
+que guardan el camino y la ribera,
+habitado de pardos ruiseñores.
+Ejército de hormigas en hilera
+va trepando por él, y en sus entrañas
+urden sus telas grises las arañas.`,
+`Вековой вяз на холме,
+что омывает Дуэро! Жёлтый мох
+покрывает его белёсую кору,
+изъеденный ствол, пыльный и трухлявый.
+Не станет он, как тополя-певцы,
+что стерегут дорогу и берег,
+обителью бурых соловьёв.
+Армия муравьёв цепочкой
+карабкается по нему, а в его недрах
+плетут серые сети пауки.`),
+      st(`Antes que te derribe, olmo del Duero,
+con su hacha el leñador, y el carpintero
+te convierta en melena de campana,
+lanza de carro o yugo de carreta;
+antes que rojo en el hogar, mañana,
+ardas en alguna mísera caseta,
+al borde de un camino;
+antes que te descuaje un torbellino
+y tronche el soplo de las sierras blancas;
+antes que el río hasta la mar te empuje
+por valles y barrancas,
+olmo, quiero anotar en mi cartera
+la gracia de tu rama verdecida.
+Mi corazón espera
+también, hacia la luz y hacia la vida,
+otro milagro de la primavera.`,
+`Прежде чем срубит тебя, вяз Дуэро,
+топором дровосек, и плотник
+обратит тебя в балку колокола,
+в оглоблю телеги или ярмо для упряжки;
+прежде чем завтра, пылая в очаге,
+ты сгоришь в какой-нибудь убогой хижине
+у края дороги; прежде чем тебя вырвет с корнем вихрь
+и сломает дыхание белых гор;
+прежде чем река понесёт тебя к морю
+по долинам и оврагам,
+вяз, я хочу записать в свой блокнот
+прелесть твоей зазеленевшей ветви.
+Моё сердце ждёт также,
+к свету и к жизни,
+ещё одного чуда весны.`)
+    ]
+  },
+
+  {
+    id: 'prov-21', section: 'proverbs', title: 'Сон о Боге', original: 'Proverbios y cantares · XXI',
+    stanzas: [
+      st(`Ayer soñé que veía
+a Dios y que a Dios hablaba;
+y soñé que Dios me oía...
+Después soñé que soñaba.`,
+`Вчера мне снилось, что я вижу Бога
+и говорю с Богом;
+и снилось, что Бог меня слушает...
+А потом мне снилось, что я мечтаю.`)
+    ]
+  },
+
+  {
+    id: 'prov-28', section: 'proverbs', title: 'Две битвы', original: 'Proverbios y cantares · XXVIII',
+    stanzas: [
+      st(`Todo hombre tiene dos batallas que pelear:
+en sueños lucha con Dios;
+y despierto, con el mar.`,
+`У каждого человека две битвы, которые ему предстоит выиграть:
+во сне он борется с Богом,
+а наяву — с морем.`)
+    ]
+  },
+
+  {
+    id: 'caminante', section: 'proverbs', title: 'Путник, нет пути', original: 'Proverbios y cantares · XXIX',
+    note: 'Один из самых известных текстов испанской поэзии XX века. В 1969 году Жоан Мануэль Серрат положил его на музыку.',
+    stanzas: [
+      st(`Caminante, son tus huellas
+el camino y nada más;
+caminante, no hay camino,
+se hace camino al andar.`,
+`Путник, твои следы —
+это дорога, и больше ничего;
+путник, нет пути,
+путь создаётся идя.`),
+      st(`Al andar se hace el camino,
+y al volver la vista atrás
+se ve la senda que nunca
+se ha de volver a pisar.`,
+`Идя, создаёшь ты дорогу,
+и, оглянувшись назад,
+видишь тропу, по которой
+уже никогда не ступишь вновь.`),
+      st(`Caminante, no hay camino,
+sino estelas en la mar.`,
+`Путник, нет пути —
+лишь следы за кормой в море.`)
+    ]
+  },
+
+  {
+    id: 'prov-33', section: 'proverbs', title: 'Кузница', original: 'Proverbios y cantares · XXXIII',
+    stanzas: [
+      st(`Soñé a Dios como una fragua
+de fuego, que ablanda el hierro,
+como un forjador de espadas,
+como un bruñidor de aceros,
+que iba firmando en las hojas
+de luz: Libertad. - Imperio.`,
+`Мне снился Бог как кузница огня,
+что размягчает железо,
+как кузнец мечей,
+как полировщик стали,
+что подписывал на листах света:
+«Свобода. — Империя».`)
+    ]
+  },
+
+  {
+    id: 'prov-46', section: 'proverbs', title: 'Тревога', original: 'Proverbios y cantares · XLVI',
+    stanzas: [
+      st(`Anoche soñé que oía
+a Dios, gritándome: ¡Alerta!
+Luego era Dios quien dormía,
+y yo gritaba: ¡Despierta!`,
+`Прошлой ночью мне снилось, что я слышу Бога:
+он кричит мне: «Тревога!»
+Потом уже Бог спал,
+а я кричал: «Проснись!»`)
+    ]
+  },
+
+  {
+    id: 'prov-53', section: 'proverbs', title: 'Испанчик', original: 'Proverbios y cantares · LIII',
+    note: 'Одно из самых цитируемых стихотворений о «двух Испаниях» — центральной теме поколения 98 года.',
+    stanzas: [
+      st(`Ya hay un español que quiere
+vivir y a vivir empieza,
+entre una España que muere
+y otra España que bosteza.`,
+`Вот испанец, что хочет жить и начинает жить
+между Испанией, что умирает,
+и другой Испанией, что зевает.`),
+      st(`Españolito que vienes
+al mundo, te guarde Dios.
+Una de las dos Españas
+ha de helarte el corazón.`,
+`Испанчик, что приходишь в мир —
+пусть хранит тебя Бог.
+Одна из двух Испаний
+должна заморозить твоё сердце.`)
+    ]
+  },
+
+  {
+    id: 'parab-3', section: 'parables', title: 'Моряк-садовник', original: 'Parábolas · III',
+    stanzas: [
+      st(`Érase de un marinero
+que hizo un jardín junto al mar,
+y se metió a jardinero.
+Estaba el jardín en flor,
+y el jardinero se fue
+por esos mares de Dios.`,
+`Был один моряк,
+что разбил сад у самого моря
+и сам стал садовником.
+Сад цвёл,
+а садовник ушёл
+по этим морям Божьим.`)
+    ]
+  },
+
+  {
+    id: 'parab-5', section: 'parables', title: 'Исповедание веры', original: 'Parábolas · Profesión de fe',
+    stanzas: [
+      st(`Dios no es el mar, está en el mar, riela
+como luna en el agua, o aparece
+como una blanca vela;
+en el mar se despierta o se adormece.
+Creó la mar, y nace
+de la mar cual la nube y la tormenta;
+es el Criador y la criatura lo hace;
+su aliento es alma, y por el alma alienta.`,
+`Бог не море, он в море — блестит,
+как луна в воде, или является
+белым парусом;
+в море он просыпается или дремлет.
+Создал он море и рождается из моря,
+как облако и буря;
+он Творец, и творение его создаёт;
+его дыхание — душа, и душой он дышит.`),
+      st(`Yo he de hacerte, mi Dios, cual tú me hiciste,
+y para darte el alma que me diste
+en mí te he de crear. Que el puro río
+de caridad que fluye eternamente,
+fluya en mi corazón. ¡Seca, Dios mío,
+de una fe sin amor la turbia fuente!`,
+`Я должен создать тебя, мой Бог, как ты создал меня,
+и чтобы отдать тебе душу, что ты мне дал,
+я в себе должен тебя сотворить. Пусть чистый поток
+милосердия, что течёт вечно,
+течёт в моём сердце. Иссуши, Боже мой,
+мутный источник веры без любви!`)
+    ]
+  },
+
+  {
+    id: 'parab-6', section: 'parables', title: 'Бог, которого мы несём', original: 'El Dios que todos llevamos',
+    stanzas: [
+      st(`El Dios que todos
+llevamos,
+el Dios que todos hacemos,
+el Dios que todos buscamos
+y que nunca encontraremos.
+Tres dioses o tres
+personas
+del solo Dios verdadero.`,
+`Бог, которого все мы
+несём,
+Бог, которого все мы создаём,
+Бог, которого все ищем
+и никогда не найдём.
+Три бога, или три
+лица
+единого истинного Бога.`)
+    ]
+  }
+];
+
+/* ===================== СОСТОЯНИЕ И УТИЛИТЫ ===================== */
+
+const app = document.getElementById('app');
+const sidebar = document.getElementById('sidebar');
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s)
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+const state = Object.assign(
+  { mode: 'both', fs: 20, theme: 'light' },
+  (() => { try { return JSON.parse(localStorage.getItem('machado-prefs') || '{}'); } catch (e) { return {}; } })()
+);
+
+function applyPrefs() {
+  document.body.dataset.mode = state.mode;
+  document.documentElement.dataset.theme = state.theme;
+  document.documentElement.style.setProperty('--fs', state.fs + 'px');
+  document.querySelectorAll('[data-set]').forEach((el) => {
+    const [k, v] = el.dataset.set.split(':');
+    if (k !== 'fs') el.classList.toggle('active', String(state[k]) === v);
+  });
+  const fsv = document.getElementById('fs-val');
+  if (fsv) fsv.textContent = state.fs;
+  try { localStorage.setItem('machado-prefs', JSON.stringify(state)); } catch (e) {}
+}
+
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('[data-set]');
+  if (!el) return;
+  const [k, v] = el.dataset.set.split(':');
+  if (k === 'fs') state.fs = Math.min(30, Math.max(15, state.fs + Number(v)));
+  else state[k] = v;
+  applyPrefs();
+});
+
+function updateProgress() {
+  const h = document.documentElement;
+  const max = h.scrollHeight - h.clientHeight;
+  const pct = max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0;
+  document.getElementById('progress').style.width = pct + '%';
+}
+window.addEventListener('scroll', updateProgress, { passive: true });
+
+document.getElementById('toc-btn').addEventListener('click', () => {
+  sidebar.classList.toggle('open');
+});
+
+/* ===================== БОКОВОЕ СОДЕРЖАНИЕ ===================== */
+
+function renderToc(active) {
+  let html = `
+    <div class="toc-head">Разделы</div>
+    <a class="toc-link ${active === '' ? 'active' : ''}" href="#/">Главная</a>
+    <a class="toc-link ${active === 'book' ? 'active' : ''}" href="#/book">О книге</a>
+    <a class="toc-link ${active === 'author' ? 'active' : ''}" href="#/author">Об авторе</a>`;
+  SECTIONS.forEach((sec) => {
+    html += `<div class="toc-head">${esc(sec.title)}</div>`;
+    POEMS.forEach((p, i) => {
+      if (p.section !== sec.id) return;
+      html += `<a class="toc-link ${p.id === active ? 'active' : ''}" href="#/poem/${p.id}"><span class="n">${i + 1}</span>${esc(p.title)}</a>`;
+    });
+  });
+  sidebar.innerHTML = html;
+}
+
+/* ===================== ГЛАВНАЯ ===================== */
+
+function renderHome() {
+  app.innerHTML = `
+    <section class="card p-8 md:p-12 relative overflow-hidden">
+      <p class="ui text-xs uppercase muted" style="letter-spacing:.2em">Campos de Castilla · 1912 · 1917</p>
+      <h1 class="text-4xl md:text-6xl font-bold mt-4 leading-tight">Поля Кастилии</h1>
+      <p class="text-xl mt-3 muted">Антонио Мачадо</p>
+      <p class="mt-6 text-lg leading-relaxed" style="max-width:40rem">
+        Главная книга Мачадо: пейзажи Кастилии и Сории, история страны, которая «спит или грезит», и элегии, написанные в годы болезни и смерти молодой жены.
+        Каждое стихотворение — на испанском и в русском переводе.
+      </p>
+      <blockquote class="quote mt-8 text-lg">
+        Путник, нет пути — путь создаётся идя.
+        <div class="not-italic text-sm muted mt-1" style="font-style:normal">Caminante, no hay camino, se hace camino al andar.</div>
+      </blockquote>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn-primary" href="#/poem/retrato">Начать чтение</a>
+        <a class="btn-ghost" href="#/book">О книге</a>
+        <a class="btn-ghost" href="#/author">Об авторе</a>
+      </div>
+    </section>
+
+    <div class="mt-12 flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+      <div>
+        <h2 class="text-2xl font-bold">Содержание</h2>
+        <p class="muted text-sm mt-1 ui" id="count"></p>
+      </div>
+      <input id="q" type="search" placeholder="Поиск по названию или тексту…"
+        class="ui w-full md:w-80 rounded-xl px-4 py-2.5 outline-none"
+        style="background:var(--card);border:1px solid var(--line);color:var(--fg);font-size:.95rem">
+    </div>
+    <div id="list" class="mt-6"></div>
+  `;
+
+  const list = $('#list');
+  const draw = (q) => {
+    const found = POEMS.filter((p) => {
+      if (!q) return true;
+      const hay = (p.title + ' ' + p.original + ' ' + p.stanzas.map((s) => s.es + ' ' + s.ru).join(' ')).toLowerCase();
+      return hay.includes(q);
+    });
+    $('#count').textContent = `Стихотворений: ${found.length} из ${POEMS.length}`;
+    let html = '';
+    SECTIONS.forEach((sec) => {
+      const items = found.filter((p) => p.section === sec.id);
+      if (!items.length) return;
+      html += `<h3 class="ui text-xs uppercase font-semibold muted mt-10 mb-4" style="letter-spacing:.16em">${esc(sec.title)}</h3>
+        <div class="grid gap-4 sm:grid-cols-2">`;
+      items.forEach((p) => {
+        const n = POEMS.indexOf(p) + 1;
+        const first = p.stanzas[0].es.split('\n')[0];
+        html += `
+          <a class="card p-5" href="#/poem/${p.id}">
+            <div class="ui text-xs muted">${String(n).padStart(2, '0')} · ${esc(p.original)}</div>
+            <div class="text-xl font-semibold mt-1.5 leading-snug">${esc(p.title)}</div>
+            <div class="italic muted text-sm mt-2 line-clamp-2">${esc(first)}</div>
+          </a>`;
+      });
+      html += `</div>`;
+    });
+    list.innerHTML = html || `<p class="muted mt-8">Ничего не найдено.</p>`;
+  };
+  $('#q').addEventListener('input', (e) => draw(e.target.value.trim().toLowerCase()));
+  draw('');
+}
+
+/* ===================== СТРАНИЦА СТИХОТВОРЕНИЯ ===================== */
+
+function renderPoem(id) {
+  const idx = POEMS.findIndex((p) => p.id === id);
+  const p = POEMS[idx];
+  const sec = SECTIONS.find((s) => s.id === p.section);
+  const prev = POEMS[idx - 1];
+  const next = POEMS[idx + 1];
+
+  app.innerHTML = `
+    <article>
+      <div class="flex items-center justify-between gap-4 flex-wrap">
+        <a href="#/" class="ui text-sm muted" style="text-decoration:none">← Все тексты</a>
+        <span class="ui text-xs muted">${idx + 1} / ${POEMS.length}</span>
+      </div>
+
+      <div class="ui text-xs uppercase muted mt-8" style="letter-spacing:.16em">${esc(sec.title)}</div>
+      <h1 class="text-4xl md:text-5xl font-bold mt-2 leading-tight">${esc(p.title)}</h1>
+      <p class="italic text-lg muted mt-2">${esc(p.original)}</p>
+
+      <div class="card toolbar">
+        <div class="seg" role="group" aria-label="Режим">
+          <button type="button" data-set="mode:both">Оба</button>
+          <button type="button" data-set="mode:es">Испанский</button>
+          <button type="button" data-set="mode:ru">Русский</button>
+        </div>
+        <div class="seg" role="group" aria-label="Размер шрифта">
+          <button type="button" data-set="fs:-2" aria-label="Меньше">A−</button>
+          <span class="fsv" id="fs-val"></span>
+          <button type="button" data-set="fs:2" aria-label="Больше">A+</button>
+        </div>
+        <div class="seg" role="group" aria-label="Тема">
+          <button type="button" data-set="theme:light">Светлая</button>
+          <button type="button" data-set="theme:sepia">Сепия</button>
+          <button type="button" data-set="theme:dark">Тёмная</button>
+        </div>
+      </div>
+
+      <div class="mt-12">
+        <div class="row">
+          <div class="lbl col-es">Испанский оригинал</div>
+          <div class="lbl col-ru">Перевод на русский</div>
+        </div>
+        ${p.stanzas.map((s) => `
+          <div class="stanza">
+            <div class="col-es">${esc(s.es)}</div>
+            <div class="col-ru">${esc(s.ru)}</div>
+          </div>`).join('')}
+      </div>
+
+      ${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}
+
+      <nav class="pn">
+        ${prev ? `<a class="card" href="#/poem/${prev.id}">
+            <div class="ui text-xs muted">← Предыдущее</div>
+            <div class="font-semibold mt-1">${esc(prev.title)}</div>
+          </a>` : '<span></span>'}
+        ${next ? `<a class="card text-right" href="#/poem/${next.id}">
+            <div class="ui text-xs muted">Следующее →</div>
+            <div class="font-semibold mt-1">${esc(next.title)}</div>
+          </a>` : '<span></span>'}
+      </nav>
+    </article>
+  `;
+}
+
+/* ===================== О КНИГЕ ===================== */
+
+function renderBook() {
+  app.innerHTML = `
+    <article class="doc">
+      <p class="ui text-xs uppercase muted" style="letter-spacing:.16em">О книге</p>
+      <h1 class="text-4xl md:text-5xl font-bold mt-3 leading-tight">Поля Кастилии</h1>
+      <p class="italic muted text-lg mt-2">Campos de Castilla</p>
+
+      <p class="lead mt-8">
+        Книга Антонио Мачадо, которая определила его место в испанской поэзии. Первое издание вышло в 1912 году, расширенное — в 1917-м.
+        Стихи создавались в основном в Сории, где поэт жил с 1907 по 1912 год.
+      </p>
+
+      <h2>Пейзаж как состояние души</h2>
+      <p>Кастилия у Мачадо — не декорация. Это моральное состояние страны: земля, которая спит, грезит или ждёт.
+      Отсюда образы сухих полей, Дуэро, безлюдных дорог, старых городов и «ошеломлённых мужиков без плясок и песен».</p>
+
+      <h2>Две Испании</h2>
+      <p>Книга написана после катастрофы 1898 года, когда Испания потеряла последние колонии. Поэты поколения 98 искали причины упадка и пытались понять,
+      какой быть стране. Мачадо выразил это в знаменитых строках о «двух Испаниях» — той, что умирает, и той, что зевает.</p>
+
+      <h2>Элегии</h2>
+      <p>Личная драма стоит в центре книги. В 1909 году Мачадо женился на Леоноре Изкиердо, которой было пятнадцать лет.
+      Она умерла от туберкулёза в 1912 году. Стихотворение «Старому вязу» и «Господи, ты вырвал у меня…» написаны во время её болезни и после смерти.</p>
+
+      <h2>Пословицы и песни · Параболы</h2>
+      <p>Короткие строфы-афоризмы и философские притчи о Боге, море и вере. Здесь родилась строка «Путник, нет пути — путь создаётся идя»,
+      ставшая одной из самых известных во всей испанской поэзии XX века.</p>
+
+      <h2>Структура сайта</h2>
+      <ul>
+        ${SECTIONS.map((s) => {
+          const n = POEMS.filter((p) => p.section === s.id).length;
+          return `<li><strong>${esc(s.title)}</strong> — ${n} ${n === 1 ? 'текст' : n < 5 ? 'текста' : 'текстов'}</li>`;
+        }).join('')}
+      </ul>
+
+      <h2>О тексте и переводе</h2>
+      <p>Испанские тексты взяты из открытого издания <em>Poesías completas</em> (Espasa-Calpe, 1955). Русские переводы подготовлены для этого издания
+      и стремятся передать смысл, ритм и образность оригинала. В режиме «Оба» испанский и русский тексты стоят строфа к строфе.
+      Режимы «Испанский» и «Русский» помогают читать один язык, а размер шрифта и тема настраиваются в панели над текстом.</p>
+
+      <div class="mt-12 flex flex-wrap gap-3">
+        <a class="btn-primary" href="#/poem/retrato">Читать с начала</a>
+        <a class="btn-ghost" href="#/author">Об авторе</a>
+      </div>
+    </article>
+  `;
+}
+
+/* ===================== ОБ АВТОРЕ ===================== */
+
+function renderAuthor() {
+  app.innerHTML = `
+    <article class="doc">
+      <p class="ui text-xs uppercase muted" style="letter-spacing:.16em">Об авторе</p>
+      <h1 class="text-4xl md:text-5xl font-bold mt-3 leading-tight">Антонио Мачадо</h1>
+      <p class="italic muted text-lg mt-2">Antonio Machado · 1875–1939</p>
+
+      <p class="lead mt-8">
+        Один из крупнейших поэтов испанского языка XX века, представитель поколения 98 года.
+        Его стихи — о Кастилии, памяти, любви и вере, а его философские герои-маски (Хуан де Майрена и Абель Мартин) стали частью испанской культуры.
+      </p>
+
+      <h2>Жизнь и творчество</h2>
+      <ol class="timeline">
+        <li><span class="y">1875</span><p>26 июля родился в Севилье. Брат — поэт и драматург Мануэль Мачадо.</p></li>
+        <li><span class="y">1880-е</span><p>Учёба в Мадриде, близость к кругу Института свободного образования и его основателю Франсиско Хинеру де лос Риосу.</p></li>
+        <li><span class="y">1903</span><p>Выходит первая книга стихов «Одиночества» (Soledades), переработанная затем под названием «Одиночества, галереи и другие стихи».</p></li>
+        <li><span class="y">1902–03</span><p>Жизнь в Париже: знакомство с французской литературой и философией, в том числе с идеями Бергсона.</p></li>
+        <li><span class="y">1907</span><p>Переезжает в Сорию, где преподаёт французский язык в институте. Здесь рождаются стихи «Полей Кастилии».</p></li>
+        <li><span class="y">1909</span><p>Женится на Леоноре Изкиердо. Ей пятнадцать лет, ему тридцать четыре.</p></li>
+        <li><span class="y">1912</span><p>Умирает Леонора. Выходит первое издание «Полей Кастилии».</p></li>
+        <li><span class="y">1917</span><p>Расширенное издание «Полей Кастилии».</p></li>
+        <li><span class="y">1919</span><p>Переезжает в Баэсу (Андалусия), где преподаёт французский язык и продолжает писать стихи и эссе.</p></li>
+        <li><span class="y">1936–39</span><p>Гражданская война. Мачадо поддерживает республику, покидает Мадрид, в 1939 году переходит границу с Францией.</p></li>
+        <li><span class="y">1939</span><p>22 февраля умирает в Кольюре (Франция) через несколько дней после перехода границы.</p></li>
+      </ol>
+
+      <h2>Маски и голоса</h2>
+      <p>Мачадо часто писал от лица вымышленных авторов. Самый известный — Хуан де Майрена, «учитель» из придуманной школы, от имени которого написана книга афоризмов и заметок «Хуан де Майрена» (1936).
+      Другой голос — Абель Мартин, вымышленный поэт и философ, которому Мачадо приписывал часть стихов и размышлений.</p>
+
+      <div class="mt-12 flex flex-wrap gap-3">
+        <a class="btn-primary" href="#/poem/retrato">К стихам</a>
+        <a class="btn-ghost" href="#/book">О книге</a>
+      </div>
+    </article>
+  `;
+}
+
+/* ===================== РОУТЕР ===================== */
+
+function route() {
+  const hash = location.hash.replace(/^#\/?/, '');
+  const [a, b] = hash.split('/');
+  sidebar.classList.remove('open');
+
+  let active = '';
+  let title = 'Антонио Мачадо · Поля Кастилии';
+
+  if (a === 'poem' && POEMS.some((p) => p.id === b)) {
+    active = b;
+    const p = POEMS.find((x) => x.id === b);
+    renderPoem(b);
+    title = `${p.title} — Антонио Мачадо`;
+  } else if (a === 'book') {
+    active = 'book';
+    renderBook();
+    title = 'О книге — Поля Кастилии';
+  } else if (a === 'author') {
+    active = 'author';
+    renderAuthor();
+    title = 'Об авторе — Антонио Мачадо';
+  } else {
+    renderHome();
+  }
+
+  renderToc(active);
+  document.title = title;
+  window.scrollTo(0, 0);
+  applyPrefs();
+  updateProgress();
+}
+
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>
