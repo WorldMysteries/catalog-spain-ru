@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О пьесе — Жизнь есть сон, Педро Кальдерон де ла Барка</title>
+<meta name="description" content="История создания, публикация, три вёрсты, источники сюжета и место пьесы в наследии.">
+<meta name="author" content="Педро Кальдерон де ла Барка">
+<meta property="og:title" content="О пьесе — Жизнь есть сон">
+<meta property="og:description" content="История создания, публикация, три вёрсты, источники сюжета и место пьесы в наследии.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238b2f39'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23f6f2e9' font-family='Georgia,serif'%3E%D4%AE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(function(){try{var t=localStorage.getItem("jes-theme");if(t){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();
+</script>
+</head>
+<body data-page="o-piese">
+<a class="skip" href="#main">Перейти к тексту</a>
+
+<header class="topbar">
+  <div class="bar">
+    <div class="bar-left">
+      <button class="icon-btn" id="tocToggle" aria-label="Оглавление" title="Оглавление">☰</button>
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Ж</span>
+        <span class="brand-text"><b>Жизнь есть сон</b><small>Педро Кальдерон</small></span>
+      </a>
+    </div>
+    <div class="bar-right">
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="Поиск по страницам" aria-label="Поиск по страницам" autocomplete="off">
+        <ul id="searchResults" class="search-results" hidden></ul>
+      </div>
+      <div class="group fs-group" role="group" aria-label="Размер шрифта">
+        <button type="button" data-fs="-1" title="Уменьшить кегль">A−</button>
+        <button type="button" data-fs="1" title="Увеличить кегль">A+</button>
+      </div>
+      <div class="group theme-group" role="group" aria-label="Оформление">
+        <button type="button" data-theme-value="paper" aria-pressed="true" title="Светлая тема"><span class="theme-dot"></span></button>
+        <button type="button" data-theme-value="sepia" aria-pressed="false" title="Тёплая тема"><span class="theme-dot"></span></button>
+        <button type="button" data-theme-value="night" aria-pressed="false" title="Ночная тема"><span class="theme-dot"></span></button>
+      </div>
+      <button class="icon-btn" id="bookmarkBtn" aria-pressed="false" title="Добавить в закладки">★</button>
+    </div>
+  </div>
+  <div class="progress"><i id="progressBar"></i></div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-block">
+      <h3>Оглавление</h3>
+      <ul class="side-list"><p class="side-part">Издание</p><li><a class="side-link" href="index.html" data-slug="index"><span class="num">—</span><span>Жизнь есть сон</span></a></li><li><a class="side-link" href="prolog.html" data-slug="prolog"><span class="num">—</span><span>Пролог. Краткий рассказ о вымысле</span></a></li><p class="side-part">Первая вёрста</p><li><a class="side-link" href="promysel.html" data-slug="promysel"><span class="num">1</span><span>Привал у подножия</span></a></li><li><a class="side-link" href="kletka.html" data-slug="kletka"><span class="num">2</span><span>Клетка и человек</span></a></li><li><a class="side-link" href="mech.html" data-slug="mech"><span class="num">3</span><span>Меч, который узнают</span></a></li><li><a class="side-link" href="duel.html" data-slug="duel"><span class="num">4</span><span>Дуэль и пророчество</span></a></li><li><a class="side-link" href="doch.html" data-slug="doch"><span class="num">5</span><span>Дочь Клотальдо</span></a></li><p class="side-part">Вторая вёрста</p><li><a class="side-link" href="voznesenie.html" data-slug="voznesenie"><span class="num">6</span><span>Пробуждение во дворце</span></a></li><li><a class="side-link" href="zvezda.html" data-slug="zvezda"><span class="num">7</span><span>Звезда и пламя</span></a></li><li><a class="side-link" href="tiran.html" data-slug="tiran"><span class="num">8</span><span>Тирания и сомнение</span></a></li><li><a class="side-link" href="astrea.html" data-slug="astrea"><span class="num">9</span><span>Астрея</span></a></li><li><a class="side-link" href="krov.html" data-slug="krov"><span class="num">10</span><span>Кровь и корона</span></a></li><li><a class="side-link" href="son.html" data-slug="son"><span class="num">11</span><span>Всё было сном</span></a></li><p class="side-part">Третья вёрста</p><li><a class="side-link" href="myatezh.html" data-slug="myatezh"><span class="num">12</span><span>Мятеж</span></a></li><li><a class="side-link" href="bitva.html" data-slug="bitva"><span class="num">13</span><span>Битва за трон</span></a></li><li><a class="side-link" href="venok.html" data-slug="venok"><span class="num">14</span><span>Венок победителю</span></a></li><p class="side-part">Справочный раздел</p><li><a class="side-link current" href="o-piese.html" data-slug="o-piese"><span class="num">—</span><span>О пьесе</span></a></li><li><a class="side-link" href="personazhi.html" data-slug="personazhi"><span class="num">—</span><span>Герои и места</span></a></li><li><a class="side-link" href="motivy.html" data-slug="motivy"><span class="num">—</span><span>Мотивы и символы</span></a></li><li><a class="side-link" href="citaty.html" data-slug="citaty"><span class="num">—</span><span>Избранные строки</span></a></li><li><a class="side-link" href="slovar.html" data-slug="slovar"><span class="num">—</span><span>Словарь</span></a></li><li><a class="side-link" href="epilog.html" data-slug="epilog"><span class="num">—</span><span>Послесловие. Судьба текста</span></a></li></ul>
+    </div>
+    <div class="side-block">
+      <h3>Закладки</h3>
+      <ul class="side-list bookmark-list" id="bookmarkList"></ul>
+    </div>
+    <div class="side-block">
+      <h3>О пьесе</h3>
+      <ul class="side-list">
+        <li><a href="o-piese.html"><span class="num">◆</span><span>История текста</span></a></li>
+        <li><a href="personazhi.html"><span class="num">◆</span><span>Герои и места</span></a></li>
+        <li><a href="motivy.html"><span class="num">◆</span><span>Мотивы и символы</span></a></li>
+        <li><a href="citaty.html"><span class="num">◆</span><span>Избранные строки</span></a></li>
+        <li><a href="slovar.html"><span class="num">◆</span><span>Словарь</span></a></li>
+        <li><a href="epilog.html"><span class="num">◆</span><span>Послесловие</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main id="main">
+    <article class="page">
+      <div class="reader-tools">
+        <button type="button" id="markReadBtn">Отметить прочитанным</button>
+        <button type="button" id="printBtn">Печать</button>
+        <button type="button" id="copyBtn">Ссылка на страницу</button>
+        <span class="chip">Справочно</span>
+        <span class="chip">Справочный раздел</span>
+      </div>
+<p class="kicker">Справочный раздел</p>
+<h1>О пьесе</h1>
+<div class="meta-line"><span>La vida es sueño, 1635</span><span>Трагедия в трёх вёрстах</span><span>Испанский театр эпохи барокко</span></div>
+
+<p class="standfirst">Пьеса, над которой Кальдерон, по собственному признанию, работал всю жизнь, а напечатал — сначала под чужим именем. Три вёрсты, сорок одна сцена, семь действующих лиц и один вопрос, который сформулирован прямо в монологе: что есть жизнь и что такое смерть, если всё это сон?</p>
+
+<h2>Краткая история</h2>
+
+<p><b>1635</b> — первое представление в Мадриде, в коррале де ла Крус. Пьесу ставила труппа Кристобаля де Авенданьо; она же, по свидетельству источников, принадлежала и самому драматургу. В том же году пьеса вышла отдельной книжицей без указания места и года печати — и под именем Лопе де Веги. Так она и лежала в Ливерпульской университетской библиотеке, пока Д. У. Крукшенк не определил по типографским признакам, что напечатана она в севильской мастерской Франсиско де Лира между 1632 и 1634 годами. Это самое раннее из датируемых изданий «Жизни есть сон».</p>
+
+<p><b>1636</b> — выходит <i>Primera parte de las comedias de don Pedro Calderón de la Barca</i>, собранная его братом Хосе Кальдероном и напечатанная в Мадриде у Марии де Киньонес. «Жизнь есть сон» открывает том — следовательно, для самого Кальдерона это была самая важная из его пьес. Апробация (цензурное разрешение) датирована 6 ноября 1635 года; сама книга вышла в мадридских лавках в середине июля 1636-го.</p>
+
+<p>В том же 1636 году в Сарагосе вышла «Parte treinta de comedias famosas de varios autores», где текст напечатан с заметными вариантами: отличия в последней части пьесы столь велики, что исследователи допускают даже существование иной, актёрской копии, выученной на слух в том же коррале, где пьесу играли. Эти два издания 1636 года — мадридское и сарагосское — и есть два главных свидетеля текста, по которым в XX веке готовили научные издания.</p>
+
+<p><b>1673</b> — «Жизнь есть сон» выходит в «Parte treinta» сборника «Comedias nuevas escogidas de los mejores ingenios de España» (Мадрид) уже с именем Кальдерона. Спор об авторстве, тянувшийся с 1630-х, официально закрыт. Текст, вошедший в этот том, заметно переработан: Кальдерон переписал пьесу, заострив её философскую линию и сделав центром именно монологи Сегисмундо.</p>
+
+<p>Именно эта версия, разошедшаяся в бесчисленных перепечатках XVIII–XIX веков, и стала той, которую мы знаем. О более ранней, «некальдероновской» версии напоминают лишь единичные расхождения в сценах второй и третьей вёрст.</p>
+
+<h2>Источники сюжета</h2>
+
+<p>Историй, лежащих в основе, по меньшей мере три, и все они — о том, что власть и судьба иллюзорны.</p>
+
+<ul>
+  <li><b>«Тысяча и одна ночь».</b> В одной из арабских сказок царь, которому надоело править, приказывает бодрящего нищего, разбуженного опиумом, вообразить себя king: к утру он засыпает, просыпается — и снова нищий. Чужие глаза видят царя; царь спит. Из этой истории Кальдерон берёт сам механизм: власть как сон, подмеченная чужими глазами, и «пробуждение», которое ничего не меняет.</li>
+  <li><b>Лопе де Вега, «Lo que está determinado» («То, что предрешено»).</b> Тот же сюжет: царь боится пророчества об отнятии короны у внука, велит убить мальчика — но приказ не исполняется, и внук растёт крестьянином, не зная о своём происхождении. Отсюда Кальдерон берёт и схему испытания, и мотив незнания, и имя Сегисмундо.</li>
+  <li><b>Собственная «Клорилена»</b> — не дошедшая до нас комедия, написанная Кальдероном в 1628–1630 годах, где действуют princess Clorilene и её сын, рождённый под несчастливой звездой. Имя матери из этого раннего замысла пережило в пьесе: Клорилена упомянута в речи короля о пророчестве.</li>
+</ul>
+
+<p>Арабская сказка дала Кальдерону сон и лекарство; Лопе — пророчество и заточение; собственная ранняя пьеса — имя и характер. Но смешал он их так, что получил третью вещь: сюжет, в котором испытание и сон совпадают. Именно этот сдвиг — от «царя кружится голова» к «жизнь есть сон» — и отличает зрелую пьесу от всех её предшественниц.</p>
+
+<h2>Устройство пьесы</h2>
+
+<p>Действие идёт в двух местах, и контраст между ними выдержан очень строго.</p>
+
+<table>
+  <thead><tr><th>Вёрста</th><th>Место</th><th>Что происходит</th><th>Сцен</th></tr></thead>
+  <tbody>
+    <tr><td>Первая</td><td>Горный склон и башня</td><td>Розаура и Кларин у башни; первый монолог Сегисмундо; Клотальдо; клинок, выдающий Розауру; речь короля о звёздах и испытании</td><td>8</td></tr>
+    <tr><td>Вторая</td><td>Дворец в Варшаве</td><td>Пробуждение, первая кровь, любовь к Астрее, поединок, корона, народ против короля и возвращение в башню</td><td>19</td></tr>
+    <tr><td>Третья</td><td>Башня, затем поле боя</td><td>Мятеж, прощение Клотальдо, сражение, отец на коленях, прощение и венки</td><td>14</td></tr>
+  </tbody>
+</table>
+
+<p>Симметрия башни и дворца — главный архитектурный приём пьесы. Башня тёмна, тесна, полна цепей; дворец просторен, освещён, полон музыки. Третья вёрста нарушает эту симметрию: появляется третье пространство — поле, где отец и сын встречаются лицом к лицу. Именно там решается, кто из них вправе называться королём.</p>
+
+<p>В пределах вёрст сцены размечены ремарками, которые в подлиннике читались и как указания постановщику: где «внутри» башни, где «сцена», где «занавес», где «музыка». Сцены сведены в классическую схему единства места, времени и действия, но разорваны для того, чтобы зритель видел: в одном городе одновременно существуют башня и дворец, а значит — одновременно существуют и заключённый, и власть.</p>
+
+<h2>Поэтика</h2>
+
+<p>Стих пьесы — негладкий, «музыкальный»: Кальдерон свободно меняет размер, не дерясь за единство формы. В первой вёрсте преобладают силвы (четверостишия с перекрёстной рифмой) и десятины; во второй — романсы, редондильи, силвы; в третьей — длинные силвы и октавы, где реплики становятся длиннее и тяжелее, потому что говорят о прощении. Ремарки и реплики перемежаются так, что зритель всё время переключается между зрелищем и мыслью.</p>
+
+<p>Знаменитые монологи (а их у Сегисмундо два, и оба — в ключевые моменты) устроены как перебор вопросов. Первый — перечень вопросов к несправедливости: птица, зверь, рыба, ручей — почему у всех больше свободы, чем у меня? Второй — перечень иллюзий: царю кажется, что он царь, богатому — что он богат, нищему — что он нищен. Первый монолог — вопрос о мире, второй — ответ о нём.</p>
+
+<p>Стиль Кальдерона в этой пьесе — барочный в полном наборе: периодические фразы, обильные метафоры, сложные синтаксические периоды, патетическое нагнетание. Но барочность здесь служит не украшению, а мысли: каждый образ в монологах работает как аргумент.</p>
+
+<h2>Место в наследии</h2>
+
+<p>Среди сорока с лишним пьес Кальдерона «Жизнь есть сон» — единственная, о которой стоит говорить отдельно. Кальдерон написал ещё и <i>auto sacramental</i> с тем же названием: богословскую аллегорию для праздника Тела и Крови, где Человек, Истина, Тень, Благодать, Свобода воли и Разум разыгрывают ту же историю уже безо всякой двусмысленности — с явным ответом, что сон и есть жизнь, а жизнь — сон, и что выбирать добро следует всегда. Аллегорическая версия, по сути, пересказывает комедию, но переводит вопрос в план богословия, где ответ заранее известен.</p>
+
+<p>Среди современников пьеса шла недолго и с успехом: корралы XVII века были бойкими, но «Жизнь есть сон» требовала от зрителя слишком много внутренней работы. Настоящая судьба пьесы началась в XVIII веке, когда барочный испанский театр стал музейным экспонатом; и продолжилась в XIX–XX веках, когда её вернули на сцену — уже как драму о свободе воли, власти и самопознании.</p>
+
+<p>Подробнее об изданиях, авто сакраменталь и постановках — в <a href="epilog.html">послесловии</a>. О персонажах и географии действия — в <a href="personazhi.html">словаре героев и мест</a>. О системе образов — в <a href="motivy.html">разборе мотивов</a>.</p>
+    </article>
+
+    <nav class="pager">
+      <a class="prev" href="venok.html"><span class="dir">← Назад</span><span class="ttl">14. Венок победителю</span></a>
+      <a class="next" href="personazhi.html"><span class="dir">Вперёд →</span><span class="ttl">Герои и места</span></a>
+    </nav>
+
+    <footer class="colophon">
+      <span>«Жизнь есть сон» · La vida es sueño · Педро Кальдерон де ла Барка · 1635 · 1636 · 1673</span>
+      <span>Клавиши ← и → перелистывают страницы · <a href="index.html">оглавление</a></span>
+    </footer>
+  </main>
+</div>
+
+<div class="backdrop" id="backdrop"></div>
+<button type="button" id="topBtn" class="to-top" aria-label="Наверх" title="Наверх">↑</button>
+<script src="assets/pages.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

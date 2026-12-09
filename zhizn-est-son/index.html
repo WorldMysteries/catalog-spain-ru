@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Жизнь есть сон — Педро Кальдерон де ла Барка</title>
+<meta name="description" content="Педро Кальдерон де ла Барка — многостраничное чтение: пролог, три вёрсты пьесы, справочный раздел.">
+<meta name="author" content="Педро Кальдерон де ла Барка">
+<meta property="og:title" content="Жизнь есть сон — Жизнь есть сон">
+<meta property="og:description" content="Педро Кальдерон де ла Барка — многостраничное чтение: пролог, три вёрсты пьесы, справочный раздел.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238b2f39'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23f6f2e9' font-family='Georgia,serif'%3E%D4%AE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(function(){try{var t=localStorage.getItem("jes-theme");if(t){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();
+</script>
+</head>
+<body data-page="index">
+<a class="skip" href="#main">Перейти к тексту</a>
+
+<header class="topbar">
+  <div class="bar">
+    <div class="bar-left">
+      <button class="icon-btn" id="tocToggle" aria-label="Оглавление" title="Оглавление">☰</button>
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Ж</span>
+        <span class="brand-text"><b>Жизнь есть сон</b><small>Педро Кальдерон</small></span>
+      </a>
+    </div>
+    <div class="bar-right">
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="Поиск по страницам" aria-label="Поиск по страницам" autocomplete="off">
+        <ul id="searchResults" class="search-results" hidden></ul>
+      </div>
+      <div class="group fs-group" role="group" aria-label="Размер шрифта">
+        <button type="button" data-fs="-1" title="Уменьшить кегль">A−</button>
+        <button type="button" data-fs="1" title="Увеличить кегль">A+</button>
+      </div>
+      <div class="group theme-group" role="group" aria-label="Оформление">
+        <button type="button" data-theme-value="paper" aria-pressed="true" title="Светлая тема"><span class="theme-dot"></span></button>
+        <button type="button" data-theme-value="sepia" aria-pressed="false" title="Тёплая тема"><span class="theme-dot"></span></button>
+        <button type="button" data-theme-value="night" aria-pressed="false" title="Ночная тема"><span class="theme-dot"></span></button>
+      </div>
+      <button class="icon-btn" id="bookmarkBtn" aria-pressed="false" title="Добавить в закладки">★</button>
+    </div>
+  </div>
+  <div class="progress"><i id="progressBar"></i></div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-block">
+      <h3>Оглавление</h3>
+      <ul class="side-list"><p class="side-part">Издание</p><li><a class="side-link current" href="index.html" data-slug="index"><span class="num">—</span><span>Жизнь есть сон</span></a></li><li><a class="side-link" href="prolog.html" data-slug="prolog"><span class="num">—</span><span>Пролог. Краткий рассказ о вымысле</span></a></li><p class="side-part">Первая вёрста</p><li><a class="side-link" href="promysel.html" data-slug="promysel"><span class="num">1</span><span>Привал у подножия</span></a></li><li><a class="side-link" href="kletka.html" data-slug="kletka"><span class="num">2</span><span>Клетка и человек</span></a></li><li><a class="side-link" href="mech.html" data-slug="mech"><span class="num">3</span><span>Меч, который узнают</span></a></li><li><a class="side-link" href="duel.html" data-slug="duel"><span class="num">4</span><span>Дуэль и пророчество</span></a></li><li><a class="side-link" href="doch.html" data-slug="doch"><span class="num">5</span><span>Дочь Клотальдо</span></a></li><p class="side-part">Вторая вёрста</p><li><a class="side-link" href="voznesenie.html" data-slug="voznesenie"><span class="num">6</span><span>Пробуждение во дворце</span></a></li><li><a class="side-link" href="zvezda.html" data-slug="zvezda"><span class="num">7</span><span>Звезда и пламя</span></a></li><li><a class="side-link" href="tiran.html" data-slug="tiran"><span class="num">8</span><span>Тирания и сомнение</span></a></li><li><a class="side-link" href="astrea.html" data-slug="astrea"><span class="num">9</span><span>Астрея</span></a></li><li><a class="side-link" href="krov.html" data-slug="krov"><span class="num">10</span><span>Кровь и корона</span></a></li><li><a class="side-link" href="son.html" data-slug="son"><span class="num">11</span><span>Всё было сном</span></a></li><p class="side-part">Третья вёрста</p><li><a class="side-link" href="myatezh.html" data-slug="myatezh"><span class="num">12</span><span>Мятеж</span></a></li><li><a class="side-link" href="bitva.html" data-slug="bitva"><span class="num">13</span><span>Битва за трон</span></a></li><li><a class="side-link" href="venok.html" data-slug="venok"><span class="num">14</span><span>Венок победителю</span></a></li><p class="side-part">Справочный раздел</p><li><a class="side-link" href="o-piese.html" data-slug="o-piese"><span class="num">—</span><span>О пьесе</span></a></li><li><a class="side-link" href="personazhi.html" data-slug="personazhi"><span class="num">—</span><span>Герои и места</span></a></li><li><a class="side-link" href="motivy.html" data-slug="motivy"><span class="num">—</span><span>Мотивы и символы</span></a></li><li><a class="side-link" href="citaty.html" data-slug="citaty"><span class="num">—</span><span>Избранные строки</span></a></li><li><a class="side-link" href="slovar.html" data-slug="slovar"><span class="num">—</span><span>Словарь</span></a></li><li><a class="side-link" href="epilog.html" data-slug="epilog"><span class="num">—</span><span>Послесловие. Судьба текста</span></a></li></ul>
+    </div>
+    <div class="side-block">
+      <h3>Закладки</h3>
+      <ul class="side-list bookmark-list" id="bookmarkList"></ul>
+    </div>
+    <div class="side-block">
+      <h3>О пьесе</h3>
+      <ul class="side-list">
+        <li><a href="o-piese.html"><span class="num">◆</span><span>История текста</span></a></li>
+        <li><a href="personazhi.html"><span class="num">◆</span><span>Герои и места</span></a></li>
+        <li><a href="motivy.html"><span class="num">◆</span><span>Мотивы и символы</span></a></li>
+        <li><a href="citaty.html"><span class="num">◆</span><span>Избранные строки</span></a></li>
+        <li><a href="slovar.html"><span class="num">◆</span><span>Словарь</span></a></li>
+        <li><a href="epilog.html"><span class="num">◆</span><span>Послесловие</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main id="main">
+    <article class="page">
+      <div class="reader-tools">
+        <button type="button" id="markReadBtn">Отметить прочитанным</button>
+        <button type="button" id="printBtn">Печать</button>
+        <button type="button" id="copyBtn">Ссылка на страницу</button>
+        <span class="chip">Каталог издания</span>
+        <span class="chip">Издание</span>
+      </div>
+<p class="kicker">Педро Кальдерон де ла Барка · 1635</p>
+<h1>Жизнь есть сон</h1>
+<p class="orig">La vida es sueño · трагедия в трёх вёрстах, 41 сцена</p>
+
+<p class="standfirst">Принц Сегисмундо провёл всю жизнь в башне на горном склоне, потому что звёзды обещали, что он станет тираном. Чтобы проверить пророчество, басилио послал его во дворец — и сон оказался сном. Пьеса, в которой сама жизнь объявлена сном, а сны — снами, за четыре столетия не устала спрашивать: что делать, если не знаешь, сон ли это?</p>
+
+<div class="hero">
+  <div>
+    <p>«Жизнь есть сон» — самая читаемая пьеса испанского барокко и одна из немногих, которые помнят не по датам постановок, а по одной строфе: <i>«Что есть жизнь? — Безумие. Что есть жизнь? — Иллюзия, тень, вымысел… вся жизнь есть сон, и сны — лишь сны»</i>.</p>
+    <p>Здесь текст пьесы разобран по ходу действия — от пролога, где Кальдерон сам объясняет замысел, до последней строки третьей вёрсты. Каждая страница устроена одинаково: подробный пересказ эпизода, ключевая сцена с испанским оригиналом и переводом, список действующих лиц и пояснения к тому, что стоит за словами. Читать можно подряд, как книгу, или по сцене — как партитуру.</p>
+  </div>
+  <div class="card">
+    <h3>Издание в кратком виде</h3>
+    <dl>
+      <dt>Автор</dt><dd>Педро Кальдерон де ла Барка (1600–1681)</dd>
+      <dt>Оригинал</dt><dd><i>La vida es sueño</i></dd>
+      <dt>Первое представление</dt><dd>Мадрид, 1635</dd>
+      <dt>Первая печать</dt><dd>«Первая часть комедий Кальдерона», 1636</dd>
+      <dt>Структура</dt><dd>Три вёрсты, 41 сцена</dd>
+      <dt>Действующие лица</dt><dd>Семь, из них двое — в заглавных ролях</dd>
+      <dt>Чтения</dt><dd>14 страниц текста, около двух часов</dd>
+    </dl>
+  </div>
+</div>
+
+<div class="pull">«Вся жизнь есть сон, и сны — лишь сны».<span>Сегисмундо, конец второй вёрсты</span></div>
+
+<h2>Как читать это издание</h2>
+<div class="grid-2">
+  <div class="card">
+    <h3>1. По порядку</h3>
+    <p>Четырнадцать страниц идут от пролога к финалу так же, как идут события пьесы: сначала голос из-за стены башни, потом двор, потом поле боя и последнее примирение. Это самый верный способ увидеть, как устроена пьеса: её главный поворот происходит не в башне и не во дворце, а на поле, где сын прощает отца.</p>
+  </div>
+  <div class="card">
+    <h3>2. По сценам</h3>
+    <p>У каждой страницы вверху указана вёрста и номера сцен. Это позволяет читать пьесу фрагментами: например, только монологи Сегисмундо, или только сцены с Розаурой и Клотальдо, — а также вернуться к любой сцене, чтобы перечитать ключевой монолог.</p>
+  </div>
+  <div class="card">
+    <h3>3. С оригиналом рядом</h3>
+    <p>Испанские строфы приведены в том виде, в каком они дошли до нас в печати XVII века, с современной орфографией и без изменения ритма. Переводы на русский — литературные, с сохранением размера и рифмовки, насколько это возможно в другом языке.</p>
+  </div>
+  <div class="card">
+    <h3>4. Справка рядом</h3>
+    <p>Словарь героев и мест, разбор мотивов, глоссарий барочных терминов и подборка избранных строк собраны в справочном разделе. Их можно читать и до, и после текста — но лучше по ходу чтения.</p>
+  </div>
+</div>
+
+<h2>Оглавление</h2>
+
+<p class="toc-part">Издание</p>
+<ul class="toc-list">
+  <li><span class="n">◆</span><div><a href="index.html">Каталог издания</a><p>О том, что перед вами, как устроено чтение и из чего состоит издание.</p></div></li>
+  <li><span class="n">◆</span><div><a href="prolog.html">Пролог. Краткий рассказ о вымысле</a><p>Замысел Кальдерона, рассказанный его же голосом: принц, спрятанный от неба, испытание и сон.</p></div></li>
+</ul>
+
+<p class="toc-part">Первая вёрста</p>
+<ul class="toc-list">
+  <li><span class="n">1</span><div><a href="promysel.html">Привал у подножия</a><p>Сцены 1–2. Розаура и Кларин подходят к башне, за стеной слышен голос заточенного принца.</p></div></li>
+  <li><span class="n">2</span><div><a href="kletka.html">Клетка и человек</a><p>Сцена 3. Клотальдо приходит со стражей — и впервые смотрит Сегисмундо в лицо.</p></div></li>
+  <li><span class="n">3</span><div><a href="mech.html">Меч, который узнают</a><p>Сцена 4. Клинок с чужим именем выдаёт Розауру, а Клотальдо узнаёт в ней дочь.</p></div></li>
+  <li><span class="n">4</span><div><a href="duel.html">Дуэль и пророчество</a><p>Сцены 5–6. Эстрелья и Астольфо, затем речь короля о звездах, башне и будущем короле.</p></div></li>
+  <li><span class="n">5</span><div><a href="doch.html">Дочь Клотальдо</a><p>Сцены 7–8. Народ требует короля, а в полутьме заканчивается клятва мести.</p></div></li>
+</ul>
+
+<p class="toc-part">Вторая вёрста</p>
+<ul class="toc-list">
+  <li><span class="n">6</span><div><a href="voznesenie.html">Пробуждение во дворце</a><p>Сцены 1–3. Музыка, которую он не хочет слышать, и первый приказ нового короля.</p></div></li>
+  <li><span class="n">7</span><div><a href="zvezda.html">Звезда и пламя</a><p>Сцены 4–5. Приветствие Астольфо, вопрос об Эстрелье и человек, сброшенный с балкона.</p></div></li>
+  <li><span class="n">8</span><div><a href="tiran.html">Тирания и сомнение</a><p>Сцена 6. Басилио требует ответа за жизнь, Сегисмундо отвечает — и оспаривает сам сон.</p></div></li>
+  <li><span class="n">9</span><div><a href="astrea.html">Астрея</a><p>Сцены 7–8. Служанка Эстрельи, её взгляд, и первое столкновение принца с самим собой.</p></div></li>
+  <li><span class="n">10</span><div><a href="krov.html">Кровь и корона</a><p>Сцены 9–12. Поединок, в котором платит Астольфо, и корона, которую принимает Сегисмундо.</p></div></li>
+  <li><span class="n">11</span><div><a href="son.html">Всё было сном</a><p>Сцены 13–19. Народ против короля, ночные гости в башне и вопрос «что есть жизнь?».</p></div></li>
+</ul>
+
+<p class="toc-part">Третья вёрста</p>
+<ul class="toc-list">
+  <li><span class="n">12</span><div><a href="myatezh.html">Мятеж</a><p>Сцены 1–4. Народ освобождает принца, и Сегисмундо решает действовать хорошо — даже во сне.</p></div></li>
+  <li><span class="n">13</span><div><a href="bitva.html">Битва за трон</a><p>Сцены 5–11. Розаура готова умереть, отец склоняется коленом, сын прощает.</p></div></li>
+  <li><span class="n">14</span><div><a href="venok.html">Венок победителю</a><p>Сцены 12–14. Венки, свадьбы, возвращение в башню и последние слова Сегисмундо.</p></div></li>
+</ul>
+
+<p class="toc-part">Справочный раздел</p>
+<ul class="toc-list">
+  <li><span class="n">◆</span><div><a href="o-piese.html">О пьесе</a><p>История создания, публикация, источники сюжета и место пьесы в наследии Кальдерона.</p></div></li>
+  <li><span class="n">◆</span><div><a href="personazhi.html">Герои и места</a><p>Словарь персонажей, предметов и географии действия.</p></div></li>
+  <li><span class="n">◆</span><div><a href="motivy.html">Мотивы и символы</a><p>Сон, клетка, цепь, свет, театр мира: как работает система образов пьесы.</p></div></li>
+  <li><span class="n">◆</span><div><a href="citaty.html">Избранные строки</a><p>Ключевые строфы по-испански и в переводе.</p></div></li>
+  <li><span class="n">◆</span><div><a href="slovar.html">Словарь</a><p>Термины барокко, устройство театра corral, поэтика Кальдерона.</p></div></li>
+  <li><span class="n">◆</span><div><a href="epilog.html">Послесловие. Судьба текста</a><p>Три издания, спор об авторстве, авто сакраментал, переводы и сцена.</p></div></li>
+</ul>
+
+<div class="note">
+  <b>О тексте.</b> Пересказы сцен и ключевые реплики в этой книге — редакционные: они написаны для русского читателя и опираются на испанский оригинал, находящийся в общественном достоянии. Испанские строфы процитированы дословно, с модернизированной орфографией; переводы на русский сделаны в этой же книге и не являются воспроизведением какого-либо печатного русского издания. Оформление, размер шрифта, закладки и отметки о прочтении сохраняются в вашем браузере.
+</div>
+
+<hr class="rule">
+
+<p class="kicker">Начать чтение</p>
+<h2><a href="promysel.html">Первая вёрста. Привал у подножия</a></h2>
+<p>Сумерки. Горный склон, у подножия которого стоит башня, а в башне — человек, который не знает, кто он. Двое путников, бежавших из Московии, подходят к ней, чтобы переночевать, и слышат из-за двери голос, которого слышать не должны были. Начните с <a href="promysel.html">первой страницы текста</a> — или с <a href="prolog.html">пролога</a>, где Кальдерон объясняет, зачем он придумал всю эту историю.</p>
+    </article>
+
+    <nav class="pager">
+      <a class="next" href="prolog.html"><span class="dir">Вперёд →</span><span class="ttl">Пролог. Краткий рассказ о вымысле</span></a>
+    </nav>
+
+    <footer class="colophon">
+      <span>«Жизнь есть сон» · La vida es sueño · Педро Кальдерон де ла Барка · 1635 · 1636 · 1673</span>
+      <span>Клавиши ← и → перелистывают страницы · <a href="index.html">оглавление</a></span>
+    </footer>
+  </main>
+</div>
+
+<div class="backdrop" id="backdrop"></div>
+<button type="button" id="topBtn" class="to-top" aria-label="Наверх" title="Наверх">↑</button>
+<script src="assets/pages.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

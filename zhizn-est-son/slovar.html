@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Словарь — Жизнь есть сон, Педро Кальдерон де ла Барка</title>
+<meta name="description" content="Пояснения к терминам барокко, к театру corral и к поэтике Кальдерона.">
+<meta name="author" content="Педро Кальдерон де ла Барка">
+<meta property="og:title" content="Словарь — Жизнь есть сон">
+<meta property="og:description" content="Пояснения к терминам барокко, к театру corral и к поэтике Кальдерона.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238b2f39'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23f6f2e9' font-family='Georgia,serif'%3E%D4%AE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(function(){try{var t=localStorage.getItem("jes-theme");if(t){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();
+</script>
+</head>
+<body data-page="slovar">
+<a class="skip" href="#main">Перейти к тексту</a>
+
+<header class="topbar">
+  <div class="bar">
+    <div class="bar-left">
+      <button class="icon-btn" id="tocToggle" aria-label="Оглавление" title="Оглавление">☰</button>
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Ж</span>
+        <span class="brand-text"><b>Жизнь есть сон</b><small>Педро Кальдерон</small></span>
+      </a>
+    </div>
+    <div class="bar-right">
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="Поиск по страницам" aria-label="Поиск по страницам" autocomplete="off">
+        <ul id="searchResults" class="search-results" hidden></ul>
+      </div>
+      <div class="group fs-group" role="group" aria-label="Размер шрифта">
+        <button type="button" data-fs="-1" title="Уменьшить кегль">A−</button>
+        <button type="button" data-fs="1" title="Увеличить кегль">A+</button>
+      </div>
+      <div class="group theme-group" role="group" aria-label="Оформление">
+        <button type="button" data-theme-value="paper" aria-pressed="true" title="Светлая тема"><span class="theme-dot"></span></button>
+        <button type="button" data-theme-value="sepia" aria-pressed="false" title="Тёплая тема"><span class="theme-dot"></span></button>
+        <button type="button" data-theme-value="night" aria-pressed="false" title="Ночная тема"><span class="theme-dot"></span></button>
+      </div>
+      <button class="icon-btn" id="bookmarkBtn" aria-pressed="false" title="Добавить в закладки">★</button>
+    </div>
+  </div>
+  <div class="progress"><i id="progressBar"></i></div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-block">
+      <h3>Оглавление</h3>
+      <ul class="side-list"><p class="side-part">Издание</p><li><a class="side-link" href="index.html" data-slug="index"><span class="num">—</span><span>Жизнь есть сон</span></a></li><li><a class="side-link" href="prolog.html" data-slug="prolog"><span class="num">—</span><span>Пролог. Краткий рассказ о вымысле</span></a></li><p class="side-part">Первая вёрста</p><li><a class="side-link" href="promysel.html" data-slug="promysel"><span class="num">1</span><span>Привал у подножия</span></a></li><li><a class="side-link" href="kletka.html" data-slug="kletka"><span class="num">2</span><span>Клетка и человек</span></a></li><li><a class="side-link" href="mech.html" data-slug="mech"><span class="num">3</span><span>Меч, который узнают</span></a></li><li><a class="side-link" href="duel.html" data-slug="duel"><span class="num">4</span><span>Дуэль и пророчество</span></a></li><li><a class="side-link" href="doch.html" data-slug="doch"><span class="num">5</span><span>Дочь Клотальдо</span></a></li><p class="side-part">Вторая вёрста</p><li><a class="side-link" href="voznesenie.html" data-slug="voznesenie"><span class="num">6</span><span>Пробуждение во дворце</span></a></li><li><a class="side-link" href="zvezda.html" data-slug="zvezda"><span class="num">7</span><span>Звезда и пламя</span></a></li><li><a class="side-link" href="tiran.html" data-slug="tiran"><span class="num">8</span><span>Тирания и сомнение</span></a></li><li><a class="side-link" href="astrea.html" data-slug="astrea"><span class="num">9</span><span>Астрея</span></a></li><li><a class="side-link" href="krov.html" data-slug="krov"><span class="num">10</span><span>Кровь и корона</span></a></li><li><a class="side-link" href="son.html" data-slug="son"><span class="num">11</span><span>Всё было сном</span></a></li><p class="side-part">Третья вёрста</p><li><a class="side-link" href="myatezh.html" data-slug="myatezh"><span class="num">12</span><span>Мятеж</span></a></li><li><a class="side-link" href="bitva.html" data-slug="bitva"><span class="num">13</span><span>Битва за трон</span></a></li><li><a class="side-link" href="venok.html" data-slug="venok"><span class="num">14</span><span>Венок победителю</span></a></li><p class="side-part">Справочный раздел</p><li><a class="side-link" href="o-piese.html" data-slug="o-piese"><span class="num">—</span><span>О пьесе</span></a></li><li><a class="side-link" href="personazhi.html" data-slug="personazhi"><span class="num">—</span><span>Герои и места</span></a></li><li><a class="side-link" href="motivy.html" data-slug="motivy"><span class="num">—</span><span>Мотивы и символы</span></a></li><li><a class="side-link" href="citaty.html" data-slug="citaty"><span class="num">—</span><span>Избранные строки</span></a></li><li><a class="side-link current" href="slovar.html" data-slug="slovar"><span class="num">—</span><span>Словарь</span></a></li><li><a class="side-link" href="epilog.html" data-slug="epilog"><span class="num">—</span><span>Послесловие. Судьба текста</span></a></li></ul>
+    </div>
+    <div class="side-block">
+      <h3>Закладки</h3>
+      <ul class="side-list bookmark-list" id="bookmarkList"></ul>
+    </div>
+    <div class="side-block">
+      <h3>О пьесе</h3>
+      <ul class="side-list">
+        <li><a href="o-piese.html"><span class="num">◆</span><span>История текста</span></a></li>
+        <li><a href="personazhi.html"><span class="num">◆</span><span>Герои и места</span></a></li>
+        <li><a href="motivy.html"><span class="num">◆</span><span>Мотивы и символы</span></a></li>
+        <li><a href="citaty.html"><span class="num">◆</span><span>Избранные строки</span></a></li>
+        <li><a href="slovar.html"><span class="num">◆</span><span>Словарь</span></a></li>
+        <li><a href="epilog.html"><span class="num">◆</span><span>Послесловие</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main id="main">
+    <article class="page">
+      <div class="reader-tools">
+        <button type="button" id="markReadBtn">Отметить прочитанным</button>
+        <button type="button" id="printBtn">Печать</button>
+        <button type="button" id="copyBtn">Ссылка на страницу</button>
+        <span class="chip">Справочно</span>
+        <span class="chip">Справочный раздел</span>
+      </div>
+<p class="kicker">Справочный раздел</p>
+<h1>Словарь</h1>
+<div class="meta-line"><span>Термины барокко, театра corral и поэтики Кальдерона</span><span>Чтение: 10 минут</span></div>
+
+<p class="standfirst">Чтобы читать пьесу XVII века, достаточно трёх вещей: знать, что такое корраль и кто такой «грациозный» персонаж, понимать, из каких стихотворных форм она сложена, и помнить, что такое «разочарование» (desengaño) — ключевое понятие всей барочной этики.</p>
+
+<h2>Театр</h2>
+
+<h3>Корраль</h3>
+<p>Деревянный двор-театр в Мадриде, куда зрители приходили смотреть комедию. Действо шло на подмостках в глубине двора, зрители сидели на скамьях или стояли внизу — на «москитории». Огромные люстры сгорали, давая лишь короткие вспышки света: за этим стоит знаменитая ремарка из первой сцены «Жизни есть сон» — «действие начинается в сумерках». Из-за огромных расходов на свечи в пьесах Кальдерона темнота и свет — не декорация, а драматургический инструмент.</p>
+
+<h3>Компания</h3>
+<p>Труппа с правом играть в городе; именно компания, а не автор, решала, какие пьесы идут. «Жизнь есть сон» шла в труппе Кристобаля де Авенданьо, которой, по преданию, принадлежал и сам Кальдерон. Принадлежность пьесы к «своей» компании многое значила: текст мог правиться, сокращаться, вставляться — так появились варианты вроде сарагосского издания 1636 года.</p>
+
+<h3>Грациозный персонаж (gracioso)</h3>
+<p>Тип слуги-шута в комедии: он говорит много, неуместно и точно. В «Жизни есть сон» это Кларин. Его реплики — одновременно комическая пауза и механизм: он предлагает маскировку Розауры, объясняет принцу, кто такая Эстрелья, и замечает первым, что принц и Розаура уже виделись. Кальдерон даёт грациозному персонажу философскую функцию: это тот, кто вслух называет то, что остальные чувствуют, но не формулируют.</p>
+
+<h3>Автор и «новелла»</h3>
+<p>«Автор» (autor) писал пьесу, «новелла» (novella) — её сюжет; в театре их разделяли: актуальный сюжет мог соединяться со старым. Отсюда постоянные «вставленные» сюжеты (линия Розауры) рядом с главным (линия Сегисмундо) — конструкция, которую Кальдерон доведёт до предела в последней вёрсте, где обе линии сойдутся на поле боя.</p>
+
+<h3>Лоа и «мохиганга»</h3>
+<p>Лоа — короткая хвалебная песнь, исполнявшаяся перед началом спектакля; «мохиганга» — шуточное представление с пародией и масками, часто исполнявшееся после пьесы. В 1695 году «Жизнь есть сон» была дана в Мадриде именно в такой рамке: каноническое представление с лоа и «Мохигангой смерти».</p>
+
+<h3>Авто сакраменталь</h3>
+<p>Аллегорическая драма о Евхаристии, ежегодно ставившаяся в Мадриде в праздник Тела и Крови; действующие лица в ней — аллегории: Человек, Истина, Тень, Благодать, Свобода воли, Разум. Кальдерон написал одноимённое авто (две версии), пересказывающее сюжет своей комедии уже безо всякой двусмысленности. Кларин в сцене второй вёрсты иронически сравнивает себя с «тысячей персонажей авто сакраментальных» — то есть с аллегорическими фигурами, которые спорят о смысле жизни, будучи одетыми в символы.</p>
+
+<h2>Смыслы</h2>
+
+<h3>Desengaño — «разочарование», «обнаружение истины»</h3>
+<p>Главное понятие барочной этики: выход из иллюзии к тому, что есть. В комедии desengaño обычно приносит развязку — принц узнаёт, кто он, злодей наказан. У Кальдерона в «Жизни есть сон» разочарование отменяется: принц узнаёт, что он — человек, но узнавание это не избавляет, а ставит вопрос. Отсюда и подзаголовок барочной эры: мир — театр, а театр — школа разочарований, но здесь школа не окончена на последнем уроке.</p>
+
+<h3>Сон (sueño)</h3>
+<p>Слово сразу работает в четырёх значениях: физиологическое состояние; иллюзия, то есть то, чем является вся жизнь; то, что снится другим (люди «видят» принца); и «выдумка» пьесы. «Desengaño» и «sueño» в пьесе противопоставлены, но не побеждают друг друга: к концу пьесы выясняется, что разочарование (я узнал, что я человек) не отменяет сна (я не знаю, сон ли это).</p>
+
+<h3>Природа и «естественный человек»</h3>
+<p>«Natural» у Кальдерона — не «природа» в современном смысле, а «согласный с собственной природой»: естественный король, естественный принц. Отсюда же — вопрос, поставленный Басилио: можно ли быть добрым, будучи заточенным, или злым, будучи на троне? Цепи в пьесе не делают Сегисмундо добрее — они делают его злее; и на троне он тоже не добрее. Вывод: природа человека не зависит от обстоятельств — а значит, и от короны.</p>
+
+<h3>Честь</h3>
+<p>Слово, вокруг которого выстроена линия Розауры. Для неё честь — это данное матери слово, а не право на кровь; поэтому она приезжает мстить, но не убивает. Это различие между «правом» и «долгом» — то, что барочная драматургия не умела разрешить и потому передала нам как задачу.</p>
+
+<h3>Фатум, судьба, звезда</h3>
+<p>В пьесе действуют три разных предсказания: астрологический гороскоп Басилио (звезды), пророчество-приговор (тиран) и предчувствие Клотальдо (что принц «не создан для короны»). Ни одно не сбывается буквально: сбывается только тогда, когда человек ведёт себя так, что пророчество становится самоосуществляющимся. Это и есть ответ Кальдерона астрологии: гороскоп не причина, а повод.</p>
+
+<h2>Стих</h2>
+
+<h3>Вёрста (jornada)</h3>
+<p>Большая часть пьесы, по аналогии с «актами» античной драмы; в испанской комедии их обычно три. Каждая вёрста меняет место и время: в «Жизни есть сон» — гора, дворец, поле.</p>
+
+<h3>Романс (romance)</h3>
+<p>Строка из четырёх или нескольких долгих и коротких слогов с ассонантом, обычно восьмисложная, — «протяжная» линия повествования, чаще всего любовная или жалобная. В пьесе романсом сказаны самые длинные и самые лирические куски, включая второй монолог Сегисмундо.</p>
+
+<h3>Редондилья (redondilla)</h3>
+<p>Четверостишие с перекрёстной рифмой (abba) — «круглая» строфа, самая разговорная и самая партийная форма: ею договариваются персонажи, спорящие друг с другом. Пёсни Астольфо и Эстрельи в первой вёрсте — сплошные редондильи: это куплеты.</p>
+
+<h3>Сильва (silva)</h3>
+<p>Строка, составленная из двух долгих и двух коротких строк (схема abab): ритм неровный, «лесной», рассчитанный на движение мысли. Самые напряжённые речи принадлежат ей — например, речь Басилио о пророчестве и финальная речь Сегисмундо.</p>
+
+<h3>Десима, квинтилья, октава</h3>
+<p>Десима (abbaaccddc) — десятисложная строфа с двумя рифмами в середине; квинтилья (ababa) — пятисложная, «плясовая»; октава (abababcc) — торжественная, восьмисложная, годная для финала. Кальдерон в «Жизни есть сон» свободно меняет формы от сцены к сцене — в том числе потому, что сцена в башне и сцена на поле требуют разного дыхания.</p>
+
+<h3>Монолог (soliloquio)</h3>
+<p>Речь персонажа наедине с собой, вне сцены действия. В пьесе их три, и все три — решающие: первый монолог Сегисмундо в башне (вопрос о справедливости), монолог Розауры (вопрос о выборе), второй монолог Сегисмундо (ответ: что есть жизнь). Третьего типа монолога в пьесе нет — никто не говорит «про себя» мимо узла сюжета.</p>
+
+<h3>Реплика и «сцена»</h3>
+<p>Пьеса размечена репликами (с именем говорящего) и ремарками (указаниями для сцены: «внутри», «сцена», «занавес», «музыка»). Благодаря ремаркам видно главный архитектурный приём: действие идёт одновременно в башне и во дворце, а зритель видит обе части — и обе существуют в одном городе, в одном времени.</p>
+
+<h2>Ещё несколько терминов</h2>
+
+<h3>«Desdicha» — несчастье, бедствие</h3>
+<p>Ключевое слово первой вёрсты: Розаура называет свою историю «desdichas», Клотальдо — «desdicha». Это не жалоба, а риторическая фигура: несчастье получает имя и становится частью сюжета, как персонаж.</p>
+
+<h3>«Catro» — кровать из цветов</h3>
+<p>Плетение из весенних цветов; в пьесе обещанное принцу ложе, которое он видит во сне. Символ роскоши, которая равна сну, — и одновременно указание на то, что «царская» жизнь была сонным видением с самого начала.</p>
+
+<h3>«Alcaide»</h3>
+<p>Смотритель крепости или башни. Клотальдо носит этот титул всю пьесу; в испанском языке он же дал слово <i>alcazaba</i> — «тюрьма». Поменять «алькаиде» на «отец» Клотальдо может только в финале — и он это делает.</p>
+
+<h3>«Bailar» — танцевать</h3>
+<p>В барочном театре танец был не украшением, а формой действия: он показывал, что герой встроен в привычный порядок вещей. Отсутствие танца в «Жизни есть сон» — тоже характеристика: принц не умеет быть частью двора, и двор приходится к нему приспосабливать (или шарахаться).</p>
+
+<div class="note">
+  <b>Коротко.</b> Если вы помните из этого раздела только три вещи, пусть это будут: <b>корраль</b> (театр во дворе, где половина спектакля — в темноте), <b>грациозный персонаж</b> (шут, который говорит правду) и <b>desengaño</b> (разочарование, то есть обнаружение истины, — ради которого, в сущности, и написана вся эта пьеса).
+</div>
+
+<p><a href="o-piese.html">О пьесе</a> · <a href="motivy.html">Мотивы и символы</a> · <a href="epilog.html">Послесловие</a>.</p>
+    </article>
+
+    <nav class="pager">
+      <a class="prev" href="citaty.html"><span class="dir">← Назад</span><span class="ttl">Избранные строки</span></a>
+      <a class="next" href="epilog.html"><span class="dir">Вперёд →</span><span class="ttl">Послесловие. Судьба текста</span></a>
+    </nav>
+
+    <footer class="colophon">
+      <span>«Жизнь есть сон» · La vida es sueño · Педро Кальдерон де ла Барка · 1635 · 1636 · 1673</span>
+      <span>Клавиши ← и → перелистывают страницы · <a href="index.html">оглавление</a></span>
+    </footer>
+  </main>
+</div>
+
+<div class="backdrop" id="backdrop"></div>
+<button type="button" id="topBtn" class="to-top" aria-label="Наверх" title="Наверх">↑</button>
+<script src="assets/pages.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
