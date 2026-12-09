@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Легенды — Густаво Адольфо Бекер</title>
+<script>(function(){try{var t=localStorage.getItem('becquer:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('becquer:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="index.css">
+</head>
+<body class="page-home" data-page="index">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Легенды · Бекер</a>
+  <nav class="links" aria-label="Разделы издания">
+    <a href="index.html" aria-current="page">Оглавление</a>
+    <a href="monte.html">Читать с начала</a>
+    <a href="personazhi.html">Герои и места</a>
+    <a href="o-knige.html">О книге</a>
+  </nav>
+  <div class="tools">
+    <select id="page-select" class="file-jump" aria-label="Быстрый переход по страницам"><option value="index.html" selected>Оглавление</option><option value="monte.html">1. Гора душ</option><option value="ojos.html">2. Зелёные глаза</option><option value="rayo.html">3. Лунный луч</option><option value="corza.html">4. Белая серна</option><option value="ajorca.html">5. Золотой браслет</option><option value="beso.html">6. Поцелуй</option><option value="cristo.html">7. Христос Черепа</option><option value="maese.html">8. Маэсе Перес, органист</option><option value="miserere.html">9. Miserere</option><option value="cruz.html">10. Крест дьявола</option><option value="promesa.html">11. Обещание</option><option value="gnomo.html">12. Гном</option><option value="epilogo.html">Послесловие</option><option value="personazhi.html">Герои и места</option><option value="o-knige.html">О книге и об авторе</option></select>
+    <div class="seg" role="group" aria-label="Тема оформления">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Уменьшить шрифт">А−</button>
+      <button type="button" id="fs-up" aria-label="Увеличить шрифт">А+</button>
+    </div>
+  </div>
+</header>
+<main class="home" id="app-main">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Густаво Адольфо Бекер (Gustavo Adolfo Bécquer, 1836–1870)</p>
+      <h1>Легенды</h1>
+      <p class="lead">Многостраничное издание вершины испанского романтизма (1858–1864): двенадцать избранных легенд — от призраков тамплиеров на «Горе душ» и колдовских «Зелёных глаз» Монкайо до оживающих соборов Толедо и рождественского органа Севильи — и послесловие о поэтике тайны. 13 страниц чтения, словарь героев и мест, лента прогресса, закладки и три книжные темы оформления.</p>
+      <blockquote class="epi">
+        <p>В ту ночь я не сомкнул глаз; когда пробило час ночи и колокола зазвонили к заутрене за усопших, мне почудилось, будто под окнами скользят лёгкие шаги и шелестят сухие листья…</p>
+        <footer>из пролога легенды «Гора душ» (El Monte de las Ánimas, Сория, 1861)</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="monte.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="personazhi.html">Герои и места</a>
+        <a class="btn" href="o-knige.html">О книге</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+    <svg class="dehesa" viewBox="0 0 420 270" role="img" aria-label="Ночная Сория и Толедо: готическая арка тамплиеров, полная луна, кипарисы Монкайо, изумрудный источник и белая серна">
+  <rect class="tw1" x="0" y="0" width="420" height="270" rx="8"/>
+  <path class="tw2" d="M0 155 C90 142 180 165 280 148 C340 138 385 148 420 154 V270 H0 Z"/>
+  <circle class="sun" cx="92" cy="64" r="26"/>
+  <circle class="tw1" cx="102" cy="56" r="22" opacity="0.35"/>
+  <g class="stone" opacity="0.85">
+    <path d="M132 54 q12 -10 24 0 q-12 -4 -24 0 Z"/>
+    <path d="M168 42 q10 -8 20 0 q-10 -3 -20 0 Z"/>
+  </g>
+  <!-- Готические руины монастыря тамплиеров -->
+  <path class="stone" d="M238 192 V88 C238 52 276 34 304 34 C332 34 370 52 370 88 V192 H352 V92 C352 66 326 50 304 50 C282 50 256 66 256 92 V192 Z"/>
+  <path class="stone" d="M272 192 V112 C272 90 288 76 304 76 C320 76 336 90 336 112 V192 H324 V115 C324 98 314 88 304 88 C294 88 284 98 284 115 V192 Z"/>
+  <circle class="sun" cx="304" cy="63" r="6"/>
+  <!-- Кипарисы Монкайо -->
+  <path class="oak" d="M44 192 C40 145 48 106 54 82 C60 106 68 145 64 192 Z"/>
+  <path class="oak" d="M74 192 C71 156 77 124 82 104 C87 124 93 156 90 192 Z"/>
+  <!-- Изумрудный источник и река Дуэро -->
+  <path class="glass" d="M0 190 C110 182 290 184 420 192 V270 H0 Z"/>
+  <ellipse class="sun" cx="155" cy="222" rx="48" ry="11" opacity="0.45"/>
+  <!-- Силуэт белой серны у источника -->
+  <g fill="var(--surface)" opacity="0.92">
+    <ellipse cx="188" cy="176" rx="14" ry="7"/>
+    <path d="M198 173 L205 156 L211 158 L203 175 Z"/>
+    <ellipse cx="208" cy="156" rx="5" ry="3.2"/>
+    <path d="M178 181 L175 196 M183 181 L182 196 M195 181 L196 196 M200 180 L203 195" stroke="var(--surface)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- Лунная дорожка на воде -->
+  <path d="M72 204 H114 M64 216 H122 M78 228 H110" stroke="var(--sun)" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+</svg>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <h2>Оглавление (13 страниц чтения) <span class="toc-stats" id="read-stats"></span></h2>
+      <div class="toc-controls">
+        <input type="search" id="toc-search" class="toc-search" placeholder="Поиск по легендам, городам, героям…" aria-label="Поиск по оглавлению">
+        <div class="chips" role="group" aria-label="Фильтр оглавления по циклам">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё (13)</button>
+          <button type="button" class="chip" data-filter="soria" aria-pressed="false">Сория и Монкайо (5)</button>
+          <button type="button" class="chip" data-filter="toledo" aria-pressed="false">Толедо (3)</button>
+          <button type="button" class="chip" data-filter="sacra" aria-pressed="false">Святыни и музыка (4)</button>
+          <button type="button" class="chip" data-filter="fin" aria-pressed="false">Послесловие (1)</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="toc-group" data-group="soria">
+      <h3>Цикл Сории и гор Монкайо — призраки тамплиеров, духи источников и лунный свет</h3>
+      <ol><li>
+    <a href="monte.html" data-toc-slug="monte">
+      <div>
+        <span class="t">Легенда 1. Гора душ</span>
+        <span class="orig">El Monte de las Ánimas</span>
+        <span class="s">Ночь Всех Святых в Сории: спор о призраках тамплиеров, забытая на проклятой горе голубая перевязь красавицы Беатрис и роковое испытание юного Алонсо.</span>
+      </div>
+      <span class="k"><span>цикл сории · 1861</span><span class="bm-indicator" data-bm-check="monte"></span></span>
+    </a>
+  </li><li>
+    <a href="ojos.html" data-toc-slug="ojos">
+      <div>
+        <span class="t">Легенда 2. Зелёные глаза</span>
+        <span class="orig">Los ojos verdes</span>
+        <span class="s">Запретный источник Тополей в лесах Монкайо, одержимость юного охотника Фернандо де Архенсола и дух воды с глазами цвета изумруда, ведущий в ледяную бездну.</span>
+      </div>
+      <span class="k"><span>цикл монкайо · 1861</span><span class="bm-indicator" data-bm-check="ojos"></span></span>
+    </a>
+  </li><li>
+    <a href="rayo.html" data-toc-slug="rayo">
+      <div>
+        <span class="t">Легенда 3. Лунный луч</span>
+        <span class="orig">El rayo de luna</span>
+        <span class="s">Поэт-мечтатель Манрике в руинах монастыря тамплиеров над Дуэро: безумная ночная погоня за белым женским подолом и трагическое прозрение иллюзии.</span>
+      </div>
+      <span class="k"><span>цикл сории · 1862</span><span class="bm-indicator" data-bm-check="rayo"></span></span>
+    </a>
+  </li><li>
+    <a href="corza.html" data-toc-slug="corza">
+      <div>
+        <span class="t">Легенда 4. Белая серна</span>
+        <span class="orig">La corza blanca</span>
+        <span class="s">Донья Констанса, прозванная «Лилией Монкайо», ночной хор девушек-серн у лесного ручья и роковой выстрел из арбалета влюблённого оруженосца Гарсеса.</span>
+      </div>
+      <span class="k"><span>цикл монкайо · 1863</span><span class="bm-indicator" data-bm-check="corza"></span></span>
+    </a>
+  </li><li>
+    <a href="gnomo.html" data-toc-slug="gnomo">
+      <div>
+        <span class="t">Легенда 12. Гном</span>
+        <span class="orig">El gnomo</span>
+        <span class="s">Две сестры у вечернего источника в предгорьях Монкайо, диалог с голосами воды и ветра и гибель честолюбивой Марты в подземных чертогах золота.</span>
+      </div>
+      <span class="k"><span>арагон и монкайо · 1863</span><span class="bm-indicator" data-bm-check="gnomo"></span></span>
+    </a>
+  </li></ol>
+    </section>
+
+    <section class="toc-group" data-group="toledo">
+      <h3>Цикл Толедо — готические соборы, оживший мрамор и ночные поединки</h3>
+      <ol><li>
+    <a href="ajorca.html" data-toc-slug="ajorca">
+      <div>
+        <span class="t">Легенда 5. Золотой браслет</span>
+        <span class="orig">La ajorca de oro</span>
+        <span class="s">Демонический каприз красавицы Марии Антунес, ночное святотатство Педро де Орельяны в запертом соборе Толедо и оживший каменный сонм святых и королей.</span>
+      </div>
+      <span class="k"><span>цикл толедо · 1861</span><span class="bm-indicator" data-bm-check="ajorca"></span></span>
+    </a>
+  </li><li>
+    <a href="beso.html" data-toc-slug="beso">
+      <div>
+        <span class="t">Легенда 6. Поцелуй</span>
+        <span class="orig">El beso</span>
+        <span class="s">Осквернённый солдатами Наполеона монастырь Сан-Педро-Мартир в Толедо, влюблённость французского капитана в мраморную статую доньи Эльвиры и каменная пощёчина.</span>
+      </div>
+      <span class="k"><span>цикл толедо · 1863</span><span class="bm-indicator" data-bm-check="beso"></span></span>
+    </a>
+  </li><li>
+    <a href="cristo.html" data-toc-slug="cristo">
+      <div>
+        <span class="t">Легенда 7. Христос Черепа</span>
+        <span class="orig">El Cristo de la calavera</span>
+        <span class="s">Два неразлучных друга-рыцаря, перчатка кокетливой доньи Инес де Тордесильяс и чудесно гаснущая лампада перед распятием в глухом переулке Толедо.</span>
+      </div>
+      <span class="k"><span>цикл толедо · 1862</span><span class="bm-indicator" data-bm-check="cristo"></span></span>
+    </a>
+  </li></ol>
+    </section>
+
+    <section class="toc-group" data-group="sacra">
+      <h3>Святыни, музыка и обеты — Севилья, Наварра, Пиренеи и Кастилия</h3>
+      <ol><li>
+    <a href="maese.html" data-toc-slug="maese">
+      <div>
+        <span class="t">Легенда 8. Маэсе Перес, органист</span>
+        <span class="orig">Maese Pérez el organista</span>
+        <span class="s">Рождественская месса Петуха в монастыре Санта-Инес в Севилье, смерть слепого музыканта за клавишами и орган, звучащий под руками невидимого духа.</span>
+      </div>
+      <span class="k"><span>севилья · 1861</span><span class="bm-indicator" data-bm-check="maese"></span></span>
+    </a>
+  </li><li>
+    <a href="miserere.html" data-toc-slug="miserere">
+      <div>
+        <span class="t">Легенда 9. Miserere</span>
+        <span class="orig">El Miserere</span>
+        <span class="s">Странствующий музыкант в руинах горного монастыря близ Фитеро в ночь Страстного четверга, хор восставших из праха монахов и неоконченная партитура.</span>
+      </div>
+      <span class="k"><span>наварра · 1862</span><span class="bm-indicator" data-bm-check="miserere"></span></span>
+    </a>
+  </li><li>
+    <a href="cruz.html" data-toc-slug="cruz">
+      <div>
+        <span class="t">Легенда 10. Крест дьявола</span>
+        <span class="orig">La cruz del diablo</span>
+        <span class="s">Загадочный железный крест в каталонском Бельвере, жестокий сеньор Сегре, пустые доспехи, движимые демоном, и переплавка проклятой брони в горне.</span>
+      </div>
+      <span class="k"><span>каталония · 1860</span><span class="bm-indicator" data-bm-check="cruz"></span></span>
+    </a>
+  </li><li>
+    <a href="promesa.html" data-toc-slug="promesa">
+      <div>
+        <span class="t">Легенда 11. Обещание</span>
+        <span class="orig">La promesa</span>
+        <span class="s">Соблазнённая Маргарита, граф Педро де Гомайор на осаде Севильи, призрачная рука у шатра и венчание с мёртвой рукой невесты, не принимавшей могильной земли.</span>
+      </div>
+      <span class="k"><span>кастилия и севилья · 1863</span><span class="bm-indicator" data-bm-check="promesa"></span></span>
+    </a>
+  </li></ol>
+    </section>
+
+    <section class="toc-group" data-group="fin">
+      <h3>Послесловие издания</h3>
+      <ol><li>
+    <a href="epilogo.html" data-toc-slug="epilogo">
+      <div>
+        <span class="t">Послесловие. Поэтика тайны: судьба и наследие «Легенд»</span>
+        <span class="orig">Posfacio · Las Leyendas de Bécquer</span>
+        <span class="s">Как газетные публикации бедного мадридского журналиста стали вершиной испанского романтизма, история посмертного двухтомника 1871 года и влияние Бекера на Лорку и Борхеса.</span>
+      </div>
+      <span class="k"><span>послесловие издания</span><span class="bm-indicator" data-bm-check="epilogo"></span></span>
+    </a>
+  </li></ol>
+    </section>
+
+    <p class="note-about">Каждая легенда расположена на отдельной странице, разбита на авторские римские главы (I–IV), снабжена двуязычным эпиграфом, списком действующих лиц и литературным комментарием. Для переключения между страницами во время чтения можно использовать стрелки <code>←</code> и <code>→</code> на клавиатуре.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p>«Легенды» (Leyendas) — Густаво Адольфо Бекер, 1858–1864 (посмертное собрание — Мадрид, 1871). Многостраничное издание: двенадцать избранных легенд Сории, Монкайо, Толедо и Севильи, послесловие о судьбе книги и справочник героев и мест.</p>
+  <p>Испанский оригинал находится в общественном достоянии; страницы издания содержат подробное литературное изложение по главам, ключевые сцены с параллельными испанскими цитатами и историко-литературный комментарий. Темы оформления, размер шрифта и закладки сохраняются локально в браузере и работают автономно. Навигация: <a href="index.html">оглавление</a>, <a href="monte.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>, <a href="o-knige.html">о книге</a>.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
