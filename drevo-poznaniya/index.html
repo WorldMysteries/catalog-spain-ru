@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Древо познания — Пио Бароха — читательское издание</title>
+  <meta name="description" content="Читательское издание романа Пио Барохи «Древо познания» (El árbol de la ciencia, 1911): пересказ по частям, герои, словарь, контекст и информация об авторе.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html">Древо познания</a>
+      <nav class="menu" aria-label="Основная навигация">
+        <a href="index.html" aria-current="page">Содержание</a>
+        <a href="characters.html">Герои</a>
+        <a href="glossary.html">Словарь</a>
+        <a href="context.html">Контекст</a>
+        <a href="about.html">Об авторе</a>
+      </nav>
+      <div class="tools">
+        <button type="button" data-font="-1" aria-label="Уменьшить шрифт">A−</button>
+        <button type="button" data-font="1" aria-label="Увеличить шрифт">A+</button>
+        <button type="button" data-theme-set="light">Светлая</button>
+        <button type="button" data-theme-set="sepia">Сепия</button>
+        <button type="button" data-theme-set="dark">Тёмная</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="kicker">Роман · 1911</p>
+      <h1>Древо познания</h1>
+      <p class="author">Пио Бароха · El árbol de la ciencia</p>
+      <p class="lead" style="text-align:left">
+        История Андреса Уртадо — молодого врача из Мадрида, который ищет рациональное объяснение миру и находит лишь одиночество, разочарование и пустоту. Роман о поколении, которое перестало верить в готовые ответы, о спорах науки и жизни, о Мадриде и провинциальной Испании конца XIX века.
+      </p>
+    </section>
+
+    <div class="wrap" style="max-width:760px">
+      <div class="panel">
+        <p class="kicker" style="margin-bottom:8px">Продолжить чтение</p>
+        <div id="continue"></div>
+      </div>
+
+      <h2 class="section-title" style="border:none;padding:0">Содержание · 7 частей</h2>
+
+      <div class="card-grid" style="margin-bottom:24px">
+        <a class="card" href="part-1.html" data-card-id="p1">
+          <div class="num">Часть I</div>
+          <h3>Студент</h3>
+          <p>Мадрид, институт и университет. Семья, друзья и первая встреча с Лулу.</p>
+          <span class="done">✓ прочитано</span>
+        </a>
+        <a class="card" href="part-2.html" data-card-id="p2">
+          <div class="num">Часть II</div>
+          <h3>Болезнь</h3>
+          <p>Болезнь и смерть Луисито. Чорисет, дарвинизм и нарастающий пессимизм.</p>
+          <span class="done">✓ прочитано</span>
+        </a>
+        <a class="card" href="part-3.html" data-card-id="p3">
+          <div class="num">Часть III</div>
+          <h3>Больница</h3>
+          <p>Палаты, нищета и равнодушие. Врач, который видит изнанку профессии.</p>
+          <span class="done">✓ прочитано</span>
+        </a>
+        <a class="card" href="part-4.html" data-card-id="p4">
+          <div class="num">Часть IV</div>
+          <h3>Диалог</h3>
+          <p>Философская беседа Андреса и дяди, доктора Итуррьоса, о дереве жизни и дереве знания.</p>
+          <span class="done">✓ прочитано</span>
+        </a>
+        <a class="card" href="part-5.html" data-card-id="p5">
+          <div class="num">Часть V</div>
+          <h3>Алькольеа</h3>
+          <p>Сельский врач в глухом кастильском городке: кациквизм, бедность, суд над соседом.</p>
+          <span class="done">✓ прочитано</span>
+        </a>
+        <a class="card" href="part-6.html" data-card-id="p6">
+          <div class="num">Часть VI</div>
+          <h3>Мадрид</h3>
+          <p>Санитарный врач в столице, доклад о проституции и новая встреча с Лулу.</p>
+          <span class="done">✓ прочитано</span>
+        </a>
+        <a class="card" href="part-7.html" data-card-id="p7">
+          <div class="num">Часть VII</div>
+          <h3>Брак и финал</h3>
+          <p>Брак, беременность, потеря и одиночество. Финал романа.</p>
+          <span class="done">✓ прочитано</span>
+        </a>
+      </div>
+
+      <div class="panel">
+        <p class="kicker" style="margin-bottom:8px">Закладки</p>
+        <div id="bookmarks"></div>
+      </div>
+
+      <h2 class="section-title">Дополнительно</h2>
+      <div class="card-grid">
+        <a class="card" href="characters.html">
+          <div class="num">Справочник</div>
+          <h3>Герои романа</h3>
+          <p>Кто есть кто: семья Уртадо, друзья, Лулу, дядя Итуррьос и второстепенные персонажи.</p>
+        </a>
+        <a class="card" href="glossary.html">
+          <div class="num">Справочник</div>
+          <h3>Словарь</h3>
+          <p>Испанские термины, исторические понятия и места действия.</p>
+        </a>
+        <a class="card" href="context.html">
+          <div class="num">Контекст</div>
+          <h3>Эпоха и идеи</h3>
+          <p>Мадрид 1887–1898, поколение 98 года, трилогия «Раса» и структура романа.</p>
+        </a>
+        <a class="card" href="about.html">
+          <div class="num">Автор</div>
+          <h3>Пио Бароха</h3>
+          <p>Жизнь врача и писателя, который стал одним из главных прозаиков Испании.</p>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Читательское издание романа «Древо познания» (El árbol de la ciencia, 1911) Пио Барохи.<br>Пересказ и комментарии составлены для удобного чтения. Закладки и настройки сохраняются в вашем браузере.</p>
+  </footer>
+</body>
+</html>
