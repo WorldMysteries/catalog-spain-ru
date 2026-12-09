@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-font-size="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ветер селений — Мигель Эрнандес (1937)</title>
+  <meta name="description" content="Книга стихов Мигеля Эрнандеса «Ветер селений» (Viento del pueblo, 1937): 25 стихотворений, посвящение Висенте Алейксандре, параллельный испанский оригинал, комментарии, словарь и послесловие.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem("mh_veter_selenij_v1_theme");
+        var s = localStorage.getItem("mh_veter_selenij_v1_font_size");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+        if (s) document.documentElement.setAttribute("data-font-size", s);
+      } catch(e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/book.css">
+</head>
+<body data-page="index.html">
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress__bar" id="reading-progress-bar"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="topbar__brand">
+        <a class="topbar__home" href="index.html">
+          
+          <span>Ветер селений</span>
+        </a>
+        <span class="topbar__author">Мигель Эрнандес</span>
+      </div>
+
+      <div class="topbar__pos">Валенсия · 1937</div>
+
+      <div class="topbar__controls">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="icon-btn" data-set-theme="paper" title="Бумага (T)" aria-label="Светлая тема">
+            <span class="theme-dot theme-dot--paper"></span>
+          </button>
+          <button type="button" class="icon-btn" data-set-theme="sepia" title="Сепия (T)" aria-label="Сепия">
+            <span class="theme-dot theme-dot--sepia"></span>
+          </button>
+          <button type="button" class="icon-btn" data-set-theme="night" title="Ночь (T)" aria-label="Ночная тема">
+            <span class="theme-dot theme-dot--night"></span>
+          </button>
+        </div>
+
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="icon-btn" data-action="font-dec" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="icon-btn" data-action="font-inc" title="Увеличить шрифт" aria-label="Увеличить шрифт">А+</button>
+        </div>
+
+        
+
+        <button type="button" class="icon-btn icon-btn--standalone" data-action="open-toc" title="Содержание и закладки (M)" aria-label="Открыть содержание">
+          <span aria-hidden="true">☰</span>
+          <span class="btn-label-desktop">Содержание</span>
+          <span class="badge-count" data-bookmark-count></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">Мигель Эрнандес · 1937</p>
+      <h1 class="hero__title">Ветер селений</h1>
+      <p class="hero__subtitle">Viento del pueblo. Poesía en la guerra</p>
+      <p class="hero__lead">Полное многостраничное издание знаменитого поэтического сборника, вышедшего в Валенсии осенью 1937 года: посвящение Висенте Алейксандре, все двадцать пять стихотворений в точном авторском порядке с возможностью чтения параллельно с испанским оригиналом, литературные комментарии, словарь образов и послесловие.</p>
+
+      <blockquote class="hero__epigraph">
+        <p>«Поэты — ветер селений: мы рождены, чтобы проходить сквозь поры народа и вести его взор и чувства к самым прекрасным вершинам… Народ ждёт поэтов, приложив слух и душу к подножию каждого века».</p>
+        <footer>Из посвящения Висенте Алейксандре, 1937</footer>
+      </blockquote>
+
+      <div class="hero__actions">
+        <a class="btn-primary" href="posvyashchenie.html">Начать чтение →</a>
+        <a class="btn-secondary" href="slovar.html">Лица, образы и места</a>
+        <a class="btn-secondary" href="o-knige.html">О сборнике</a>
+      </div>
+    </header>
+
+    <section class="resume-card" id="resume-card" aria-label="Продолжить чтение">
+      <div>
+        <div class="resume-card__meta">Вы остановились здесь</div>
+        <div class="resume-card__title" id="resume-title"></div>
+        <div class="resume-card__stats" id="resume-stats"></div>
+      </div>
+      <a class="btn-primary" id="resume-link" href="posvyashchenie.html">Продолжить →</a>
+    </section>
+
+    <div class="toc-tools" aria-label="Поиск и отбор по книге">
+      <div class="search-box">
+        <span class="search-box__icon" aria-hidden="true">⌕</span>
+        <input type="search" id="toc-search" class="search-box__input" placeholder="Найти стихотворение, образ, место или испанское название…" aria-label="Поиск по оглавлению">
+      </div>
+      <div class="filter-pills" role="group" aria-label="Фильтр по жанру">
+        <button type="button" class="filter-pill is-active" data-filter="all">Все (27)</button>
+        <button type="button" class="filter-pill" data-filter="elegy">Элегии</button>
+        <button type="button" class="filter-pill" data-filter="romance">Романсы</button>
+        <button type="button" class="filter-pill" data-filter="ode">Оды и куартеты</button>
+        <button type="button" class="filter-pill" data-filter="epic">Гимны и пророчества</button>
+        <button type="button" class="filter-pill" data-filter="lyric">Лирика</button>
+        <button type="button" class="filter-pill" data-filter="invective">Сатира</button>
+      </div>
+    </div>
+
+    <div class="toc-empty" id="toc-empty">По вашему запросу в оглавлении ничего не найдено. Попробуйте очистить поиск или выбрать все разделы.</div>
+
+    <section class="toc-section">
+      <h2 class="toc-section__heading">Порог книги</h2>
+      <p class="toc-section__desc">Авторское письмо-манифест, открывающее первое валенсийское издание 1937 года.</p>
+      <ol class="toc-list">
+        <li class="toc-item" data-file="posvyashchenie.html" data-category="prose">
+          <a class="toc-link" href="posvyashchenie.html">
+            <span class="toc-link__num">·</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Посвящение Висенте Алейксандре<span class="toc-link__orig">Dedicatoria a Vicente Aleixandre</span></span>
+              <span class="toc-link__excerpt">«Поэты — ветер селений: мы рождены, чтобы проходить сквозь поры народа и вести его взор и чувства к самым прекрасным вершинам».</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">посвящение</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-section">
+      <h2 class="toc-section__heading">I. Ветер и скорбь</h2>
+      <p class="toc-section__desc">От плача по Федерико Гарсиа Лорке и окопной клятвы — к заглавному романсу, «Мальчику-пахарю» и памяти Пабло де ла Торрьенте.</p>
+      <ol class="toc-list">
+        <li class="toc-item" data-file="01-elegiya-pervaya.html" data-category="elegy">
+          <a class="toc-link" href="01-elegiya-pervaya.html">
+            <span class="toc-link__num">01</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Элегия первая<span class="toc-link__orig">Elegía primera</span></span>
+              <span class="toc-link__excerpt">Плач по убитому в Гранаде поэту: смерть с ржавым копьём проходит по полям Испании, но песня и тень Лорки остаются в самой земле и ветре.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">элегия</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="02-sidya-nad-pavshimi.html" data-category="romance">
+          <a class="toc-link" href="02-sidya-nad-pavshimi.html">
+            <span class="toc-link__num">02</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Сидя среди павших<span class="toc-link__orig">Sentado sobre los muertos</span></span>
+              <span class="toc-link__excerpt">Первая окопная клятва поэта: сидя над погибшими за два первых месяца войны, он целует пустые башмаки и отдаёт свой голос народу.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">романс</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="03-veter-selenij.html" data-category="romance">
+          <a class="toc-link" href="03-veter-selenij.html">
+            <span class="toc-link__num">03</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Ветер селений несёт меня<span class="toc-link__orig">Vientos del pueblo me llevan</span></span>
+              <span class="toc-link__excerpt">Сердцевина всего сборника: гордый манифест Испании — страны львов, орлов и быков, а не покорных волов; перекличка всех её земель и соловей, поющий над винтовками.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">романс · заглавное</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="04-malchik-pahar.html" data-category="ode">
+          <a class="toc-link" href="04-malchik-pahar.html">
+            <span class="toc-link__num">04</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Мальчик-пахарь<span class="toc-link__orig">El niño yuntero</span></span>
+              <span class="toc-link__excerpt">Одно из самых пронзительных стихотворений о детстве, сломленном под ярмом: ребёнок, родившийся на земле, уже с колыбели обречён тянуть плуг.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">куартеты</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="05-trusy.html" data-category="invective">
+          <a class="toc-link" href="05-trusy.html">
+            <span class="toc-link__num">05</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Трусы<span class="toc-link__orig">Los cobardes</span></span>
+              <span class="toc-link__excerpt">Резкая, площадно-сатирическая инвектива против дезертиров и тыловых болтунов, которые шумны в мирные дни и прячутся по погребам при первом выстреле.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">инвектива · романс</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="06-elegiya-vtoraya.html" data-category="elegy">
+          <a class="toc-link" href="06-elegiya-vtoraya.html">
+            <span class="toc-link__num">06</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Элегия вторая<span class="toc-link__orig">Elegía segunda</span></span>
+              <span class="toc-link__excerpt">Памяти кубинского писателя и фронтового товарища Пабло де ла Торрьенте Брау, павшего под Махадаондой: прощание, в котором кубинское море встречается с землёй Испании.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">элегия</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-section">
+      <h2 class="toc-section__heading">II. Голос юности и фронта</h2>
+      <p class="toc-section__desc">Призывы к молодым, обращение к народам мира, баллада о Росарио, сонет интербригадовцу и гимн сборщиков олив Хаэна.</p>
+      <ol class="toc-list">
+        <li class="toc-item" data-file="07-nasha-yunost.html" data-category="epic">
+          <a class="toc-link" href="07-nasha-yunost.html">
+            <span class="toc-link__num">07</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Наша юность не умирает<span class="toc-link__orig">Nuestra juventud no muere</span></span>
+              <span class="toc-link__excerpt">Павшие молодые защитники — не мёртвые, а титаны, шагнувшие в землю с улыбкой; одна капля чистой отваги дороже целого трусливого океана.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">гимн · сильва</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="08-zovu-yunost.html" data-category="romance">
+          <a class="toc-link" href="08-zovu-yunost.html">
+            <span class="toc-link__num">08</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Зову молодёжь<span class="toc-link__orig">Llamo a la juventud</span></span>
+              <span class="toc-link__excerpt">Обращение к пятнадцати- и восемнадцатилетним: юность всегда идёт вперёд, в её руках — судьба и завтрашний день Испании.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">романс · призыв</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="09-uslysh-etot-golos.html" data-category="epic">
+          <a class="toc-link" href="09-uslysh-etot-golos.html">
+            <span class="toc-link__num">09</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Примите этот голос<span class="toc-link__orig">Recoged esta voz</span></span>
+              <span class="toc-link__excerpt">Самое протяжённое стихотворение сборника: обращение к народам всего мира — услышать голос истекающей кровью Испании, пока пожар не перекинулся на Европу.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">воззвание · сильва</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="10-rosario-dinamitera.html" data-category="ode">
+          <a class="toc-link" href="10-rosario-dinamitera.html">
+            <span class="toc-link__num">10</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Росарио, динамитчица<span class="toc-link__orig">Rosario, dinamitera</span></span>
+              <span class="toc-link__excerpt">Баллада о юной швее Росарио Санчес Мора, потерявшей правую руку от взрыва динамита при обороне Мадрида и ставшей символом стойкости.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">децимы</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="11-podenshchiki.html" data-category="ode">
+          <a class="toc-link" href="11-podenshchiki.html">
+            <span class="toc-link__num">11</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Подёнщики<span class="toc-link__orig">Jornaleros</span></span>
+              <span class="toc-link__excerpt">Обращение к батракам, веками получавшим за пот один свинец и унижение: земля принадлежит тем, кто поднимает её своими руками.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">ода · сервентесии</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="12-interbrigadovcu.html" data-category="elegy">
+          <a class="toc-link" href="12-interbrigadovcu.html">
+            <span class="toc-link__num">12</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Интернациональному солдату, павшему в Испании<span class="toc-link__orig">Al soldado internacional caído en España</span></span>
+              <span class="toc-link__excerpt">Единственный сонет в сборнике: высокий памятник добровольцу из далёких стран, чьё сердце не знало границ и растворилось в испанской земле.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">сонет</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="13-sborshchiki-oliv.html" data-category="ode">
+          <a class="toc-link" href="13-sborshchiki-oliv.html">
+            <span class="toc-link__num">13</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Сборщики олив<span class="toc-link__orig">Aceituneros</span></span>
+              <span class="toc-link__excerpt">«Андалусцы Хаэна, гордые сборщики олив!» — песнь о том, что оливковые рощи выращены не деньгами и не засухой, а человеческим потом и кровью; ныне официальный гимн провинции Хаэн.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">куартеты · гимн</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-section">
+      <h2 class="toc-section__heading">III. Труд, гнев и пламя</h2>
+      <p class="toc-section__desc">Видение Севильи, сатира Гвадалахары, философские оды человеческим рукам и поту, клятва радости и предчувствие европейского пожара.</p>
+      <ol class="toc-list">
+        <li class="toc-item" data-file="14-videnie-sevili.html" data-category="elegy">
+          <a class="toc-link" href="14-videnie-sevili.html">
+            <span class="toc-link__num">14</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Видение Севильи<span class="toc-link__orig">Visión de Sevilla</span></span>
+              <span class="toc-link__excerpt">Горькое обращение к захваченной Севилье — «городу мансанильи и белых балконов», где умолкли гитары и потемнели воды Гвадалквивира.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">видение · сильва</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="15-pepelnyj-mussolini.html" data-category="invective">
+          <a class="toc-link" href="15-pepelnyj-mussolini.html">
+            <span class="toc-link__num">15</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Пепельный Муссолини<span class="toc-link__orig">Ceniciento Mussolini</span></span>
+              <span class="toc-link__excerpt">Сатирическая инвектива после разгрома итальянского экспедиционного корпуса под Гвадалахарой: гневное обличение диктатора, приславшего солдат на чужую землю.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">инвектива · сильва</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="16-ruki.html" data-category="ode">
+          <a class="toc-link" href="16-ruki.html">
+            <span class="toc-link__num">16</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Руки<span class="toc-link__orig">Las manos</span></span>
+              <span class="toc-link__excerpt">Философская ода человеческой руке: в мире сталкиваются два рода рук — руки созидающие, держащие плуг и молот, и руки праздные, живущие чужим трудом.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">ода · сервентесии</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="17-pot.html" data-category="ode">
+          <a class="toc-link" href="17-pot.html">
+            <span class="toc-link__num">17</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Пот<span class="toc-link__orig">El sudor</span></span>
+              <span class="toc-link__excerpt">Гимн соли земного труда: пот работника — не унижение, а венец и сияющая влага, роднящая человека с морем, дождём и соком деревьев.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">ода · сервентесии</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="18-klyatva-radosti.html" data-category="epic">
+          <a class="toc-link" href="18-klyatva-radosti.html">
+            <span class="toc-link__num">18</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Клятва радости<span class="toc-link__orig">Juramento de la alegría</span></span>
+              <span class="toc-link__excerpt">Вопреки дыму и руинам поэт клянётся сберечь способность к радости: смех и свет — такая же необходимая сила сопротивления, как стойкость в бою.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">гимн · сильва</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="19-pervoe-maya.html" data-category="epic">
+          <a class="toc-link" href="19-pervoe-maya.html">
+            <span class="toc-link__num">19</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Первое мая 1937<span class="toc-link__orig">Primero de mayo de 1937</span></span>
+              <span class="toc-link__excerpt">Лаконичная, как удар колокола, весенняя хроника: первое мая военного года — праздник, который люди встречают с рабочим инструментом и винтовкой в руках.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">сильва · хроника</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="20-pozhar.html" data-category="epic">
+          <a class="toc-link" href="20-pozhar.html">
+            <span class="toc-link__num">20</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Пожар<span class="toc-link__orig">El incendio</span></span>
+              <span class="toc-link__excerpt">Тревожное пророческое видение: Европа уже занялась пламенем, пожар, вспыхнувший над испанскими городами, угрожает перекинуться на весь континент.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">пророчество · сильва</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-section">
+      <h2 class="toc-section__heading">IV. Любовь и земля Испании</h2>
+      <p class="toc-section__desc">«Песня женатого солдата», разговор с испанским крестьянином, портрет Пасионарии, песнь Эускади и финал у берегов Мансанареса.</p>
+      <ol class="toc-list">
+        <li class="toc-item" data-file="21-pesnya-zhenatogo-soldata.html" data-category="lyric">
+          <a class="toc-link" href="21-pesnya-zhenatogo-soldata.html">
+            <span class="toc-link__num">21</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Песня женатого солдата<span class="toc-link__orig">Canción del esposo soldado</span></span>
+              <span class="toc-link__excerpt">Лирическая вершина сборника: обращение к жене Хосефине и будущему сыну — «для сына будет мир, который я кую», соединение любви, отцовства и долга.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">лирика · сервентесии</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="22-krestyanin-ispanii.html" data-category="romance">
+          <a class="toc-link" href="22-krestyanin-ispanii.html">
+            <span class="toc-link__num">22</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Крестьянин Испании<span class="toc-link__orig">Campesino de España</span></span>
+              <span class="toc-link__excerpt">Разговор поэта с пахарем на равных: человек от земли, сам выросший среди стад и садов Ориуэлы, обращается к испанскому крестьянину как к главной опоре страны.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">романс</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="23-pasionariya.html" data-category="ode">
+          <a class="toc-link" href="23-pasionariya.html">
+            <span class="toc-link__num">23</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Пасионария<span class="toc-link__orig">Pasionaria</span></span>
+              <span class="toc-link__excerpt">Портрет Долорес Ибаррури (Пасионарии) — «бронзового голоса, который невозможно задушить», соединяющего суровость северных рудников и материнскую скорбь.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">ода · сильва</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="24-euskadi.html" data-category="epic">
+          <a class="toc-link" href="24-euskadi.html">
+            <span class="toc-link__num">24</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Эускади<span class="toc-link__orig">Euzkadi</span></span>
+              <span class="toc-link__excerpt">Отклик на трагедию Страны Басков, бомбардировку Герники и падение Бильбао: земля железа, моря и древнего дуба не покоряется силе.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">гимн · сильва</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+        <li class="toc-item" data-file="25-sila-mansanaresa.html" data-category="epic">
+          <a class="toc-link" href="25-sila-mansanaresa.html">
+            <span class="toc-link__num">25</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Сила Мансанареса<span class="toc-link__orig">Fuerza del Manzanares</span></span>
+              <span class="toc-link__excerpt">Заключительное стихотворение сборника: скромная мадридская речка Мансанарес, над которой столетиями подшучивали поэты, в час осады стала непреодолимой стеной и океаном мужества.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">финал · сильва</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-section">
+      <h2 class="toc-section__heading">Послесловие</h2>
+      <p class="toc-section__desc">Судьба валенсийского тиража 1937 года, дорога к тюрьме в Аликанте и вторая жизнь стихов в музыке и памяти.</p>
+      <ol class="toc-list">
+        <li class="toc-item" data-file="posleslovie.html" data-category="prose">
+          <a class="toc-link" href="posleslovie.html">
+            <span class="toc-link__num">§</span>
+            <span class="toc-link__body">
+              <span class="toc-link__title">Послесловие: судьба книги и поэта<span class="toc-link__orig">1937–1942 и далее</span></span>
+              <span class="toc-link__excerpt">Как книга, рождённая в окопах и изданная в Валенсии осенью 1937 года, стала уликой на суде, была запрещена на десятилетия — и вернулась гимном и песней.</span>
+            </span>
+            <span class="toc-link__aside">
+              <span class="toc-tag">послесловие</span>
+              <span class="toc-status"></span>
+            </span>
+          </a>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <nav class="site-footer__nav" aria-label="Разделы книги">
+        <a href="index.html">Оглавление</a>
+        <a href="posvyashchenie.html">Начать чтение</a>
+        <a href="slovar.html">Лица, образы и места</a>
+        <a href="o-knige.html">О сборнике и поэте</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </nav>
+      <p>Мигель Эрнандес — «Ветер селений» (<em>Viento del pueblo. Poesía en la guerra</em>, Валенсия, 1937). Книжное издание для спокойного чтения: 25 стихотворений, посвящение Висенте Алейксандре, комментарии, словарь образов и послесловие. Тема оформления, размер шрифта и закладки сохраняются в вашем браузере.</p>
+      
+    </div>
+  </footer>
+  <script src="assets/reader.js" defer></script>
+</body>
+</html>
