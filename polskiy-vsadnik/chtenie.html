@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как читать это издание — Польский всадник</title>
+<meta name="description" content="Три темы, размер буквы, закладки и порядок, которого нет у автора. Всё помнится на этом устройстве и никуда не отправляется.">
+<link rel="icon" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,480;1,9..144,560&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,520;1,6..72,400;1,6..72,520&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/edition.css">
+<script src="js/boot.js"></script>
+
+</head>
+<body data-page="chtenie" data-kind="essay">
+<a class="skip" href="#content">К тексту</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<header class="bar">
+  <a class="brand" href="index.html">
+    <svg class="seal" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1c1712"/><circle cx="32" cy="32" r="20" fill="none" stroke="#c4a574" stroke-width="1.4"/><path d="M14 40c6-2 10-8 14-8 2 0 3 2 5 2 4 0 6-7 11-8" fill="none" stroke="#f3ecdf" stroke-width="1.6" stroke-linecap="round"/><circle cx="44" cy="24" r="2.2" fill="#8d3b2e"/></svg>
+    <span class="brand-text"><span class="brand-kicker">Издание для чтения</span><span class="brand-title">Польский всадник</span></span>
+  </a>
+  <span class="bar-spacer"></span>
+  <span class="book-count hide-sm" id="bookCount"></span>
+  <div class="bar-actions">
+    <button class="text-btn" id="tocBtn" type="button" aria-label="Оглавление"><span class="toc-label">Оглавление</span><span class="toc-icon" aria-hidden="true">☰</span></button>
+    <a class="icon-btn" href="poisk.html" aria-label="Поиск">⌕</a>
+    <div class="font-group" role="group" aria-label="Размер шрифта">
+      <button class="icon-btn" id="fontSmaller" type="button" aria-label="Меньше шрифт">A−</button>
+      <button class="icon-btn" id="fontLarger" type="button" aria-label="Больше шрифт">A+</button>
+    </div>
+    <button class="text-btn" id="themeBtn" type="button">Бумага</button>
+    <button class="icon-btn" id="markBtn" type="button" aria-pressed="false" aria-label="Закладка">☆</button>
+  </div>
+</header>
+<div class="overlay" id="tocOverlay" hidden>
+  <div class="drawer" role="dialog" aria-modal="true" aria-label="Оглавление">
+    <header><h2>Оглавление</h2><button class="text-btn" id="tocClose" type="button">Закрыть</button></header>
+    <div id="tocBody"></div>
+  </div>
+</div>
+<main id="content"><div class="wrap page-head">
+    <p class="eyebrow">Чтение</p>
+    <h1>Как читать это издание</h1>
+    <hr class="double-rule">
+    <p class="lede">Три темы, размер буквы, закладки и порядок, которого нет у автора. Всё помнится на этом устройстве и никуда не отправляется.</p>
+    
+    
+      <div class="prose">
+        <p>Эпизоды — наш берег, не главы Муньоса Молины. В романе три большие части, внутри первой время ходит кругом. Мы развели голоса, чтобы можно было не потерять Педро в тот момент, когда говорят о внуке. Если хотите гуще, читайте часть залпом, не возвращаясь в оглавление. Если хотите ясности, держите рядом <a href="hronika.html">хронику</a> и <a href="derevo.html">древо</a>.</p>
+        <p>Вверху каждой страницы — полоска продвижения по тексту. Рядом с названием, когда вы внутри эпизода, — номер в ряду тридцати двух. Кнопка «Бумага», «Сепия» или «Ночь» меняет тему; размер буквы — кнопки A− и A+. Звезда ставит закладку. Всё это остаётся на вашем устройстве: ни учётной записи, ни чужого сервера памяти.</p>
+        <div class="help-keys">
+          <span><kbd>→</kbd> <kbd>←</kbd> следующий и предыдущий эпизод</span>
+          <span><kbd>T</kbd> тема</span>
+          <span><kbd>B</kbd> закладка</span>
+          <span><kbd>O</kbd> оглавление</span>
+          <span><kbd>/</kbd> поиск</span>
+        </div>
+        <p>На клавиатуре те же действия слышат и латинские, и русские буквы: Т, Б, Щ. Оглавление открывается кнопкой и прячется по щелчку мимо панели или по Esc. Прочитанным эпизод считается, когда вы дошли примерно до последней четверти; на оглавлении он отмечается. Это не экзамен. Счётчик можно сбросить внизу главной страницы.</p>
+        <p>Поиск идёт по заглавиям, именам, местам и тексту путеводителя, не по роману. «Галас», «1941», «воск», «Брюссель» — хорошие входы. Ссылки из текста ведут в словарь героев: вернуться можно шагом назад, не теряя места, если закладка уже стоит.</p>
+        <p>Иллюстрации сделаны для этого издания. Всадник не является репродукцией холста Рембрандта, город — не протокольной Убедой, сундук — не архивом Рамиро. Они держат тон. Подписи говорят об этом прямо, чтобы красота не притворялась документом.</p>
+        <p>И главное, ещё раз, без канцелярии. Здесь пересказ, разбор и сцена, собранная по смыслу свидетельств о книге. Здесь нет перевода Надежды Огиенко и нет испанского оригинала. Если фраза покажется вам слишком похожей на автора — нам не удалось, и это наша ошибка, не приглашение читать путеводитель вместо романа.</p>
+      </div>
+      <section class="cast-block">
+        <h2>Закладки на этом устройстве</h2>
+        <div id="markList"></div>
+      </section>
+    
+  </div></main>
+<footer class="site-footer"><div class="wrap">
+    <p>Путеводитель по роману Антонио Муньоса Молины. Пересказ и разбор — не текст книги.</p>
+    <nav>
+      <a href="index.html">Оглавление</a>
+      <a href="o-romane.html">О романе</a>
+      <a href="avtor.html">Автор</a>
+      <a href="personazhi.html">Герои</a>
+      <a href="mesta.html">Места</a>
+      <a href="hronika.html">Хроника</a>
+      <a href="derevo.html">Род</a>
+      <a href="kartina.html">Картина</a>
+      <a href="posleslovie.html">Послесловие</a>
+      <a href="chtenie.html">Как читать</a>
+    </nav>
+  </div></footer>
+<script src="js/catalog.js"></script>
+<script src="js/edition.js"></script>
+</body></html>

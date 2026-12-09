@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Герои — Польский всадник</title>
+<meta name="description" content="Словарь персонажей романа Антонио Муньоса Молины «Польский всадник».">
+<link rel="icon" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,480;1,9..144,560&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,520;1,6..72,400;1,6..72,520&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/edition.css">
+<script src="js/boot.js"></script>
+
+</head>
+<body data-page="personazhi" data-kind="guide">
+<a class="skip" href="#content">К тексту</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<header class="bar">
+  <a class="brand" href="index.html">
+    <svg class="seal" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1c1712"/><circle cx="32" cy="32" r="20" fill="none" stroke="#c4a574" stroke-width="1.4"/><path d="M14 40c6-2 10-8 14-8 2 0 3 2 5 2 4 0 6-7 11-8" fill="none" stroke="#f3ecdf" stroke-width="1.6" stroke-linecap="round"/><circle cx="44" cy="24" r="2.2" fill="#8d3b2e"/></svg>
+    <span class="brand-text"><span class="brand-kicker">Издание для чтения</span><span class="brand-title">Польский всадник</span></span>
+  </a>
+  <span class="bar-spacer"></span>
+  <span class="book-count hide-sm" id="bookCount"></span>
+  <div class="bar-actions">
+    <button class="text-btn" id="tocBtn" type="button" aria-label="Оглавление"><span class="toc-label">Оглавление</span><span class="toc-icon" aria-hidden="true">☰</span></button>
+    <a class="icon-btn" href="poisk.html" aria-label="Поиск">⌕</a>
+    <div class="font-group" role="group" aria-label="Размер шрифта">
+      <button class="icon-btn" id="fontSmaller" type="button" aria-label="Меньше шрифт">A−</button>
+      <button class="icon-btn" id="fontLarger" type="button" aria-label="Больше шрифт">A+</button>
+    </div>
+    <button class="text-btn" id="themeBtn" type="button">Бумага</button>
+    <button class="icon-btn" id="markBtn" type="button" aria-pressed="false" aria-label="Закладка">☆</button>
+  </div>
+</header>
+<div class="overlay" id="tocOverlay" hidden>
+  <div class="drawer" role="dialog" aria-modal="true" aria-label="Оглавление">
+    <header><h2>Оглавление</h2><button class="text-btn" id="tocClose" type="button">Закрыть</button></header>
+    <div id="tocBody"></div>
+  </div>
+</div>
+<main id="content"><div class="wrap page-head">
+    <p class="eyebrow">Словарь</p>
+    <h1>Герои</h1>
+    <hr class="double-rule">
+    <p class="lede">Имена в романе повторяются, прозвища прилипают навсегда, а мать рассказчика так и остаётся без имени. Здесь каждый заведён один раз — чтобы в круге первой части было за кого держаться.</p>
+    <div class="filter-row"><button class="chip" type="button" data-filter="all" aria-pressed="true">Все</button><button class="chip" type="button" data-filter="rod" aria-pressed="false">Род</button><button class="chip" type="button" data-filter="voina" aria-pressed="false">Война</button><button class="chip" type="button" data-filter="gorod" aria-pressed="false">Город</button><button class="chip" type="button" data-filter="molodost" aria-pressed="false">Юность</button><button class="chip" type="button" data-filter="potom" aria-pressed="false">Потом</button></div>
+    <div class="grid-2"><article class="person" id="manuel" data-gen="molodost">
+    <span class="years">род. 1956</span>
+    <h3>Мануэль</h3>
+    <p class="note-small">Рассказчик и переводчик</p>
+    <p>Сын Франсиско и безымянной в романе матери, внук Леонор. Детство — огород и школа, юность — рок и жажда уехать, взрослая жизнь — синхронный перевод в Париже и Брюсселе. К 1991 году идеальный чужак: нигде не груб и нигде не свой. Встреча с Надей и смерть бабушки возвращают его в Магину не туристом, а наследником истории, которую он слышал осколками.</p>
+  </article><article class="person" id="nadia" data-gen="molodost">
+    <span class="years">род. 1955</span>
+    <h3>Надя Галас</h3>
+    <p class="note-small">Дочь команданте, она же Эллисон</p>
+    <p>Родилась в Нью-Йорке, дочь Галаса и ирландки-библиотекарши. Двуязычна, работает с туризмом, была замужем за Бобом Эллисоном, есть сын. В 1973-м проводит в Магине месяцы, которые город запомнит лучше, чем она хотела. В 1991-м узнаёт Мануэля на конгрессе под чужим именем и потом перестаёт переводить себя на чужие имена.</p>
+  </article><article class="person" id="galaz" data-gen="voina">
+    <span class="years">1904–1991</span>
+    <h3>Команданте Галас</h3>
+    <p class="note-small">Офицер, удержавший город</p>
+    <p>Военная династия, Марокко, Сандхерст, брак в Сеуте, который остыл ещё до Магины. В июле 1936-го стреляет в лейтенанта Месталью и не даёт гарнизону подняться против Республики. После поражения — Америка, библиотека, второй брак, дочь, бутылка, дом престарелых в Нью-Джерси. Возит с собой лист с польским всадником и, не читая, сундук Рамиро.</p>
+  </article><article class="person" id="mercurio" data-gen="rod">
+    <span class="years">ок. 1850–1947</span>
+    <h3>Дон Меркурио</h3>
+    <p class="note-small">Врач, прапрадед Мануэля</p>
+    <p>Вольнодумец, бежавший из Мадрида после убийства Прима. В Магине его побаиваются и зовут, когда больше некого. Любовь к Агеде кончается его бегством за море и её стеной. Вернувшись, ищет сына и получает отказ. В 1941-м узнаёт мумию, заказывает восковую копию и умирает под лютеранскую Песнь песней.</p>
+  </article><article class="person" id="agueda" data-gen="rod">
+    <span class="years">ум. 1871</span>
+    <h3>Агеда Давалос</h3>
+    <p class="note-small">Жена хозяина башен</p>
+    <p>Молодая жена Давалоса, любовь дона Меркурио, мать Педро. После раскрытия связи замурована в Каса-де-лас-Торрес. Сухой камень хранит лицо до 1941 года. Дальше её хранят фотография Рамиро и воск, который правнук увидит в витрине.</p>
+  </article><article class="person" id="davalos" data-gen="rod">
+    <span class="years">XIX век</span>
+    <h3>Давалос</h3>
+    <p class="note-small">Хозяин Каса-де-лас-Торрес</p>
+    <p>Консерватор и человек клерикального порядка. Узнав об измене, устраняет Агеду, отдаёт ребёнка учреждению и покидает город, оставив дворец сторожам. Его власть — это камень и молчание, не речь.</p>
+  </article><article class="person" id="pedro" data-gen="rod">
+    <span class="years">1871–1953</span>
+    <h3>Педро Экспосито</h3>
+    <p class="note-small">Подкидыш, прадед</p>
+    <p>Сын Агеды и Меркурио, воспитанный огородником. Воюет на Кубе в 1890-е, возвращается почти одновременно с отцом и отказывается узнавать родителей. Фамилия учреждения прилипает к роду. Отец Леонор.</p>
+  </article><article class="person" id="leonor" data-gen="rod">
+    <span class="years">ок. 1910–1991</span>
+    <h3>Леонор</h3>
+    <p class="note-small">Бабушка Мануэля</p>
+    <p>В 1920-е — самая красивая девушка Магины. Жена деда Мануэля, мать семерых, руки в шерсти матрасов. В старости смотрит телевизор и всё ещё пытается ухаживать за мужем. Её смерть в 1991-м возвращает внука в город.</p>
+  </article><article class="person" id="ded" data-gen="voina">
+    <span class="years">род. 1903</span>
+    <h3>Дед Мануэль</h3>
+    <p class="note-small">Штурмовик Республики</p>
+    <p>Работник, муж Леонор. Плачет от песен любой стороны и верит в порядок явки на пост. В день взятия города националистами выходит на службу вопреки совету тестя, получает два года лагеря и идёт домой сутки пешком. В семье его помнят и верность, и пьяную руку.</p>
+  </article><article class="person" id="francisco" data-gen="gorod">
+    <span class="years">род. 1928</span>
+    <h3>Франсиско</h3>
+    <p class="note-small">Отец рассказчика</p>
+    <p>Огородник и рыночный ряд с четырёх утра. Купит землю и сделает её живой, мечтает о садовничьей работе на побережье, болезнь отменит мечту. В девяностых гордится фургоном. Молчалив так, что сын всю жизнь переводит это молчание и всё равно ошибается.</p>
+  </article><article class="person" id="mat" data-gen="gorod">
+    <span class="years">род. ок. 1930</span>
+    <h3>Мать Мануэля</h3>
+    <p class="note-small">Безымянная в романе</p>
+    <p>Дочь Леонор. Поле, плетение, тихая вера. Удивляется, когда на неё смотрят как на человека. Поздно садится улучшать грамотность — не для карьеры, для достоинства. Голос на автоответчике в 1991-м короче, чем она говорила бы соседу.</p>
+  </article><article class="person" id="ramiro" data-gen="gorod">
+    <span class="years">XX век</span>
+    <h3>Рамиро Портретист</h3>
+    <p class="note-small">Фотограф Магины</p>
+    <p>Ученик Отто Ценнера. Снимает город сорок лет и не снимает себя. Влюбляется в карточку Агеды. В 1973-м отдаёт сундук Галасу и уходит в Мадрид уличным фотографом. Без него у романа не было бы вещественного архива.</p>
+  </article><article class="person" id="zenner" data-gen="gorod">
+    <span class="years">ок. 1890–?</span>
+    <h3>Отто Ценнер</h3>
+    <p class="note-small">Немецкий фотограф</p>
+    <p>Берлинская богема, сержант Великой войны, беглец от революции. В Магине — Шуберт, шнапс, Надар и ученик Рамиро. В 1941-м уходит в старой форме «воевать с большевиками». Дальше — слухи и пустое ателье.</p>
+  </article><article class="person" id="juliano" data-gen="gorod">
+    <span class="years">род. ок. 1910</span>
+    <h3>Хулиано</h3>
+    <p class="note-small">Возница, потом таксист</p>
+    <p>Возит телегу Меркурио, тайно вывозит мумию, читает у его смерти, наследует воск. В 1973-м везёт Надю из комиссариата. В 1991-м, из богадельни, рассказывает Мануэлю правду, которую город заменил легендой.</p>
+  </article><article class="person" id="florencio" data-gen="voina">
+    <span class="years">1910–1990</span>
+    <h3>Флоренсио Перес</h3>
+    <p class="note-small">Полицейский и непечатаемый поэт</p>
+    <p>В июле 1936-го случайно арестован и отпущен благодаря Чаморро, затем переходит к националистам. После войны — начальник полиции, который лучше пишет плохие стихи, чем раскрывает дела. Пьёт с Чаморро под видом надзора. В 1973-м отпускает Надю. На пенсии пишет мемуары будущего.</p>
+  </article><article class="person" id="chamorro" data-gen="voina">
+    <span class="years">род. ок. 1915</span>
+    <h3>Лейтенант Чаморро</h3>
+    <p class="note-small">Республиканец, потом работник</p>
+    <p>В июле доносит Галасу о заговоре, воюет, выходит лейтенантом из барселонской школы. После поражения — четырнадцать лет тюрьмы, затем новая отсидка за попытку покушения в сьерре. Позже работает у отца Мануэля и дружит с Флоренсио вопреки анкетам.</p>
+  </article><article class="person" id="mestalla" data-gen="voina">
+    <span class="years">ум. 1936</span>
+    <h3>Лейтенант Месталья</h3>
+    <p class="note-small">Офицер, которого Галас застрелил</p>
+    <p>Единственный в гарнизоне, кто уважал Галаса, и уважение к июлю стало ненавистью. Перед строем отказывается подчиниться и падает от выстрела в грудь. Его смерть — цена того, что Магина в тот день не поднимается.</p>
+  </article><article class="person" id="bilbao" data-gen="voina">
+    <span class="years">ум. 1936</span>
+    <h3>Полковник Бильбао</h3>
+    <p class="note-small">Командир гарнизона</p>
+    <p>Растрёпанный, несчастливый в детях, по-отечески привязан к Галасу. В день мятежа не может выбрать и пьёт. Когда город уже удержан не им, стреляет в себя.</p>
+  </article><article class="person" id="domingo" data-gen="voina">
+    <span class="years">род. 1910-е</span>
+    <h3>Доминго Гонсалес</h3>
+    <p class="note-small">Фалангист, потом ослеплённый</p>
+    <p>В 1936-м скрывается от республиканской охоты, возвращается после войны уже чином и жестоким обвинителем. Месть настигает его слепотой: ему выжигают глаза и обещают вернуться. До конца дней живёт в страхе, сходит с ума, уходит из города в развалины.</p>
+  </article><article class="person" id="praxis" data-gen="molodost">
+    <span class="years">род. ок. 1940</span>
+    <h3>Праксис</h3>
+    <p class="note-small">Учитель литературы</p>
+    <p>Хосе Мануэль, сосланный из Мадрида в Магину. Учит живо, заводит роман с Надей и обрывает его по требованию своей женщины. В девяностых — депутат, говорящий о защите западной культуры. Шрам от него остаётся не у него.</p>
+  </article><article class="person" id="marina" data-gen="molodost">
+    <span class="years">род. 1956</span>
+    <h3>Марина</h3>
+    <p class="note-small">Первая любовь Мануэля</p>
+    <p>Одноклассница, которая понимает его чувство и не путает его с решением. Ей нужны иногда его конспекты и чаще — те, кто старше. Дальнейшая жизнь в романе растворена. Миф о ней кормит Мануэля дольше, чем длилось её внимание.</p>
+  </article><article class="person" id="felix" data-gen="molodost">
+    <span class="years">род. 1956</span>
+    <h3>Феликс</h3>
+    <p class="note-small">Друг, филолог</p>
+    <p>Тихий одноклассник, выбравший греческий и латынь вместо баров. Преподаёт в Гранаде, обзаводится семьёй. В девяностых ему неуютно от брезгливости Мануэля к Магине. Голос тех, кто уехал не хлопнув дверью.</p>
+  </article><article class="person" id="gabriela" data-gen="gorod">
+    <span class="years">XX век</span>
+    <h3>Габриэла</h3>
+    <p class="note-small">Дочь хранителя дворца</p>
+    <p>В 1936-м прячет в Каса-де-лас-Торрес обронённую гранату. В 1941-м граната открывает стену. После взрыва Габриэла трогается умом и ещё долго носит камни дворца, как будто дом можно унести по частям.</p>
+  </article><article class="person" id="lorencio" data-gen="gorod">
+    <span class="years">род. ок. 1920</span>
+    <h3>Лоренсито Кесада</h3>
+    <p class="note-small">Журналист-прикащик</p>
+    <p>Продавец в лавке El Sistema Métrico и корреспондент местной газеты. В девяностых — патриарх городской прессы. Пишет сериал о мумии, мечтает издать мемуары Флоренсио и выставку Рамиро. Мечты остаются местными.</p>
+  </article><article class="person" id="pepe" data-gen="gorod">
+    <span class="years">1920-е–</span>
+    <h3>Дядя Пепе</h3>
+    <p class="note-small">Брат матери</p>
+    <p>В конце войны, сидя на муле республиканской кавалерии, просто разворачивается и едет домой. Потом работает на огороде племянника. Его побег короче и честнее многих идеологических биографий.</p>
+  </article><article class="person" id="rafael" data-gen="gorod">
+    <span class="years">1910-е–1970-е</span>
+    <h3>Дядя Рафаэль</h3>
+    <p class="note-small">Брат отца</p>
+    <p>Десять лет армии: сначала одни не отпускают, потом другие не засчитывают. Работает с братом. Умирает вскоре после того, как молния убивает его осла. Сын уедет в Леганес водителя автобуса и будет считать это удачей.</p>
+  </article><article class="person" id="donald" data-gen="potom">
+    <span class="years">1955–ок. 1989</span>
+    <h3>Дональд Фернандес</h3>
+    <p class="note-small">Парижский друг</p>
+    <p>Колумбиец, живописец вымышленных африканских видов, на минуту успешный в Нью-Йорке. Болезнь, нищета, звонки мимо. Умирает в Африке, которую рисовал не глядя. С Магиной не связан ничем, кроме дружбы с Мануэлем, и именно поэтому нужен как зеркало беспочвенности.</p>
+  </article><article class="person" id="patricio" data-gen="molodost">
+    <span class="years">род. 1956</span>
+    <h3>Патрисио Павон</h3>
+    <p class="note-small">Одноклассник ночной Магины</p>
+    <p>Рано выбирает подполье баров, сделок и алкоголя. Вводит Мануэля в ночь раньше, чем ночь становится метафорой. Дальше роман его не провожает: некоторые проводники нужны только до порога.</p>
+  </article><article class="person" id="juanito" data-gen="molodost">
+    <span class="years">род. 1956</span>
+    <h3>Хуанито</h3>
+    <p class="note-small">Одноклассник</p>
+    <p>Его дразнят, он тянется к девочкам и не умеет этого скрыть. К девяностым торгует с лотка и не узнаёт Мануэля. Живое доказательство, что город переваривает людей без остатка и без злодейства.</p>
+  </article><article class="person" id="matias" data-gen="gorod">
+    <span class="years">род. ок. 1930</span>
+    <h3>Матиас</h3>
+    <p class="note-small">Немой помощник Рамиро</p>
+    <p>В войну его завалило в доме после снаряда. Когда откопали, речь не вернулась. Тёмная комната принимает его лучше площади.</p>
+  </article><article class="person" id="medinilla" data-gen="potom">
+    <span class="years">род. ок. 1920</span>
+    <h3>Мединилья</h3>
+    <p class="note-small">Доносчик, потом депутат</p>
+    <p>Мелкий судейский чин и полицейский осведомитель сороковых. После франкизма избран в кортесы. Роман роняет эту дугу без речи: эпоха меняет вывеску быстрее, чем людей.</p>
+  </article><article class="person" id="bob" data-gen="potom">
+    <span class="years">США, 1980-е</span>
+    <h3>Боб Эллисон</h3>
+    <p class="note-small">Бывший муж Нади</p>
+    <p>Американец, отец её сына, фамилия, которую она на время надевает как имя. Брак кончается раньше, чем она встретит Мануэля под этим именем на мадридском конгрессе.</p>
+  </article></div>
+  </div></main>
+<footer class="site-footer"><div class="wrap">
+    <p>Путеводитель по роману Антонио Муньоса Молины. Пересказ и разбор — не текст книги.</p>
+    <nav>
+      <a href="index.html">Оглавление</a>
+      <a href="o-romane.html">О романе</a>
+      <a href="avtor.html">Автор</a>
+      <a href="personazhi.html">Герои</a>
+      <a href="mesta.html">Места</a>
+      <a href="hronika.html">Хроника</a>
+      <a href="derevo.html">Род</a>
+      <a href="kartina.html">Картина</a>
+      <a href="posleslovie.html">Послесловие</a>
+      <a href="chtenie.html">Как читать</a>
+    </nav>
+  </div></footer>
+<script src="js/catalog.js"></script>
+<script src="js/edition.js"></script>
+</body></html>

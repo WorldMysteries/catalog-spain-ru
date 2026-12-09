@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Места — Польский всадник</title>
+<meta name="description" content="Места романа: Магина, Каса-де-лас-Торрес, Брюссель, Нью-Йорк, Куба.">
+<link rel="icon" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,480;1,9..144,560&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,520;1,6..72,400;1,6..72,520&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/edition.css">
+<script src="js/boot.js"></script>
+
+</head>
+<body data-page="mesta" data-kind="guide">
+<a class="skip" href="#content">К тексту</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<header class="bar">
+  <a class="brand" href="index.html">
+    <svg class="seal" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1c1712"/><circle cx="32" cy="32" r="20" fill="none" stroke="#c4a574" stroke-width="1.4"/><path d="M14 40c6-2 10-8 14-8 2 0 3 2 5 2 4 0 6-7 11-8" fill="none" stroke="#f3ecdf" stroke-width="1.6" stroke-linecap="round"/><circle cx="44" cy="24" r="2.2" fill="#8d3b2e"/></svg>
+    <span class="brand-text"><span class="brand-kicker">Издание для чтения</span><span class="brand-title">Польский всадник</span></span>
+  </a>
+  <span class="bar-spacer"></span>
+  <span class="book-count hide-sm" id="bookCount"></span>
+  <div class="bar-actions">
+    <button class="text-btn" id="tocBtn" type="button" aria-label="Оглавление"><span class="toc-label">Оглавление</span><span class="toc-icon" aria-hidden="true">☰</span></button>
+    <a class="icon-btn" href="poisk.html" aria-label="Поиск">⌕</a>
+    <div class="font-group" role="group" aria-label="Размер шрифта">
+      <button class="icon-btn" id="fontSmaller" type="button" aria-label="Меньше шрифт">A−</button>
+      <button class="icon-btn" id="fontLarger" type="button" aria-label="Больше шрифт">A+</button>
+    </div>
+    <button class="text-btn" id="themeBtn" type="button">Бумага</button>
+    <button class="icon-btn" id="markBtn" type="button" aria-pressed="false" aria-label="Закладка">☆</button>
+  </div>
+</header>
+<div class="overlay" id="tocOverlay" hidden>
+  <div class="drawer" role="dialog" aria-modal="true" aria-label="Оглавление">
+    <header><h2>Оглавление</h2><button class="text-btn" id="tocClose" type="button">Закрыть</button></header>
+    <div id="tocBody"></div>
+  </div>
+</div>
+<main id="content"><div class="wrap page-head">
+    <p class="eyebrow">Словарь</p>
+    <h1>Места</h1>
+    <hr class="double-rule">
+    <p class="lede">Магина ведёт себя как персонаж. Остальные адреса — её тени: дворец, огород, кабина, палата, автостанция.</p>
+    <figure class="figure" style="margin:1.2rem 0"><img src="images/palace.jpg" alt="Двор с глухой стеной"><figcaption>Двор с глухой стеной — образ Каса-де-лас-Торрес, не обмер конкретного дворца.</figcaption></figure>
+    <div class="grid-2"><article class="place" id="magina">
+    <span class="years">Город</span>
+    <h3>Магина</h3>
+    <p>Вымышленный город на хаэнском холме, тень Убеды, названная по сьерре Магина. Камень, дворцы, олива, молчание. Появляется ещё в «Беатус илле». В романе ведёт себя как персонаж: помнит дольше людей и не прощает тех, кто зовёт её дырой, не похоронив своих.</p>
+  </article><article class="place" id="torres">
+    <span class="years">Дворец</span>
+    <h3>Каса-де-лас-Торрес</h3>
+    <p>Дом Давалоса, башни над улицами, потом пустеющий двор, стена Агеды, граната Габриэлы, взрыв 1941-го, позже художественная школа. Архитектура здесь хранит преступление лучше, чем архив.</p>
+  </article><article class="place" id="huerta">
+    <span class="years">Работа</span>
+    <h3>Огород и рынок</h3>
+    <p>Земля Франсиско, ряд с четырёх утра, ящики, холод, в который в Андалусии не верят. Мера, которой сын потом мерит гостиничные подъёмы и всегда проигрывает.</p>
+  </article><article class="place" id="atelier">
+    <span class="years">Мастерская</span>
+    <h3>Ателье</h3>
+    <p>Сначала Ценнер, потом Рамиро. Шнапс, Шуберт, негативы, немой Матиас. Место, где город сдаёт лица на хранение и думает, что покупает услугу.</p>
+  </article><article class="place" id="campo">
+    <span class="years">После войны</span>
+    <h3>Трудовой лагерь</h3>
+    <p>Два года деда Мануэля. Роман не инвентаризирует ад. Он оставляет дорогу назад: сутки пешком, без формы и без объяснений.</p>
+  </article><article class="place" id="madrid">
+    <span class="years">Столица</span>
+    <h3>Мадрид</h3>
+    <p>Город, откуда бежит Меркурио в 1870-м и куда уезжает учиться внук через сто лет. Конгресс, где Надя называется Эллисон. Временная работа, которую она возьмёт в финале, чтобы быть ближе к Магине, не притворяясь, что корни — это билет в одну сторону.</p>
+  </article><article class="place" id="bruselas">
+    <span class="years">Работа</span>
+    <h3>Брюссель</h3>
+    <p>Залы, где Мануэль говорит на полторы секунды позже оратора и в эти полторы секунды не существует. Столица его беспочвенности. Отсюда он услышит плёнку о смерти Леонор.</p>
+  </article><article class="place" id="ny">
+    <span class="years">Комната рассказа</span>
+    <h3>Нью-Йорк</h3>
+    <p>Квартира Нади, снег, гравюра, сундук. Не родина и не ссылка, а нейтральная земля, на которой двое впервые могут говорить о Магине, не опасаясь площади.</p>
+  </article><article class="place" id="jersey">
+    <span class="years">Последний адрес Галаса</span>
+    <h3>Нью-Джерси</h3>
+    <p>Дом престарелых, где кончается команданте. Не плац. Палата. Надя приезжает оттуда за два дня до того, как перестаёт быть Эллисон.</p>
+  </article><article class="place" id="evanston">
+    <span class="years">Командировка</span>
+    <h3>Эванстон</h3>
+    <p>Город у Чикаго, ради которого Мануэль летит через Нью-Йорк. Конференция, на которую он опоздает или плюнет, когда в вестибюле появится женщина не с тем цветом волос.</p>
+  </article><article class="place" id="cuba">
+    <span class="years">Война 1890-х</span>
+    <h3>Куба</h3>
+    <p>Последняя имперская война, куда уходит Педро и где годы проводит Меркурио. Возможная невстреча отца и сына. Возвращение обоих в Магину около 1900-го.</p>
+  </article><article class="place" id="sierra">
+    <span class="years">Горы</span>
+    <h3>Сьерра</h3>
+    <p>Имя, которое город носит, и горы, где Чаморро после тюрьмы пытается устроить покушение, а дед воюет в штурмовой гвардии. Пейзаж, в котором политика становится пешей.</p>
+  </article><article class="place" id="estacion">
+    <span class="years">Финал</span>
+    <h3>Автостанция</h3>
+    <p>Маленький вокзал рейсовых автобусов. Здесь кончается роман: не объятием, а машиной, которая входит в город, и человеком, который впервые ждёт, а не его ждут.</p>
+  </article></div>
+  </div></main>
+<footer class="site-footer"><div class="wrap">
+    <p>Путеводитель по роману Антонио Муньоса Молины. Пересказ и разбор — не текст книги.</p>
+    <nav>
+      <a href="index.html">Оглавление</a>
+      <a href="o-romane.html">О романе</a>
+      <a href="avtor.html">Автор</a>
+      <a href="personazhi.html">Герои</a>
+      <a href="mesta.html">Места</a>
+      <a href="hronika.html">Хроника</a>
+      <a href="derevo.html">Род</a>
+      <a href="kartina.html">Картина</a>
+      <a href="posleslovie.html">Послесловие</a>
+      <a href="chtenie.html">Как читать</a>
+    </nav>
+  </div></footer>
+<script src="js/catalog.js"></script>
+<script src="js/edition.js"></script>
+</body></html>
