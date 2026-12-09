@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Одиночества Луиса де Гонгоры: многостраничное издание-путеводитель по поэме. Читайте главы, сохраняйте место и настройте страницу под себя.">
+  <title>Одиночества — Луис де Гонгора</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body data-page="home">
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Одиночества, на главную"><span class="wordmark-mark">S<span class="mark-dot">·</span></span><span class="wordmark-text">SOLEDADES <small>ЦИФРОВОЕ ИЗДАНИЕ</small></span></a>
+    <nav class="header-nav" aria-label="Основная навигация"><a href="#contents">Содержание</a><a href="chapters/o-poeme.html">О поэме</a></nav>
+    <div class="header-actions"><button class="icon-button settings-toggle" type="button" aria-label="Настройки чтения" aria-expanded="false" title="Настройки чтения"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2" fill="currentColor" stroke="none"/><circle cx="15" cy="17" r="2" fill="currentColor" stroke="none"/></svg></button></div>
+  </header>
+  <div class="settings-panel" id="settings-panel" hidden><div class="panel-heading"><span>Настройки чтения</span><button class="panel-close" type="button" aria-label="Закрыть">×</button></div><div class="setting-label">Размер текста</div><div class="size-controls"><button data-size="down" aria-label="Уменьшить шрифт">А−</button><span id="size-value">18 px</span><button data-size="up" aria-label="Увеличить шрифт">А+</button></div><div class="setting-label">Цвет страницы</div><div class="theme-controls"><button data-theme="paper" class="theme-swatch paper" aria-label="Светлая тема" title="Светлая тема"></button><button data-theme="sepia" class="theme-swatch sepia" aria-label="Тёплая тема" title="Тёплая тема"></button><button data-theme="night" class="theme-swatch night" aria-label="Тёмная тема" title="Тёмная тема"></button></div><p class="settings-note">Настройки сохраняются в этом браузере.</p></div>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Одинокий странник на скалистом берегу на рассвете"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="hero-kicker">ЛУИС ДЕ ГОНГОРА <span class="kicker-rule"></span> 1613–1614</p>
+        <h1 id="hero-title">Одиночества<span class="hero-original">Soledades</span></h1>
+        <p class="hero-description">Путешествие без карты. Море, горы и люди, которые встречают незнакомца как своего.</p>
+        <div class="hero-actions"><a class="primary-button" href="chapters/posvyashchenie.html">Начать чтение <span aria-hidden="true">↗</span></a><a class="text-button" href="#contents">Смотреть содержание <span aria-hidden="true">↓</span></a></div>
+        <a class="continue-link" id="continue-link" href="#" hidden>Продолжить с места остановки <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-bottom"><span>МНОГОСТРАНИЧНОЕ ИЗДАНИЕ-ПУТЕВОДИТЕЛЬ</span><span>ЛИСТАЙТЕ ВНИЗ <span aria-hidden="true">↓</span></span></div>
+    </section>
+
+    <section class="intro section-wrap" aria-label="Об издании"><div class="intro-label">01 / ВХОД В ПОЭМУ</div><div class="intro-copy"><p class="overline">ПОЭМА О ПУТИ</p><h2>Здесь начинается<br><em>другое пространство.</em></h2><p>После кораблекрушения безымянный странник оказывается на незнакомом берегу. Его дорога ведёт от пастушьего очага к деревенской свадьбе и дальше, к рыбацкому острову. Мы разделили это путешествие на короткие страницы, чтобы к Гонгоре было легче возвращаться.</p><a class="underlined-link" href="chapters/o-poeme.html">Как устроено это издание <span aria-hidden="true">↗</span></a></div></section>
+
+    <section class="contents-section section-wrap" id="contents" aria-labelledby="contents-title"><div class="section-heading"><div><p class="overline">МАРШРУТ ЧТЕНИЯ</p><h2 id="contents-title">Содержание<span class="heading-period">.</span></h2></div><p>Семь остановок на пути странника.<br>Читайте по порядку или откройте любую страницу.</p></div>
+      <div class="chapter-list">
+        <a href="chapters/posvyashchenie.html" class="chapter-row"><span class="chapter-num">00</span><span class="chapter-info"><span class="chapter-part">ПЕРЕД НАЧАЛОМ</span><strong>Посвящение герцогу Бехарскому</strong><span class="chapter-desc">Несколько строк, в которых поэт называет свои стихи шагами странника.</span></span><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a href="chapters/bereg.html" class="chapter-row"><span class="chapter-num">01</span><span class="chapter-info"><span class="chapter-part">УЕДИНЕНИЕ ПЕРВОЕ</span><strong>Берег после бури</strong><span class="chapter-desc">Кораблекрушение, ночной берег и огонь вдали.</span></span><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a href="chapters/priyut.html" class="chapter-row"><span class="chapter-num">02</span><span class="chapter-info"><span class="chapter-part">УЕДИНЕНИЕ ПЕРВОЕ</span><strong>Приют у пастухов</strong><span class="chapter-desc">Тепло очага и простая жизнь вдали от двора.</span></span><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a href="chapters/dolina.html" class="chapter-row"><span class="chapter-num">03</span><span class="chapter-info"><span class="chapter-part">УЕДИНЕНИЕ ПЕРВОЕ</span><strong>Дорога через долину</strong><span class="chapter-desc">Утро в горах и встреча с гостями деревенской свадьбы.</span></span><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a href="chapters/more.html" class="chapter-row"><span class="chapter-num">04</span><span class="chapter-info"><span class="chapter-part">УЕДИНЕНИЕ ПЕРВОЕ</span><strong>Рассказ старого морехода</strong><span class="chapter-desc">История открытий, за которую заплачено слишком дорого.</span></span><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a href="chapters/svadba.html" class="chapter-row"><span class="chapter-num">05</span><span class="chapter-info"><span class="chapter-part">УЕДИНЕНИЕ ПЕРВОЕ</span><strong>Праздник в деревне</strong><span class="chapter-desc">Огни, песни, свадьба и память о далёкой возлюбленной.</span></span><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a href="chapters/ostrov.html" class="chapter-row"><span class="chapter-num">06</span><span class="chapter-info"><span class="chapter-part">УЕДИНЕНИЕ ВТОРОЕ</span><strong>Остров и открытый финал</strong><span class="chapter-desc">Семья рыбаков, охота с птицами и неоконченный путь.</span></span><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+      </div><div class="contents-end"><span>ПОСЛЕ ЧТЕНИЯ</span><a href="chapters/o-poeme.html">О поэме и источниках <span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="closing"><div class="closing-inner"><span class="overline">ИЗ ПОСВЯЩЕНИЯ · ОРИГИНАЛ</span><blockquote>«Pasos de un peregrino son, errante,<br>cuantos me dictó versos dulce Musa...»</blockquote><p>«Шаги странника» — так Гонгора описал саму форму этой поэмы.</p><a href="chapters/posvyashchenie.html">Сделать первый шаг <span aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">SOLEDADES <span>·</span> ОДИНОЧЕСТВА</a><span>Луис де Гонгора · Издание-путеводитель</span><a href="chapters/o-poeme.html">Об издании ↗</a></footer>
+</body>
+</html>
