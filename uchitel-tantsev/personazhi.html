@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Словарь героев, мест и танцев — Учитель танцев — Лопе де Вега</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section aria-label="Справочник издания">
+      <header class="chapter-head">
+        <nav class="breadcrumbs" aria-label="Путь">
+          <a href="index.html">Оглавление</a>
+          <span>·</span>
+          <span>Словарь героев, мест и танцев</span>
+        </nav>
+        <span class="chapter-act-tag">Справочник читателя</span>
+        <h1 class="chapter-title">Герои, места и старинные танцы</h1>
+        <p class="chapter-subtitle">Все двенадцать действующих лиц комедии Лопе де Веги, реалии наваррской Туделы и ренессансные танцы, звучащие со сцены.</p>
+      </header>
+
+      <div class="filter-bar" role="group" aria-label="Фильтр справочника">
+        <button type="button" class="filter-btn is-active" data-filter="all">Все статьи</button>
+        <button type="button" class="filter-btn" data-filter="hero">Действующие лица</button>
+        <button type="button" class="filter-btn" data-filter="dance">Танцы и театр</button>
+        <button type="button" class="filter-btn" data-filter="place">Места и реалии</button>
+      </div>
+
+      <div class="glossary-grid">
+        <!-- Действующие лица -->
+        <article class="glossary-card" id="aldemaro" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Альдемаро</h3>
+          <p class="glossary-role">Молодой арагонский дворянин</p>
+          <p>Знатный, но обедневший идальго, недавно вернувшийся из Неаполя. Влюбившись во Флорелу на свадьбе её сестры, смело пренебрегает сословным запретом на труд и нанимается в дом Альбериго учителем танцев.</p>
+        </article>
+
+        <article class="glossary-card" id="florela" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Флорела</h3>
+          <p class="glossary-role">Младшая дочь Альбериго</p>
+          <p>Юная, искренняя и необыкновенно находчивая героиня. Полюбить «учителя танцев» решается прежде, чем узнаёт его знатное имя, а в критический час спасает честь сестры и собственное счастье блестящей хитростью.</p>
+        </article>
+
+        <article class="glossary-card" id="alberigo" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Альбериго</h3>
+          <p class="glossary-role">Богатый горожанин Туделы, отец сестёр</p>
+          <p>Почтенный и добрый старик, ревниво оберегающий доброе имя семьи. Строг в вопросах чести, но способен оценить ум дочери и искреннее благородство Альдемаро выше холодного расчёта.</p>
+        </article>
+
+        <article class="glossary-card" id="felisyana" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Фелисьяна</h3>
+          <p class="glossary-role">Старшая дочь Альбериго, жена Тевано</p>
+          <p>Страстная и опрометчивая натура. Выданная замуж против воли, она увлекается Вандалино и ведёт с ним опасную переписку под именем сестры, едва не навлекая беду на весь дом.</p>
+        </article>
+
+        <article class="glossary-card" id="tevano" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Тевано</h3>
+          <p class="glossary-role">Муж Фелисьяны</p>
+          <p>Состоятельный, но суховатый и подозрительный супруг старшей дочери Альбериго. Его тревожная ревность создаёт постоянную угрозу разоблачения и держит в напряжении всё третье действие.</p>
+        </article>
+
+        <article class="glossary-card" id="vandalino" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Вандалино</h3>
+          <p class="glossary-role">Богатый и знатный молодой кабальеро</p>
+          <p>Победитель свадебного турнира и главный соперник Альдемаро. Привык считать себя неотразимым, но при первом испытании его «страсть» рассыпается перед сословным тщеславием.</p>
+        </article>
+
+        <article class="glossary-card" id="belardo" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Белардо</h3>
+          <p class="glossary-role">Слуга Альдемаро (грасьосо)</p>
+          <p>Остроумный, преданный и лукавый спутник главного героя. Сопровождает Альдемаро в его авантюре, вносит живой народный юмор и одновременно завоёвывает сердце служанки Лисены.</p>
+        </article>
+
+        <article class="glossary-card" id="lisena" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Лисена</h3>
+          <p class="glossary-role">Служанка Флорелы</p>
+          <p>Живая, проницательная наперсница младшей дочери Альбериго. Помогает хозяйке в тайных уроках и письмах, не уступая Белардо в остроте языка, и в финале становится его невестой.</p>
+        </article>
+
+        <article class="glossary-card" id="rikaredo" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Рикаредо</h3>
+          <p class="glossary-role">Двоюродный брат Альдемаро</p>
+          <p>Здравомыслящий дворянин, в первом действии пытающийся отговорить брата от рискованного переодевания, но сохраняющий верность его тайне до самой развязки.</p>
+        </article>
+
+        <article class="glossary-card" id="korneho" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Корнехо</h3>
+          <p class="glossary-role">Дворецкий в доме Альбериго</p>
+          <p>Колоритный ворчун, язвительно прозвавший Альдемаро «дрессировальщиком дураков». Олицетворяет недоверчивый бытовой взгляд старого дома на модные иноземные новинки.</p>
+        </article>
+
+        <article class="glossary-card" id="tello" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Тельо</h3>
+          <p class="glossary-role">Слуга Вандалино</p>
+          <p>Расторопный исполнитель поручений своего господина. Именно он подаёт Вандалино мысль привлечь нового учителя танцев в качестве посредника, сам того не ведая запуская главную коллизию.</p>
+        </article>
+
+        <article class="glossary-card" id="andronyo" data-cat="hero">
+          <div class="glossary-kind">Действующее лицо</div>
+          <h3>Андроньо</h3>
+          <p class="glossary-role">Старый слуга отца Альдемаро</p>
+          <p>Хранитель старинных дворянских правил. Ужасается, застав молодого рыцаря с гитарой в руках, но именно его присутствие помогает в финале засвидетельствовать знатность Альдемаро.</p>
+        </article>
+
+        <!-- Танцы и театр -->
+        <article class="glossary-card" id="galliard" data-cat="dance">
+          <div class="glossary-kind">Танец Возрождения</div>
+          <h3>Гальярда</h3>
+          <p class="glossary-role">Galliarda — живой прыжковый танец</p>
+          <p>Энергичный ренессансный танец в трёхдольном размере, требовавший лёгкости, точности ног и артистизма. В комедии Альдемаро галантно уверяет Флорелу, что родина гальярды — именно Наварра и Тудела.</p>
+        </article>
+
+        <article class="glossary-card" id="nizzarda" data-cat="dance">
+          <div class="glossary-kind">Танец Возрождения</div>
+          <h3>Ниццарда</h3>
+          <p class="glossary-role">Nizzarda — французский придворный танец</p>
+          <p>Игривый танец с поворотами, изгибами и лёгкими «объятьями на французский лад», описанием которого Альдемаро одновременно восхищает сестёр и незаметно признаётся в чувствах Флореле.</p>
+        </article>
+
+        <article class="glossary-card" id="pavana" data-cat="dance">
+          <div class="glossary-kind">Танец Возрождения</div>
+          <h3>Павана</h3>
+          <p class="glossary-role">Pavana — торжественный парный танец</p>
+          <p>Медленный, величавый танец, открывавший придворные праздники и служивший парой для стремительной гальярды. С него традиционно начинали обучение благородным манерам и поклонам.</p>
+        </article>
+
+        <article class="glossary-card" id="capa-espada" data-cat="dance">
+          <div class="glossary-kind">Театральный жанр</div>
+          <h3>Комедия плаща и шпаги</h3>
+          <p class="glossary-role">Comedia de capa y espada</p>
+          <p>Жанр испанской светской комедии XVI–XVII веков о любви, чести и хитроумных интригах современного городского дворянства. Получил название по обычному уличному наряду испанских идальго.</p>
+        </article>
+
+        <!-- Места и реалии -->
+        <article class="glossary-card" id="tudela" data-cat="place">
+          <div class="glossary-kind">Место действия</div>
+          <h3>Тудела</h3>
+          <p class="glossary-role">Город на юге Наварры</p>
+          <p>Старинный город на берегу реки Эбро, где разворачивается всё действие пьесы. Соседство с Арагоном делает приезд Альдемаро правдоподобным: он говорит на том же языке, но остаётся неузнанным чужестранцем.</p>
+        </article>
+
+        <article class="glossary-card" id="naples" data-cat="place">
+          <div class="glossary-kind">Историческая реалия</div>
+          <h3>Неаполь</h3>
+          <p class="glossary-role">Итальянский центр изящных искусств</p>
+          <p>Во времена Лопе де Веги Неаполь входил в состав испанской монархии и славился лучшими школами фехтования, музыки и танцев. Ссылка на неаполитанскую школу сразу придаёт Альдемаро высокий авторитет.</p>
+        </article>
+      </div>
+
+      <nav class="pager-nav" aria-label="Переход по разделам">
+        <a class="pager-link prev" href="posleslovie.html">
+          <span class="pager-dir">← Назад</span>
+          <span class="pager-title">Послесловие. Судьба комедии</span>
+        </a>
+        <a class="pager-link next" href="index.html">
+          <span class="pager-dir">К началу →</span>
+          <span class="pager-title">Обложка и оглавление книги</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>«Учитель танцев»</strong> — Лопе де Вега (1594). Словарь героев, мест и старинных танцев.</div>
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="deistvie-1-gostinitsa.html">Начать чтение</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reader.js"></script>
+</body>
+</html>
