@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Герои пьесы «История одной лестницы»: Фернандо, Кармина, Урбано, Эльвира, Роса, Трини и три поколения жильцов.">
+  <title>Герои и семьи — История одной лестницы</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="personazhi">
+  <a class="skip-link" href="#main">Перейти к героям</a>
+  <main id="main">
+    <header class="page-intro">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Пьеса</a><span>/</span><span>Герои и семьи</span></nav>
+        <p class="eyebrow">Справочник · спойлеры ко всей пьесе</p>
+        <h1>Герои и семьи</h1>
+        <p class="lead">Четыре квартиры, три поколения и множество переплетённых судеб. У каждого героя есть собственное желание, но настоящим действующим лицом становится весь дом.</p>
+      </div>
+    </header>
+    <div class="container content-section">
+      <div class="filter-bar" role="group" aria-label="Фильтр по поколениям">
+        <button class="filter-button active" data-filter="all">Все герои</button>
+        <button class="filter-button" data-filter="elders">Старшее поколение</button>
+        <button class="filter-button" data-filter="middle">Второе поколение</button>
+        <button class="filter-button" data-filter="young">Третье поколение</button>
+      </div>
+
+      <div class="character-grid">
+        <article class="character-card" data-generation="middle" id="fernando">
+          <div class="character-top"><div><h2>Фернандо</h2><p class="role">Сын доньи Асунсьон · муж Эльвиры</p></div><span class="generation-tag">II поколение</span></div>
+          <p>В юности — обаятельный мечтатель, который хочет учиться, получить профессию и покинуть дом. Он искренне любит Кармину, но выбирает брак с обеспеченной Эльвирой, рассчитывая на поддержку её отца.</p>
+          <dl class="character-facts"><div><dt>Стремится</dt><dd>К личному успеху и другой жизни.</dd></div><div><dt>Слабость</dt><dd>Лень, нерешительность и склонность к лёгкому пути.</dd></div><div><dt>Итог</dt><dd>Материальная зависимость, несчастливый брак и утраченные иллюзии.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="middle" id="urbano">
+          <div class="character-top"><div><h2>Урбано</h2><p class="role">Сын Паки и сеньора Хуана · муж Кармины</p></div><span class="generation-tag">II поколение</span></div>
+          <p>Фабричный рабочий, сторонник профсоюзного движения и солидарности. В отличие от Фернандо, он не верит в одиночный рывок. Трудолюбив и готов заботиться о Кармине и её матери, но с годами становится жёстче.</p>
+          <dl class="character-facts"><div><dt>Стремится</dt><dd>К справедливости через общее дело.</dd></div><div><dt>Слабость</dt><dd>Фатализм и накопленное разочарование.</dd></div><div><dt>Итог</dt><dd>Честная жизнь без ожидаемого освобождения.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="middle" id="carmina">
+          <div class="character-top"><div><h2>Кармина</h2><p class="role">Дочь Хенеросы и Грегорио · жена Урбано</p></div><span class="generation-tag">II поколение</span></div>
+          <p>Скромная, чувствительная и трудолюбивая девушка. Любит Фернандо и верит его обещаниям. После его женитьбы и смерти собственного отца принимает предложение Урбано, чтобы не остаться одной и обеспечить мать.</p>
+          <dl class="character-facts"><div><dt>Стремится</dt><dd>К любви, безопасности и устойчивой семье.</dd></div><div><dt>Внутренний конфликт</dt><dd>Чувство к Фернандо не исчезает после брака с Урбано.</dd></div><div><dt>Итог</dt><dd>Жизнь, построенная на необходимом, но не желанном выборе.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="middle" id="elvira">
+          <div class="character-top"><div><h2>Эльвира</h2><p class="role">Дочь дона Мануэля · жена Фернандо</p></div><span class="generation-tag">II поколение</span></div>
+          <p>Обеспеченная, избалованная и решительная. Привыкла получать желаемое и использует возможности отца, чтобы приблизить Фернандо. Выходит за него замуж по любви, но постепенно понимает, что он выбрал её ради выгоды.</p>
+          <dl class="character-facts"><div><dt>Стремится</dt><dd>Получить Фернандо и удержать контроль.</dd></div><div><dt>Слабость</dt><dd>Собственничество и неумение признать чужую свободу.</dd></div><div><dt>Итог</dt><dd>Брак, отравленный ревностью и взаимными упрёками.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="middle" id="pepe">
+          <div class="character-top"><div><h2>Пепе</h2><p class="role">Сын Хенеросы и Грегорио · брат Кармины</p></div><span class="generation-tag">II поколение</span></div>
+          <p>Бездельник и хвастун, который не поддерживает мать и сестру. Живёт за счёт Росы, изменяет ей и позволяет себе грубость. Его поведение становится причиной нескольких конфликтов на лестнице.</p>
+          <dl class="character-facts"><div><dt>Стремится</dt><dd>К удовольствиям без обязательств.</dd></div><div><dt>Воздействие</dt><dd>Разрушает жизнь Росы и усиливает страдания обеих семей.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="middle" id="rosa">
+          <div class="character-top"><div><h2>Роса</h2><p class="role">Дочь Паки и сеньора Хуана</p></div><span class="generation-tag">II поколение</span></div>
+          <p>Независимая и упрямая, Роса сопротивляется родительской власти, но выбирает Пепе. Пытается видеть в этой связи свободу, однако постепенно оказывается в унизительной зависимости. Позже освобождается от него, но цена уже высока.</p>
+          <dl class="character-facts"><div><dt>Стремится</dt><dd>К самостоятельности и признанию.</dd></div><div><dt>Ошибка</dt><dd>Принимает контроль Пепе за любовь.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="middle" id="trini">
+          <div class="character-top"><div><h2>Трини</h2><p class="role">Дочь Паки и сеньора Хуана</p></div><span class="generation-tag">II поколение</span></div>
+          <p>Добрая, сдержанная и отзывчивая. Остаётся рядом с родителями и помогает родным, но не создаёт собственной семьи. Её судьба — тихая форма несбывшейся жизни, без громкого конфликта и эффектного поражения.</p>
+          <dl class="character-facts"><div><dt>Главное качество</dt><dd>Забота о других.</dd></div><div><dt>Драма</dt><dd>Собственные желания постоянно отходят на второй план.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="elders" id="paca">
+          <div class="character-top"><div><h2>Пака</h2><p class="role">Жена сеньора Хуана · мать Урбано, Росы и Трини</p></div><span class="generation-tag">I поколение</span></div>
+          <p>Шумная, практичная и выносливая. Не скрывает недовольства и активно участвует в жизни дома. Её грубоватая манера сочетается с глубокой привязанностью к семье. Пака переживает бедность и семейные конфликты, не теряя жизненной силы.</p>
+          <dl class="character-facts"><div><dt>Функция</dt><dd>Голос повседневного быта и народного характера.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="elders" id="generosa">
+          <div class="character-top"><div><h2>Хенероса и Грегорио</h2><p class="role">Родители Пепе и Кармины</p></div><span class="generation-tag">I поколение</span></div>
+          <p>Хенероса старается поддерживать семью и особенно привязана к дочери. Грегорио присутствует в первом действии, а его смерть во втором резко ухудшает положение Кармины и матери. Пепе не становится им опорой.</p>
+          <dl class="character-facts"><div><dt>Драма</dt><dd>Честный труд не защищает семью от бедности и потерь.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="elders" id="manuel">
+          <div class="character-top"><div><h2>Дон Мануэль</h2><p class="role">Отец Эльвиры</p></div><span class="generation-tag">I поколение</span></div>
+          <p>Наиболее обеспеченный жилец. Может помочь соседям деньгами и не остаётся равнодушным к их трудностям. При этом балует Эльвиру и позволяет ей влиять на свои решения, включая судьбу Фернандо.</p>
+          <dl class="character-facts"><div><dt>Особенность</dt><dd>Его деньги создают внутри дома отдельную иерархию.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="elders" id="asuncion">
+          <div class="character-top"><div><h2>Донья Асунсьон</h2><p class="role">Мать Фернандо</p></div><span class="generation-tag">I поколение</span></div>
+          <p>Обедневшая вдова, которая старается сохранить достоинство. Очень привязана к сыну, верит в его исключительность и поддерживает его ambitions. Её материальная беспомощность контрастирует с гордостью за Фернандо.</p>
+          <dl class="character-facts"><div><dt>Драма</dt><dd>Жертвует многим ради сына, но не может обеспечить ему будущего.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="elders" id="juan">
+          <div class="character-top"><div><h2>Сеньор Хуан</h2><p class="role">Муж Паки · отец Урбано, Росы и Трини</p></div><span class="generation-tag">I поколение</span></div>
+          <p>Строгий и ранимый отец. Тяжело переживает связь Росы с Пепе и не может легко простить дочери выбранный ею путь. Его гнев показывает не только авторитарность, но и боль за ребёнка.</p>
+          <dl class="character-facts"><div><dt>Конфликт</dt><dd>Родительская власть против самостоятельности дочери.</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="young" id="young-couple">
+          <div class="character-top"><div><h2>Фернандо-младший и Кармина-младшая</h2><p class="role">Дети двух враждующих семей</p></div><span class="generation-tag">III поколение</span></div>
+          <p>Повторяют не только имена, но и характеры родителей. Он полон планов и уверенности, она доверчива и влюблена. Их отношения искренни, но будущее остаётся неопределённым: сходство со старшими может оказаться сильнее желания изменить судьбу.</p>
+          <dl class="character-facts"><div><dt>Функция</dt><dd>Проверка главного вопроса пьесы: возможен ли разрыв круга?</dd></div></dl>
+        </article>
+
+        <article class="character-card" data-generation="young" id="manolin">
+          <div class="character-top"><div><h2>Манолин</h2><p class="role">Младший сын Фернандо и Эльвиры</p></div><span class="generation-tag">III поколение</span></div>
+          <p>Избалованный и шаловливый мальчик. Курит в укромном месте, подслушивает и вмешивается в дела старшего брата. Его поступки помогают раскрыть тайну Фернандо-младшего и Кармины-младшей.</p>
+          <dl class="character-facts"><div><dt>Функция</dt><dd>Связывает бытовую комедию, семейный конфликт и финальное повторение.</dd></div></dl>
+        </article>
+      </div>
+
+      <section aria-labelledby="residents-title">
+        <h2 id="residents-title" style="margin:60px 0 20px;font-size:34px;font-weight:500">Кто где живёт в первом действии</h2>
+        <table class="residents-table">
+          <thead><tr><th>Дверь</th><th>Жильцы</th><th>Положение семьи</th></tr></thead>
+          <tbody>
+            <tr><td>I</td><td>Хенероса, Грегорио, Пепе, Кармина</td><td>Скромный доход, после смерти Грегорио — тяжёлая нужда.</td></tr>
+            <tr><td>II</td><td>Дон Мануэль и Эльвира</td><td>Наиболее обеспеченная семья на площадке.</td></tr>
+            <tr><td>III</td><td>Пака, сеньор Хуан, Урбано, Роса, Трини</td><td>Рабочая семья, шумная и эмоциональная.</td></tr>
+            <tr><td>IV</td><td>Донья Асунсьон и Фернандо</td><td>Бедность, которую вдова пытается скрыть.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="complete-row"><button class="button secondary complete-button" data-complete>Отметить раздел прочитанным</button></div>
+      <nav class="next-prev" aria-label="Переход между разделами">
+        <a href="akt-3.html"><small>← Вернуться к сюжету</small><strong>III действие · 1949</strong></a>
+        <a href="hronologiya.html"><small>Далее →</small><strong>Тридцать лет — три дня</strong></a>
+      </nav>
+    </div>
+  </main>
+</body>
+</html>
