@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="sepia">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Цыганское романсеро — Федерико Гарсиа Лорка | читательское издание</title>
+  <meta name="description" content="Многостраничное читательское издание «Цыганского романсеро» Федерико Гарсиа Лорки: 18 романсов, сюжеты, символы, места, закладки и удобные темы для чтения.">
+  <style>html{background:#f3ecd9}html[data-theme=paper]{background:#faf9f4}html[data-theme=night]{background:#101511}</style>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js"></script>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Цыганское романсеро — на главную">
+        <span class="brand-mark" aria-hidden="true">☾</span>
+        <span class="brand-text">
+          <strong>Цыганское романсеро</strong>
+          <small>Федерико Гарсиа Лорка · читательское издание</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" aria-current="page">Оглавление</a>
+        <a href="o-sbornike.html">О книге</a>
+        <a href="geroy-i-mesta.html">Герои и места</a>
+        <a href="simvoly.html">Символы</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="tocBtn" type="button" aria-label="Открыть список романсов" title="Список романсов">☰</button>
+        <button class="icon-btn" id="fontMinus" type="button" aria-label="Уменьшить шрифт">A−</button>
+        <button class="icon-btn" id="fontPlus" type="button" aria-label="Увеличить шрифт">A+</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему" title="Тема оформления">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Андалусия · 1924–1927 · 18 романсов</p>
+          <h1>Цыганское <em>романсеро</em></h1>
+          <p class="hero-sub">Луна заходит в кузницу, зелёный ветер качает балюстраду, у реки звучат голоса смерти, а гражданская гвардия въезжает в город, где зеркала хранят больше, чем лица. Это издание ведёт через каждый романс как отдельную сцену — с сюжетом, ключевыми строками, местами и словарём образов.</p>
+          <ul class="hero-meta">
+            <li>18 отдельных чтений</li>
+            <li>4 внутренних цикла</li>
+            <li>Гранада · Кордова · Севилья · Мерида</li>
+            <li>Закладки, поиск и три темы</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn primary" href="luna.html">Начать с «Романса о луне»</a>
+            <a class="btn secondary" href="o-sbornike.html">Как устроена книга</a>
+          </div>
+          <p class="continue-line" data-continue-slot></p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-seal" aria-hidden="true"><span>Romancero<br>gitano<br>1928</span></div>
+          <figure class="hero-photo">
+            <img src="https://images.pexels.com/photos/38321007/pexels-photo-38321007.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=900" alt="Вид на Гранаду и горы Сьерра-Невада в мягком вечернем свете" width="900" height="980" fetchpriority="high">
+            <figcaption class="photo-caption">
+              <strong>Гранада над холмами</strong>
+              Город детства Лорки и один из главных горизонтов сборника. Фотография: Ramon Karolan / Pexels.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="feature-strip" aria-label="Возможности издания">
+        <article class="feature-item">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>Медленное чтение</h3>
+          <p>В каждой главе — завязка, ключевой образ, движение сцены и то, что важно заметить без литературоведческой подготовки.</p>
+        </article>
+        <article class="feature-item">
+          <div class="icon" aria-hidden="true">☷</div>
+          <h3>Восемнадцать страниц</h3>
+          <p>Каждый романс живёт на отдельной странице: можно читать подряд, выбирать по настроению или возвращаться к любимой сцене.</p>
+        </article>
+        <article class="feature-item">
+          <div class="icon" aria-hidden="true">☾</div>
+          <h3>Личная закладка</h3>
+          <p>Браузер запоминает тему, размер шрифта, посещённые романсы и место, где вы остановились. Никакой регистрации.</p>
+        </article>
+        <article class="feature-item">
+          <div class="icon" aria-hidden="true">❖</div>
+          <h3>Словарь и маршруты</h3>
+          <p>Цыганские фамилии, андалузские города, архангелы, металлы, вода и цветы собраны в отдельных справочных страницах.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell" id="oglavlenie">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Оглавление</p>
+          <h2>Восемнадцать дверей в один ночной город</h2>
+          <p>Ищите по названию, городу или образу: «луна», «зелёный», «река», «Камборьо», «гвардия», «смерть».</p>
+        </div>
+      </div>
+
+      <div class="catalog-tools">
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="chapterSearch" type="search" placeholder="Найти романс, место или образ…" aria-label="Поиск по романсам">
+        </label>
+        <div class="filter-row" role="group" aria-label="Фильтр по циклам">
+          <button class="filter-chip" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter-chip" type="button" data-filter="I. Цыганская сцена" aria-pressed="false">Цыганская сцена</button>
+          <button class="filter-chip" type="button" data-filter="II. Города и архангелы" aria-pressed="false">Города</button>
+          <button class="filter-chip" type="button" data-filter="III. Удар судьбы" aria-pressed="false">Судьба</button>
+          <button class="filter-chip" type="button" data-filter="IV. Три исторических романса" aria-pressed="false">Исторические</button>
+        </div>
+      </div>
+
+      <p class="empty-results" id="emptyResults">Ничего не найдено. Попробуйте слово «луна», «река», «Севилья» или сбросьте фильтр.</p>
+
+      <div class="chapter-grid">
+        <a class="chapter-card" href="luna.html" data-group="I. Цыганская сцена" data-search="романс о луне луне luna кузница мальчик цыгане металл нард конь предсказание">
+          <div class="card-top"><span class="chapter-num">01</span><span class="card-time">6 мин</span></div>
+          <h3>Романс о луне, луне</h3>
+          <p class="spanish">Romance de la luna, luna</p>
+          <p class="card-desc">Луна приходит в цыганскую кузницу, и мальчик смотрит на неё как пленник. Колыбельная, пророчество и сцена превращения металла в украшения.</p>
+          <div class="card-foot"><span>Кузница · луна · дитя</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="preciosa.html" data-group="I. Цыганская сцена" data-search="пресьоса и ветер preciosa aire девушка бубенцы ветер преследование дорога">
+          <div class="card-top"><span class="chapter-num">02</span><span class="card-time">6 мин</span></div>
+          <h3>Пресьоса и ветер</h3>
+          <p class="spanish">Preciosa y el aire</p>
+          <p class="card-desc">Девушка с лунным бубенцом идёт по дороге, а невидимый ветер влюбляется и преследует её. Сказка о свободе, желании и стихии.</p>
+          <div class="card-foot"><span>Дорога · ветер · тело</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="reyerta.html" data-group="I. Цыганская сцена" data-search="схватка reyerta навахи альбасете кровь рыбы ущелье ножи дуэль">
+          <div class="card-top"><span class="chapter-num">03</span><span class="card-time">4 мин</span></div>
+          <h3>Схватка</h3>
+          <p class="spanish">Reyerta</p>
+          <p class="card-desc">Две альбасетские навахи вспыхивают во мраке, как рыбы. Короткая сцена дуэли, в которой кровь и металл говорят раньше людей.</p>
+          <div class="card-foot"><span>Ущелье · ножи · кровь</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="sonambulo.html" data-group="I. Цыганская сцена" data-search="сомнамбулический романс sonambulo зелёный зелен ветер ветви балкон всадник море гора ожидание">
+          <div class="card-top"><span class="chapter-num">04</span><span class="card-time">8 мин</span></div>
+          <h3>Сомнамбулический романс</h3>
+          <p class="spanish">Romance sonámbulo</p>
+          <p class="card-desc">Знаменитый зелёный рефрен, балкон, ожидание и возвращение всадника. Любовь, смерть и дом, который почти растворился в мифе.</p>
+          <div class="card-foot"><span>Зелень · балкон · море</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="monja-gitana.html" data-group="I. Цыганская сцена" data-search="цыганка монахиня monja gitana монастырь келья известка мирт цветы">
+          <div class="card-top"><span class="chapter-num">05</span><span class="card-time">5 мин</span></div>
+          <h3>Цыганка-монахиня</h3>
+          <p class="spanish">La monja gitana</p>
+          <p class="card-desc">Цыганка запирает дверь кельи, но тело и память остаются на улице. Тишина известки и мирта против цветов, крови и южного зноя.</p>
+          <div class="card-foot"><span>Монастырь · тишина</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="casada-infiel.html" data-group="I. Цыганская сцена" data-search="неверная жена casada infiel река ночь конь перламутр любовь чести рассказчик">
+          <div class="card-top"><span class="chapter-num">06</span><span class="card-time">7 мин</span></div>
+          <h3>Неверная жена</h3>
+          <p class="spanish">La casada infiel</p>
+          <p class="card-desc">Ночная прогулка к реке оборачивается историей о страсти, тайне и похвальбе. Рассказчик скачет прочь на коне из перламутра.</p>
+          <div class="card-foot"><span>Река · тайна · скачка</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="pena-negra.html" data-group="I. Цыганская сцена" data-search="романс чёрной тоски черной печали pena negra соледа монтойя петухи наковальня медь">
+          <div class="card-top"><span class="chapter-num">07</span><span class="card-time">6 мин</span></div>
+          <h3>Романс чёрной тоски</h3>
+          <p class="spanish">Romance de la pena negra</p>
+          <p class="card-desc">Соледа Монтойя спускается с гор, и чёрная тоска говорит через её тело. Один из самых театрализованных и обрядовых романсов книги.</p>
+          <div class="card-foot"><span>Гора · тело · голос</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="san-miguel.html" data-group="II. Города и архангелы" data-search="сан михель мигель гранада san miguel granada архангел зеркала башни мальчики">
+          <div class="card-top"><span class="chapter-num">08</span><span class="card-time">7 мин</span></div>
+          <h3>Сан-Мигель. Гранада</h3>
+          <p class="spanish">San Miguel (Granada)</p>
+          <p class="card-desc">Архангел Михаил становится покровителем Гранады: торговцы, башни, зеркала и мальчишеские игры складываются в городскую икону.</p>
+          <div class="card-foot"><span>Гранада · архангел</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="san-rafael.html" data-group="II. Города и архангелы" data-search="сан рафаэль кордова san rafael cordoba мост река архангел одинокая">
+          <div class="card-top"><span class="chapter-num">09</span><span class="card-time">6 мин</span></div>
+          <h3>Сан-Рафаэль. Кордова</h3>
+          <p class="spanish">San Rafael (Córdoba)</p>
+          <p class="card-desc">Кордова предстаёт далёкой и одинокой; архангел Рафаэль хранит мост, воду и память римских, мавританских и христианских камней.</p>
+          <div class="card-foot"><span>Кордова · мост · вода</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="san-gabriel.html" data-group="II. Города и архангелы" data-search="сан габриэль севилья san gabriel sevilla гвадалквивир колокола апельсины благовещение">
+          <div class="card-top"><span class="chapter-num">10</span><span class="card-time">6 мин</span></div>
+          <h3>Сан-Габриэль. Севилья</h3>
+          <p class="spanish">San Gabriel (Sevilla)</p>
+          <p class="card-desc">Севилья у Гвадалквивира звучит колоколами, апельсинами и кораблями; вестник Гавриил смешивает городскую ярмарку с Благовещением.</p>
+          <div class="card-foot"><span>Севилья · река · весть</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="arresto-antonito.html" data-group="III. Удар судьбы" data-search="арест антоньито эль камборьо prendimiento antonito camborio лимоны севильская дорога жандармы">
+          <div class="card-top"><span class="chapter-num">11</span><span class="card-time">7 мин</span></div>
+          <h3>Арест Антоньито Эль Камборьо</h3>
+          <p class="spanish">Prendimiento de Antoñito el Camborio</p>
+          <p class="card-desc">Антоньито беспечно режет лимоны по дороге в Севилью. Внезапный арест превращает молодую удаль и свободу в унижение и связанные руки.</p>
+          <div class="card-foot"><span>Лимоны · арест · дорога</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="smert-antonito.html" data-group="III. Удар судьбы" data-search="смерть антоньито эль камборьо muerte antonito camborio гвадалквивир голоса смерти поединок">
+          <div class="card-top"><span class="chapter-num">12</span><span class="card-time">6 мин</span></div>
+          <h3>Смерть Антоньито Эль Камборьо</h3>
+          <p class="spanish">Muerte de Antoñito el Camborio</p>
+          <p class="card-desc">Смерть звучит у реки. Антоньито встречает последний поединок со спокойствием героя баллады, превращая личную гибель в легенду.</p>
+          <div class="card-foot"><span>Река · поединок</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="muerto-amor.html" data-group="III. Удар судьбы" data-search="погибший от любви muerto de amor люсия балкон цветы ревность рана">
+          <div class="card-top"><span class="chapter-num">13</span><span class="card-time">5 мин</span></div>
+          <h3>Погибший от любви</h3>
+          <p class="spanish">Muerto de amor</p>
+          <p class="card-desc">Короткий романс о любви, которая оказывается смертельной раной. Балкон, цветы, ревность и ночь сгущаются до хрупкой притчи.</p>
+          <div class="card-foot"><span>Любовь · балкон · рана</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="emplazado.html" data-group="III. Удар судьбы" data-search="обречённый emplazado вызов смерть трактир кладбище компадре хосе мария">
+          <div class="card-top"><span class="chapter-num">14</span><span class="card-time">7 мин</span></div>
+          <h3>Обречённый</h3>
+          <p class="spanish">Romance del emplazado</p>
+          <p class="card-desc">Человек вызван на смерть и ждёт её среди трактирного шума. Дружеский договор, честь и неотвратимость последней ночи.</p>
+          <div class="card-foot"><span>Вызов · трактир · долг</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="guardia-civil.html" data-group="III. Удар судьбы" data-search="романс об испанской гражданской гвардии guardia civil жандармерия страх город цыган сабли лошади">
+          <div class="card-top"><span class="chapter-num">15</span><span class="card-time">10 мин</span></div>
+          <h3>Романс об Испанской гражданской гвардии</h3>
+          <p class="spanish">Romance de la Guardia Civil Española</p>
+          <p class="card-desc">Самый грозный романс книги: гвардейцы въезжают в цыганский город, и праздничные цвета гаснут под резиновым молчанием страха.</p>
+          <div class="card-foot"><span>Власть · страх · город</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="santa-olalla.html" data-group="IV. Три исторических романса" data-search="мученичество святой олайи santa olalla мерида казнь палачи девочка панорама">
+          <div class="card-top"><span class="chapter-num">16</span><span class="card-time">8 мин</span></div>
+          <h3>Мученичество Святой Олайи</h3>
+          <p class="spanish">Martirio de Santa Olalla</p>
+          <p class="card-desc">Мученичество девушки в Мериде разделено на панораму, казнь и славу. Историческая легенда превращается в драматическое цветовое полотно.</p>
+          <div class="card-foot"><span>Мерида · легенда</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="don-pedro.html" data-group="IV. Три исторических романса" data-search="насмешка дона педро на коне burla don pedro caballo исторический романс высокомерие дорога">
+          <div class="card-top"><span class="chapter-num">17</span><span class="card-time">7 мин</span></div>
+          <h3>Насмешка дона Педро на коне</h3>
+          <p class="spanish">Burla de Don Pedro a caballo</p>
+          <p class="card-desc">Дон Педро едет по тропе и насмехается над судьбой. Исторический анекдот о высокомерии, которое не замечает собственного края.</p>
+          <div class="card-foot"><span>Дорога · гордыня</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <a class="chapter-card" href="thamar-amnon.html" data-group="IV. Три исторических романса" data-search="фамарь и амнон thamar amnon библейский романс страсть насилие кровь дом">
+          <div class="card-top"><span class="chapter-num">18</span><span class="card-time">9 мин</span></div>
+          <h3>Фамарь и Амнон</h3>
+          <p class="spanish">Thamar y Amnón</p>
+          <p class="card-desc">Библейская история Фамари и Амнона переносится в андалузскую жару. Страсть, насилие и кровь завершают книгу тёмной мистерией.</p>
+          <div class="card-foot"><span>Библейский сюжет · страсть</span><span class="card-arrow" aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </section>
+
+    <aside class="quote-banner shell" aria-label="Ключевая строка сборника">
+      <blockquote>
+        <span class="large-es">Verde que te quiero verde.<br>Verde viento. Verdes ramas.</span>
+        <span class="large-ru">«Зелёный — я люблю тебя, зелёный. Зелёный ветер, зелёные ветви». Буквальное чтение рефрена из «Сомнамбулического романса».</span>
+        <cite>Romance sonámbulo · 1924–1927</cite>
+      </blockquote>
+    </aside>
+
+    <section class="shell two-column">
+      <div class="prose-panel">
+        <p class="eyebrow">Как читать это издание</p>
+        <h2>Не искать один сюжет — слушать хор</h2>
+        <p>Лорка называл книгу «цыганским романсеро», но сделал не этнографический сборник, а современную поэтическую машину: короткие восьмисложные строки, резкие входы в сцену, диалоги без объяснений, повторяющиеся припевы и образы, которые переходят из романса в романс.</p>
+        <p>На страницах издания сначала собрана сцена: что видим, слышим и как двигаются персонажи. Затем — ключевые испанские строки с буквальным русским чтением и заметка о символе или историческом слое. Так можно читать и без подготовки, и возвращаться к отдельным деталям.</p>
+        <p>Начните с первой главы, если хотите пройти книгу как единый ночной маршрут. Выберите «Сомнамбулический романс» или «Романс об Испанской гражданской гвардии», если ищете самый известный голос сборника.</p>
+        <div class="hero-actions" style="margin-top:24px">
+          <a class="btn primary" href="luna.html">Открыть первую страницу</a>
+          <a class="btn ghost" href="simvoly.html">Словарь символов</a>
+        </div>
+      </div>
+
+      <ol class="principle-list">
+        <li><span class="n">1</span><span><strong>Сначала сцена.</strong> Кто входит, кто говорит, какой предмет оказывается в центре: наковальня, балкон, нож, лимон, седло, зеркало.</span></li>
+        <li><span class="n">2</span><span><strong>Потом образ.</strong> Луна, зелёный цвет, металл, вода и лошадь работают как повторяющиеся сны, а не как украшения.</span></li>
+        <li><span class="n">3</span><span><strong>Затем город.</strong> Гранада, Кордова и Севилья получают собственных архангелов и узнаются по звуку, свету и реке.</span></li>
+        <li><span class="n">4</span><span><strong>В конце — связь.</strong> Герои, места и мотивы собраны в справочных страницах, чтобы романсы не распадались на восемнадцать отдельных красивых текстов.</span></li>
+      </ol>
+    </section>
+
+    <section class="shell">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">География</p>
+          <h2>Три маршрута романсеро</h2>
+          <p>Книга движется от кузниц и балконов к городским иконам, затем — к дороге, аресту и историческим легендам.</p>
+        </div>
+        <a class="btn secondary" href="geroy-i-mesta.html">Все герои и места</a>
+      </div>
+      <div class="route-grid">
+        <article class="route-card">
+          <span class="num">Маршрут I</span>
+          <h3>Гранада и ночные кузницы</h3>
+          <p>Луна, дитя, цыганская кузница, Сан-Мигель и холмы Альбайсина. Здесь рождается главный визуальный миф книги.</p>
+        </article>
+        <article class="route-card">
+          <span class="num">Маршрут II</span>
+          <h3>Кордова — Севилья — река</h3>
+          <p>Мост и Рафаэль, колокола и Гавриил, апельсиновый воздух и Гвадалквивир, у которого звучат голоса смерти.</p>
+        </article>
+        <article class="route-card">
+          <span class="num">Маршрут III</span>
+          <h3>Дороги, гвардия, история</h3>
+          <p>Лимоны Антоньито, сабли гражданской гвардии, Мерида, дон Педро и библейский дом Фамари.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <h2>О издании</h2>
+        <p>«Цыганское романсеро» (Romancero gitano, 1928) — центральная книга Федерико Гарсиа Лорки, в которой народная форма романса встречается с сюрреалистической точностью образа. Это независимое читательское издание с поглавочной навигацией, контекстом и словарём.</p>
+        <p>Настройки чтения сохраняются в вашем браузере. Издание не использует внешние скрипты для чтения и не собирает данных.</p>
+      </div>
+      <nav class="footer-links" aria-label="Романсы">
+        <h2>Чтение</h2>
+        <a href="luna.html">01. Романс о луне</a>
+        <a href="sonambulo.html">04. Сомнамбулический</a>
+        <a href="guardia-civil.html">15. Гражданская гвардия</a>
+        <a href="thamar-amnon.html">18. Фамарь и Амнон</a>
+        <a href="index.html#oglavlenie">Все 18 романсов</a>
+      </nav>
+      <nav class="footer-links" aria-label="Контекст">
+        <h2>Контекст</h2>
+        <a href="o-sbornike.html">О сборнике</a>
+        <a href="geroy-i-mesta.html">Герои и места</a>
+        <a href="simvoly.html">Символы и мотивы</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </nav>
+    </div>
+    <div class="shell footer-bottom">
+      <span>Федерико Гарсиа Лорка · Romancero gitano · 1924–1927 / 1928</span>
+      <span>Фотография Гранады: Ramon Karolan / Pexels. Тексты страниц — редакционное чтение и пересказ.</span>
+    </div>
+  </footer>
+</body>
+</html>
