@@ -1,0 +1,1883 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-font="serif" data-width="normal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Святой Мануэль Добрый, мученик — Мигель де Унамуно — читательское издание</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    :root,
+    html[data-theme="paper"] {
+      --bg-main: #fbf8f1;
+      --bg-elevated: #f3ede0;
+      --bg-card: #f7f2e7;
+      --bg-quote: #f1ead8;
+      --text-main: #1f1b16;
+      --text-muted: #5e5548;
+      --text-faint: #8a7f6f;
+      --accent: #8b3324;
+      --accent-soft: rgba(139, 51, 36, 0.11);
+      --accent-border: rgba(139, 51, 36, 0.32);
+      --border-color: #dfd5c3;
+      --lake-water: #2c4a5e;
+      --lake-deep: #1b2f3d;
+      --gold-star: #c6923a;
+      --shadow-soft: 0 10px 30px -10px rgba(31, 27, 22, 0.08);
+    }
+
+    html[data-theme="sepia"] {
+      --bg-main: #f1e5ce;
+      --bg-elevated: #e6d6b8;
+      --bg-card: #eadbc0;
+      --bg-quote: #e2d0b1;
+      --text-main: #291f15;
+      --text-muted: #5c4b39;
+      --text-faint: #846f59;
+      --accent: #7a2e18;
+      --accent-soft: rgba(122, 46, 24, 0.13);
+      --accent-border: rgba(122, 46, 24, 0.36);
+      --border-color: #d1be9c;
+      --lake-water: #364e58;
+      --lake-deep: #22333b;
+      --gold-star: #b88228;
+      --shadow-soft: 0 10px 30px -10px rgba(41, 31, 21, 0.12);
+    }
+
+    html[data-theme="night"] {
+      --bg-main: #13171d;
+      --bg-elevated: #1b212a;
+      --bg-card: #181d25;
+      --bg-quote: #1e2530;
+      --text-main: #e2ddd3;
+      --text-muted: #a39d91;
+      --text-faint: #6f6b63;
+      --accent: #d98a5c;
+      --accent-soft: rgba(217, 138, 92, 0.14);
+      --accent-border: rgba(217, 138, 92, 0.36);
+      --border-color: #2a323f;
+      --lake-water: #243b4f;
+      --lake-deep: #0e1821;
+      --gold-star: #e5b55c;
+      --shadow-soft: 0 12px 34px -10px rgba(0, 0, 0, 0.45);
+    }
+
+    html {
+      font-size: var(--reader-font-size, 19px);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      line-height: 1.78;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    html[data-font="sans"] body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.72;
+    }
+
+    .reader-container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 1.35rem;
+      transition: max-width 0.25s ease;
+    }
+
+    html[data-width="wide"] .reader-container {
+      max-width: 920px;
+    }
+
+    html[data-width="narrow"] .reader-container {
+      max-width: 650px;
+    }
+
+    /* Top Reading Progress Bar */
+    .scroll-progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--border-color);
+      z-index: 60;
+    }
+    .scroll-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.1s linear;
+    }
+
+    /* Header & Controls */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: color-mix(in srgb, var(--bg-main) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.84rem;
+      padding: 0.32rem 0.62rem;
+      border-radius: 6px;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .nav-link:hover {
+      color: var(--text-main);
+      background: var(--bg-elevated);
+    }
+    .nav-link.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    .ctrl-btn {
+      background: var(--bg-elevated);
+      color: var(--text-muted);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 0.24rem 0.52rem;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      line-height: 1.2;
+    }
+    .ctrl-btn:hover {
+      color: var(--text-main);
+      border-color: var(--accent-border);
+    }
+    .ctrl-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent-border);
+      font-weight: 600;
+    }
+
+    /* Episode Progress Ribbon */
+    .episode-strip {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 0.45rem 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .episode-strip::-webkit-scrollbar {
+      display: none;
+    }
+    .ep-dot {
+      flex: 1;
+      min-width: 24px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--border-color);
+      position: relative;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+    .ep-dot.visited {
+      background: color-mix(in srgb, var(--accent) 48%, var(--border-color));
+    }
+    .ep-dot.current {
+      background: var(--accent);
+      height: 8px;
+    }
+    .ep-dot:hover {
+      transform: scaleY(1.4);
+      background: var(--accent);
+    }
+
+    /* Typography & Book Formatting */
+    .book-prose p {
+      margin: 0 0 1.35rem 0;
+      text-align: justify;
+      hyphens: auto;
+      position: relative;
+    }
+
+    .book-prose p.lead-para::first-letter {
+      float: left;
+      font-size: 3.35rem;
+      line-height: 0.86;
+      padding-right: 0.6rem;
+      padding-top: 0.12rem;
+      color: var(--accent);
+      font-weight: 700;
+      font-family: Georgia, serif;
+    }
+
+    .para-wrapper {
+      position: relative;
+      group: para;
+    }
+
+    .para-bookmark-btn {
+      position: absolute;
+      left: -2rem;
+      top: 0.25rem;
+      opacity: 0;
+      background: transparent;
+      border: none;
+      color: var(--text-faint);
+      cursor: pointer;
+      padding: 0.2rem;
+      border-radius: 4px;
+      transition: opacity 0.15s ease, color 0.15s ease;
+    }
+    .para-wrapper:hover .para-bookmark-btn,
+    .para-bookmark-btn.saved {
+      opacity: 1;
+    }
+    .para-bookmark-btn.saved {
+      color: var(--accent);
+    }
+    @media (max-width: 768px) {
+      .para-bookmark-btn {
+        position: static;
+        opacity: 0.65;
+        float: right;
+        margin-left: 0.5rem;
+      }
+    }
+
+    blockquote.epigraph {
+      background: var(--bg-quote);
+      border-left: 3px solid var(--accent);
+      margin: 1.5rem 0;
+      padding: 1.15rem 1.35rem;
+      border-radius: 0 10px 10px 0;
+      font-style: italic;
+      color: var(--text-main);
+    }
+
+    .scene-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 1.4rem 1.5rem;
+      margin: 2rem 0;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .spanish-gloss {
+      display: block;
+      margin-top: 0.55rem;
+      padding-top: 0.55rem;
+      border-top: 1px dashed var(--border-color);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+    html[data-es="hide"] .spanish-gloss {
+      display: none;
+    }
+
+    /* TOC List like reference site */
+    .toc-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .toc-item a {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.35rem 1rem;
+      padding: 1.05rem 1.25rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: all 0.18s ease;
+    }
+    .toc-item a:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-soft);
+    }
+    .toc-title {
+      font-weight: 700;
+      font-size: 1.04rem;
+      color: var(--text-main);
+      grid-column: 1 / 2;
+    }
+    .toc-item a:hover .toc-title {
+      color: var(--accent);
+    }
+    .toc-desc {
+      font-size: 0.91rem;
+      color: var(--text-muted);
+      grid-column: 1 / 2;
+      line-height: 1.55;
+    }
+    .toc-badge {
+      grid-column: 2 / 3;
+      grid-row: 1 / 3;
+      align-self: center;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      white-space: nowrap;
+      font-family: system-ui, sans-serif;
+    }
+    @media (max-width: 640px) {
+      .toc-item a {
+        grid-template-columns: 1fr;
+      }
+      .toc-badge {
+        grid-column: 1 / 2;
+        grid-row: auto;
+        justify-self: start;
+        margin-top: 0.25rem;
+      }
+    }
+
+    /* Prev / Next Episode Cards */
+    .pager-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+    }
+    @media (max-width: 640px) {
+      .pager-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .pager-card {
+      display: flex;
+      flex-direction: column;
+      padding: 1rem 1.2rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: all 0.18s ease;
+    }
+    .pager-card:hover {
+      border-color: var(--accent);
+      background: var(--bg-elevated);
+    }
+
+    /* Modal / Drawer */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 12, 16, 0.55);
+      backdrop-filter: blur(3px);
+      z-index: 80;
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 3.5rem 1rem 1rem;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-panel {
+      background: var(--bg-main);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 82vh;
+      overflow-y: auto;
+      padding: 1.4rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+    }
+  </style>
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Sticky Reader Header -->
+  <header class="site-header">
+    <div class="reader-container py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <!-- Brand / Book Title -->
+        <div class="flex items-center gap-2.5">
+          <a href="index.html" class="flex items-center gap-2 text-decoration-none group" style="text-decoration:none; color:inherit;">
+            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold" style="background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border);">М·У</span>
+            <div>
+              <div class="text-xs tracking-wide uppercase" style="color: var(--text-muted); font-family: system-ui, sans-serif;">Мигель де Унамуно</div>
+              <div class="text-sm font-bold leading-tight" style="color: var(--text-main);">Святой Мануэль Добрый, мученик</div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="flex items-center gap-1 overflow-x-auto" aria-label="Основная навигация" style="font-family: system-ui, sans-serif;">
+          <a href="index.html" class="nav-link" data-nav="index.html">Оглавление</a>
+          <a href="ispoved.html" class="nav-link" data-nav="ispoved.html">Начало чтения</a>
+          <a href="personazhi.html" class="nav-link" data-nav="personazhi.html">Герои и символы</a>
+          <a href="o-knige.html" class="nav-link" data-nav="o-knige.html">О повести</a>
+        </nav>
+
+        <!-- Reader Comfort Controls -->
+        <div class="flex items-center gap-1.5 flex-wrap" style="font-family: system-ui, sans-serif;">
+          <!-- Search button -->
+          <button type="button" id="openSearchBtn" class="ctrl-btn" title="Поиск по тексту (клавиша /)">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span class="hidden sm:inline">Поиск</span>
+          </button>
+
+          <!-- Bookmarks button -->
+          <button type="button" id="openBookmarksBtn" class="ctrl-btn" title="Закладки и сохранённые фрагменты">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+            <span id="bookmarksCountBadge">0</span>
+          </button>
+
+          <!-- Font Size Controls -->
+          <div class="inline-flex rounded-md" role="group" aria-label="Размер шрифта">
+            <button type="button" id="fontDecBtn" class="ctrl-btn rounded-r-none border-r-0" title="Уменьшить шрифт">А−</button>
+            <button type="button" id="fontIncBtn" class="ctrl-btn rounded-l-none" title="Увеличить шрифт">А+</button>
+          </div>
+
+          <!-- Theme Controls -->
+          <div class="inline-flex gap-1" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn theme-btn" data-set-theme="paper" title="Светлая бумажная тема">Светлая</button>
+            <button type="button" class="ctrl-btn theme-btn" data-set-theme="sepia" title="Тёплая сепия">Сепия</button>
+            <button type="button" class="ctrl-btn theme-btn" data-set-theme="night" title="Ночная тема">Ночь</button>
+          </div>
+
+          <!-- Settings Drawer Toggle -->
+          <button type="button" id="openSettingsBtn" class="ctrl-btn" title="Дополнительные настройки чтения">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- 11-Episode Reading Progress Strip -->
+      <div id="episodeProgressStrip" class="episode-strip" aria-label="Лента прогресса по эпизодам"></div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic / Static Content Container -->
+  <main id="pageRoot" class="reader-container py-8 md:py-12">
+    <div id="initialPageContent">
+      <section class="mb-8">
+        <p>Мигель де Унамуно</p>
+        <h1>Святой Мануэль Добрый, мученик</h1>
+        <p>Многостраничное издание философской повести (1931): десять эпизодов исповеди Анхелы Карбальино — от затонувшего города на дне озера Вальверде-де-Лусерна до прощальной мессы дона Мануэля — и послесловие о замысле, рукописи и судьбе текста. 11 страниц чтения, словарь героев и символов, лента прогресса, закладки и три темы оформления.</p>
+        <blockquote class="epigraph">
+          <p>«Теперь, когда епископ Ренадский хлопочет, как слышно, о беатификации нашего дона Мануэля, или, вернее, святого Мануэля Доброго, здешнего приходского священника, я вознамерилась записать на этих листках, в виде исповеди, всё, что я знаю и помню об этом человеке патриархального склада…»</p>
+        </blockquote>
+      </section>
+      <section id="toc">
+        <section data-group="nov">
+          <h2>Повесть — десять эпизодов исповеди Анхелы Карбальино</h2>
+          <ol class="toc-list">
+            <li class="toc-item"><a href="ispoved.html"><span class="toc-title">Эпизод 1. Исповедь Анхелы и образ пастыря</span><span class="toc-desc">Епископ Ренадский начинает дело о беатификации; Анхела Карбальино берётся за перо, чтобы оставить тайное свидетельство о человеке, заменившем всей деревне отца.</span><span class="toc-badge">эпизод повести</span></a></li>
+            <li class="toc-item"><a href="ozero.html"><span class="toc-title">Эпизод 2. Озеро, гора и подводный город</span><span class="toc-desc">Предание о древней Вальверде-де-Лусерна на дне озера, колокольный звон в купальскую ночь и неустанный физический труд дона Мануэля, бегущего от одиночества.</span><span class="toc-badge">эпизод повести</span></a></li>
+            <li class="toc-item"><a href="viernes.html"><span class="toc-title">Эпизод 3. Хор «Верую», Страстная пятница и Бласильо</span><span class="toc-desc">Единый голос деревни при чтении Символа веры, загадочное молчание священника на последних словах молитвы и плач дурачка Бласильо по улицам селения.</span><span class="toc-badge">эпизод повести</span></a></li>
+            <li class="toc-item"><a href="kolegio.html"><span class="toc-title">Эпизод 4. Возвращение из монастырского пансиона и первая исповедь</span><span class="toc-desc">Пятнадцатилетняя Анхела возвращается в деревню, читает городские книги и задаёт пастырю роковые вопросы о бессмертии, аде и грехе.</span><span class="toc-badge">эпизод повести</span></a></li>
+            <li class="toc-item"><a href="lazaro.html"><span class="toc-title">Эпизод 5. Приезд Ласаро из Нового Света</span><span class="toc-desc">Из Америки возвращается брат Анхелы — прогрессист и антиклерикал Ласаро, намеренный спасти родных от «средневекового мракобесия».</span><span class="toc-badge">эпизод повести</span></a></li>
+            <li class="toc-item"><a href="mat.html"><span class="toc-title">Эпизод 6. Кончина матери и обещание у изголовья</span><span class="toc-desc">Смертельная болезнь матери Карбальино; ради её мирного ухода дон Мануэль убеждает неверующего Ласаро дать святую клятву молиться за неё.</span><span class="toc-badge">эпизод повести</span></a></li>
+            <li class="toc-item"><a href="prichastie.html"><span class="toc-title">Эпизод 7. Причастие Ласаро и страшная тайна</span><span class="toc-desc">Ласаро причащается на глазах у ликующей деревни; бледный дон Мануэль роняет святую гостию, а дома брат открывает Анхеле бездну неверия пастыря.</span><span class="toc-badge">эпизод повести</span></a></li>
+            <li class="toc-item"><a href="progulka.html"><span class="toc-title">Эпизод 8. Ночные воды, соблазн бездны и отпущение грехов</span><span class="toc-desc">Признание священника о наследственной тяге к самоубийству в водах озера и сцена, где духовник просит отпущения грехов у Анхелы.</span><span class="toc-badge">эпизод повести</span></a></li>
+            <li class="toc-item"><a href="konchina.html"><span class="toc-title">Эпизод 9. Кресло у алтаря: последняя проповедь и двойная смерть</span><span class="toc-desc">Болезнь дона Мануэля, его завет Ласаро и кончина в храме под чтение «Верую» рука об руку с Бласильо.</span><span class="toc-badge">эпизод повести</span></a></li>
+            <li class="toc-item"><a href="nasledie.html"><span class="toc-title">Эпизод 10. Путь Ласаро, «опиум утешения» и вопросы пятидесятилетней Анхелы</span><span class="toc-desc">Ласаро продолжает дело учителя и вскоре умирает; постаревшая Анхела подводит итог своей исповеди: «А сама я — верую?».</span><span class="toc-badge">эпизод повести</span></a></li>
+          </ol>
+        </section>
+        <section data-group="fin">
+          <h2>Послесловие</h2>
+          <ol class="toc-list">
+            <li class="toc-item"><a href="epilog.html"><span class="toc-title">Послесловие. Записка Мигеля де Унамуно, озеро Санабрия и судьба повести</span><span class="toc-desc">Выход автора на сцену: тайна «найденной рукописи» Анхелы, спор архангела Михаила с дьяволом и поездка на озеро Санабрия в 1930 году.</span><span class="toc-badge">послесловие издания</span></a></li>
+          </ol>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t py-8 mt-12" style="border-color: var(--border-color); background: var(--bg-elevated);">
+    <div class="reader-container text-sm space-y-3" style="color: var(--text-muted);">
+      <p class="m-0">
+        <strong style="color: var(--text-main);">«Святой Мануэль Добрый, мученик» (San Manuel Bueno, mártir)</strong> — Мигель де Унамуно, 1930–1931. Многостраничное читательское издание-путеводитель по повести: десять эпизодов исповеди Анхелы Карбальино от берегов озера Вальверде-де-Лусерна до прощальной мессы дона Мануэля и послесловие о судьбе книги.
+      </p>
+      <p class="m-0">
+        Темы оформления, размер шрифта, полоса прогресса и закладки сохраняются в вашем браузере и работают автономно. Клавиши <kbd class="px-1.5 py-0.5 rounded text-xs border" style="border-color:var(--border-color);">←</kbd> и <kbd class="px-1.5 py-0.5 rounded text-xs border" style="border-color:var(--border-color);">→</kbd> перелистывают страницы, <kbd class="px-1.5 py-0.5 rounded text-xs border" style="border-color:var(--border-color);">/</kbd> открывает поиск. Навигация:
+        <a href="index.html" class="underline" style="color: var(--accent);">оглавление</a>,
+        <a href="ispoved.html" class="underline" style="color: var(--accent);">начало чтения</a>,
+        <a href="personazhi.html" class="underline" style="color: var(--accent);">герои и символы</a>,
+        <a href="o-knige.html" class="underline" style="color: var(--accent);">о повести</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div id="searchModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+    <div class="modal-panel" style="font-family: system-ui, sans-serif;">
+      <div class="flex items-center justify-between pb-3 mb-3 border-b" style="border-color: var(--border-color);">
+        <h3 id="searchModalTitle" class="text-base font-bold m-0">Поиск по всем страницам издания</h3>
+        <button type="button" data-close-modal="searchModal" class="ctrl-btn">Закрыть (Esc)</button>
+      </div>
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Например: Бласильо, озеро, Лазарь, воскресение плоти, сон..."
+        class="w-full px-3.5 py-2.5 rounded-lg border text-sm outline-none mb-3"
+        style="background: var(--bg-card); color: var(--text-main); border-color: var(--border-color);"
+      />
+      <div id="searchResults" class="space-y-2 max-h-96 overflow-y-auto text-sm"></div>
+    </div>
+  </div>
+
+  <!-- Bookmarks Modal -->
+  <div id="bookmarksModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="bookmarksModalTitle">
+    <div class="modal-panel" style="font-family: system-ui, sans-serif;">
+      <div class="flex items-center justify-between pb-3 mb-3 border-b" style="border-color: var(--border-color);">
+        <h3 id="bookmarksModalTitle" class="text-base font-bold m-0">Ваши закладки и отмеченные абзацы</h3>
+        <button type="button" data-close-modal="bookmarksModal" class="ctrl-btn">Закрыть</button>
+      </div>
+      <div id="bookmarksList" class="space-y-2.5 text-sm"></div>
+    </div>
+  </div>
+
+  <!-- Reader Settings Modal -->
+  <div id="settingsModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+    <div class="modal-panel" style="font-family: system-ui, sans-serif;">
+      <div class="flex items-center justify-between pb-3 mb-4 border-b" style="border-color: var(--border-color);">
+        <h3 id="settingsModalTitle" class="text-base font-bold m-0">Настройки комфортного чтения</h3>
+        <button type="button" data-close-modal="settingsModal" class="ctrl-btn">Готово</button>
+      </div>
+      <div class="space-y-4 text-sm">
+        <div>
+          <div class="font-semibold mb-1.5">Гарнитура шрифта</div>
+          <div class="flex gap-2">
+            <button type="button" class="ctrl-btn font-type-btn" data-set-font="serif">Книжная антиква (Serif)</button>
+            <button type="button" class="ctrl-btn font-type-btn" data-set-font="sans">Чистый гротеск (Sans)</button>
+          </div>
+        </div>
+        <div>
+          <div class="font-semibold mb-1.5">Ширина полосы набора</div>
+          <div class="flex gap-2">
+            <button type="button" class="ctrl-btn width-type-btn" data-set-width="narrow">Узкая</button>
+            <button type="button" class="ctrl-btn width-type-btn" data-set-width="normal">Классическая</button>
+            <button type="button" class="ctrl-btn width-type-btn" data-set-width="wide">Широкая</button>
+          </div>
+        </div>
+        <div>
+          <div class="font-semibold mb-1.5">Параллельные цитаты на испанском (San Manuel Bueno, mártir)</div>
+          <div class="flex gap-2">
+            <button type="button" class="ctrl-btn es-type-btn" data-set-es="show">Показывать подстрочник</button>
+            <button type="button" class="ctrl-btn es-type-btn" data-set-es="hide">Скрыть испанский текст</button>
+          </div>
+        </div>
+        <div class="pt-2 border-t flex items-center justify-between" style="border-color: var(--border-color);">
+          <span style="color: var(--text-muted);">Прогресс чтения: <strong id="settingsProgressCount">0 из 11</strong> глав</span>
+          <button type="button" id="resetProgressBtn" class="ctrl-btn">Сбросить отметки</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // ПОЛНАЯ ЛИТЕРАТУРНАЯ БАЗА ИЗДАНИЯ (14 СТРАНИЦ .HTML)
+    // =========================================================================
+    window.UNAMUNO_BOOK = {
+      meta: {
+        author: "Мигель де Унамуно",
+        title: "Святой Мануэль Добрый, мученик",
+        originalTitle: "San Manuel Bueno, mártir",
+        year: "1931",
+        subtitle: "Многостраничное издание философской повести (1931): десять эпизодов исповеди Анхелы Карбальино — от затонувшего города на дне озера Вальверде-де-Лусерна до прощальной мессы дона Мануэля — и послесловие о замысле, рукописи и судьбе текста. 11 страниц чтения, словарь героев и символов, лента прогресса, закладки и три темы оформления."
+      },
+      episodes: [
+        {
+          file: "ispoved.html",
+          num: 1,
+          group: "nov",
+          shortTitle: "Исповедь Анхелы",
+          title: "Эпизод 1. Исповедь Анхелы и образ пастыря",
+          summary: "Епископ Ренадский начинает дело о беатификации; Анхела Карбальино берётся за перо, чтобы оставить тайное свидетельство о человеке, заменившем всей деревне отца.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы I–II",
+          readTime: "6 мин",
+          epigraph: {
+            ru: "«Теперь, когда епископ Ренадский — а деревня, где я живу, моя любимая Вальверде-де-Лусерна, входит в его епархию — хлопочет, как слышно, о беатификации нашего дона Мануэля, или, вернее, святого Мануэля Доброго, здешнего приходского священника, я вознамерилась записать на этих листках, в виде исповеди, всё, что я знаю и помню об этом человеке патриархального склада…»",
+            es: "«Ahora que el obispo de la diócesis de Renada, a la que pertenece esta mi querida aldea de Valverde de Lucerna, anda, a lo que se dice, promoviendo el proceso para la beatificación de nuestro don Manuel, o, mejor, san Manuel Bueno, que fue en ésta párroco, quiero dejar aquí consignado, a modo de confesión…»"
+          },
+          paragraphs: [
+            "Повесть открывается голосом пожилой женщины — Анхелы Карбальино, которая пишет свои записки в тишине озерного селения Вальверде-де-Лусерна. Поводом для рукописи становится весть из епархии Ренады: церковные власти собирают свидетельства чудес и праведности покойного приходского священника дона Мануэля Буэно (Мануэля Доброго), чтобы причислить его к лику блаженных. Но Анхела пишет не для епископской комиссии — напротив, она признаётся, что хотела бы уберечь свои листки от глаз церковных судей, ибо та святость, о которой знает она одна, не укладывается ни в какие канонические формуляры.",
+            "Первые воспоминания Анхелы восходят к её десятилетнему возрасту, накануне отъезда в монастырский пансион в кафедральном городе Ренаде. Тогда дону Мануэлю было около тридцати семи лет. Он предстаёт перед глазами девочки как воплощение духовной и телесной мощи: высокий, худощавый, с горделивой осанкой, он носил голову так прямо, как возвышается над деревней скалистый пик Коршуна (Пенья-дель-Буитре). А в его глубоких глазах, синих как воды предгорного озера, светилась бесконечная, затаённая печаль.",
+            "Вальверде-де-Лусерна живёт замкнутым патриархальным укладом, и дон Мануэль для неё — не просто клирик, совершающий требы, а живой стержень общины, «матриархальный муж» и духовный отец каждой семьи. Сама Анхела почти не помнит своего родного отца, дона Педро Карбальино, чужака, приехавшего когда-то в деревню с сундуком книг и рано умершего: его образ в душе девочки и её матери полностью вытеснил и заслонил образ дона Мануэля.",
+            "Любовь прихожан к своему пастырю носит характер безусловного благоговения. Деревня не нуждается ни в судьях, ни в жандармах: любой спор о меже, наследстве или семейной обиде разрешается одним словом священника. Он никогда не обличает с кафедры, не грозит карами и не ищет виноватых; его суд — это деятельное сострадание, способное обезоружить самого ожесточённого крестьянина.",
+            "Показателен эпизод с Перроте — деревенским парнем, который сбежал было от обманутой им бедной девушки. Дон Мануэль не читает ему проповедей о блуде; он мягко берёт юношу за руку и говорит о том, как горько расти ребёнку без отца. В результате Перроте не только женится на покинутой невесте, но и усыновляет её прежнего внебрачного малыша, превращаясь в одного из самых преданных прихожан.",
+            "Уже на этих первых страницах Анхела намечает главный парадокс повести: вся жизнь дона Мануэля направлена на то, чтобы согреть, примирить и утешить людей, подарить им внутренний покой, которого — как читатель вскоре догадается по дрожи его голоса и тени в синих глазах — лишён он сам."
+          ],
+          scene: {
+            title: "Ключевая сцена: Пастырь как гора и озеро",
+            quote: "«На него смотрели все мы, и стар и млад, но пуще всех мы, дети; а когда он проходил по улице, раздавая улыбки и поглаживания, казалось, будто сама гора сошла к нам, а в глазах его плескалось наше озеро в погожий весенний день…»",
+            es: "«Era alto, delgado, erguido, llevaba la cabeza como nuestra Peña del Buitre lleva su cresta, y había en sus ojos toda la hondura azul de nuestro lago.»",
+            note: "Унамуно с первых строк связывает портрет героя с двумя стихиями пейзажа: незыблемой каменной твердью горы (символ веры и стойкости для народа) и бездонной водой озера (символ сомнения, тайны и небытия)."
+          },
+          commentary: "Зачин повести построен по канонам жития святых (агиографии), но вывернут наизнанку: вместо перечисления сверхъестественных знамений рассказчица обещает раскрыть «сокровеннейшую жизнь души». Имя героя — Мануэль (от библейского Эммануил, «С нами Бог») — сразу задаёт христологический масштаб повествования, а имя рассказчицы — Анхела (от греч. ἄγγελος, «вестница») — указывает на её роль хранительницы благой и трагической вести.",
+          characters: ["Дон Мануэль Буэно", "Анхела Карбальино", "Вальверде-де-Лусерна"]
+        },
+        {
+          file: "ozero.html",
+          num: 2,
+          group: "nov",
+          shortTitle: "Озеро и подводный город",
+          title: "Эпизод 2. Озеро, гора и подводный город",
+          summary: "Предание о древней Вальверде-де-Лусерна на дне озера, колокольный звон в купальскую ночь и неустанный физический труд дона Мануэля, бегущего от одиночества.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы III–IV",
+          readTime: "6 мин",
+          epigraph: {
+            ru: "«Я не должен жить в одиночестве; я не должен умереть в одиночестве; я должен жить ради моей деревни и умереть ради моей деревни. Как спасу я собственную душу, если не спасу душу моего народа?»",
+            es: "«Yo no debo vivir solo; yo no debo morir solo. Debo vivir para mi pueblo, morir para mi pueblo. ¿Cómo voy a salvar mi alma si no salvo la de mi pueblo?»"
+          },
+          paragraphs: [
+            "Второй эпизод погружает читателя в мифопоэтический космос Вальверде-де-Лусерна. Деревня стоит между подножием высокой горной гряды и зеркалом глубокого озера. По старинному народному поверью, на дне этого озера покоится древний затонувший город — прежняя, потусторонняя Вальверде-де-Лусерна. Крестьяне верят, что в ночь на святого Иоанна (Иванову ночь) из-под толщи воды доносится глухой и размеренный звон подводных колоколов, оплакивающих ушедшие поколения.",
+            "Среди этого застывшего вне исторического времени пейзажа («интраистории», как называл её Унамуно) разворачивается повседневное служение дона Мануэля. Он решительно отказывается от роли кабинетного богослова или созерцателя: его вера выражается исключительно в непрестанном физическом соучастии в крестьянской доле. Зимой, когда в горах свирепствует стужа, он сам идёт в лес рубить дрова для бедняков; когда умирает старый грецкий орех, дававший тень поколениям сельчан, он своими руками распиливает его ствол на шесть досок — чтобы сколотить гробы для самых нищих жителей прихода.",
+            "Он пашет и молотит вместе с земледельцами, помогает чинить обвалившиеся стены, сопровождает врача при обходах больных, а по воскресеньям после вечерни не гнушается прийти на гумно или сельский ток, где молодёжь танцует под бубен, — лишь бы юноши и девушки радовались жизни чисто и беззлобно. «Первым делом — будьте счастливы и довольны тем, что живёте», — повторяет он прихожанам.",
+            "С трогательной самоотверженностью дон Мануэль спасает тех, кого суровая деревенская среда готова отвергнуть. Когда в морозную ночь за перевалом находят замёрзшего пастушка с отбившейся телушкой, священник сам возглавляет поиски в метель. А когда в деревню забредает нищая труппа бродячих комедиантов с умирающей беременной женой клоуна, дон Мануэль устраивает женщину на постоялом дворе, вызывает повитуху и сам развлекает деревенских детей на площади, пока несчастный паяц рыдает у постели умирающей подруги.",
+            "Но за этой неистовой жаждой деятельности Анхела начинает различать тайный недуг: дон Мануэль панически боится оставаться наедине с собственными мыслями. На вопрос, почему при своей праведности он не ушёл в близлежащий цистерцианский монастырь, священник отвечает почти с ужасом: «Одиночество убило бы мою душу! Мой монастырь — это Вальверде-де-Лусерна». Бегство в общий труд — его единственное лекарство от метафизической пустоты."
+          ],
+          scene: {
+            title: "Ключевая сцена: Клоун на площади и умирающая жена",
+            quote: "«А когда клоун, размазывая белила и румяна со слезами, целовал руку дону Мануэлю и называл его святым, наш священник тихо ответил ему: „Святой здесь ты, добрый паяц: я видел, как ты смешил наших детей, когда сердце твоё разрывалось от горя, и понял, что мы с тобою одного ремесла…“»",
+            es: "«El santo eres tú, honrado payaso; te vi trabajar y comprendí que tú también haces esto no sólo para dar pan a tus hijos, sino también para dar alegría a los de los otros…»",
+            note: "Параллель между священником и клоуном — один из самых пронзительных символов повести: оба скрывают смертную тоску под маской утешения, даря людям радость, которой лишены сами."
+          },
+          commentary: "Легенда о затонувшем городе на дне озера восходит к средневековому испанскому и французскому эпосу о городе Лусерна (а в русской традиции вызывает прямую ассоциацию с градом Китежем). У Унамуно подводная Вальверде-де-Лусерна становится образом коллективной памяти: живые крестьяне на берегу и мёртвые предки на дне озера образуют единую неразрывную общину, в которой хочет растворить своё мучительное индивидуальное «я» дон Мануэль.",
+          characters: ["Дон Мануэль Буэно", "Озеро и Гора", "Вальверде-де-Лусерна"]
+        },
+        {
+          file: "viernes.html",
+          num: 3,
+          group: "nov",
+          shortTitle: "Хор «Верую» и Бласильо",
+          title: "Эпизод 3. Хор «Верую», Страстная пятница и Бласильо",
+          summary: "Единый голос деревни при чтении Символа веры, загадочное молчание священника на последних словах молитвы и плач дурачка Бласильо по улицам селения.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы V–VI",
+          readTime: "7 мин",
+          epigraph: {
+            ru: "«Боже Мой, Боже Мой! для чего Ты Меня оставил? — и слёзы катились по щекам всей деревни, а следом по проулкам шёл Бласильо-дурачок и как живое эхо повторял тот же крик…»",
+            es: "«¡Dios mío, Dios mío!, ¿por qué me has abandonado? — y Blasillo el bobo iba repitiendo en tono patético por las calles, y como en eco…»"
+          },
+          paragraphs: [
+            "В третьем эпизоде Анхела описывает главный богослужебный обряд, который дон Мануэль ввёл в храме Вальверде-де-Лусерна. Во время воскресной мессы он не любил пространных схоластических поучений; вместо этого вся деревня — мужчины и женщины, старики и малые дети — собиралась под сводами церкви и единым дыханием, в один голос произносила «Credo» («Символ веры»): «Верую во единого Бога Отца Всемогущего, Творца неба и земли…».",
+            "Это был не церковный хор, а слитный, первозданный гул целого народа, поднимавшийся, подобно каменной горе, к небесам; и вершиной этой звучащей горы, порой уходившей в облака, был чистый и глубокий голос самого дона Мануэля. Но всякий раз, когда община доходила до финального догмата — «Верую в воскресение плоти и жизнь вечную», — голос священника внезапно обрывался и тонул в народном хоре, словно камень в глубине озера. Дон Мануэль смыкал уста и молчал.",
+            "Тогда ещё юная Анхела не понимала причины этого молчания, но её сердце сжималось на богослужении Страстной пятницы. Когда дон Мануэль перед распятием возглашал предсмертный вопль Спасителя на Голгофе: «Боже Мой, Боже Мой! для чего Ты Меня оставил?», по каменным плитам церкви пробегала дрожь. Священник произносил эти слова не как чтец, вспоминающий давнее евангельское событие, а как человек, сам распятый в эту минуту на кресте богооставленности.",
+            "В наступившей мёртвой тишине храма мать Анхелы, стоявшая на коленях, однажды не выдержала и вскрикнула сквозь слёзы: «Сынок мой!». В этом материнском возгласе слились скорбь Богоматери у креста и сострадание простой деревенской женщины к своему измученному пастырю. Сам дон Мануэль выходил после этой службы бледный как полотно, с каплями холодного пота на челе.",
+            "Но самым пронзительным отголоском Страстной пятницы становился Бласильо-дурачок (Blasillo el bobo) — юродивый, от рождения слабоумный паренёк, которого дон Мануэль опекал с особенной, почти материнской нежностью. В скудном сознании Бласильо теплилась лишь одна искра — дар рабского, но гениального по точности интонации подражания своему благодетелю. После службы дурачок бродил по кривым улочкам Вальверде-де-Лусерна и голосом дона Мануэля, с тем же надрывом и рыданием, выкликал: «Боже Мой, Боже Мой! для чего Ты Меня оставил?» — так что крестьяне, застигнутые врасплох этим криком, крестились и плакали у порогов своих домов."
+          ],
+          scene: {
+            title: "Ключевая сцена: Замолкнувший голос в «Символе веры»",
+            quote: "«И когда доходили мы до слов: „Верую в воскресение плоти и жизнь вечную“, голос дона Мануэля тонул в голосе всей деревни, словно в озере; и происходило это оттого, что он умолкал. И я видела, как на ресницах его дрожала слеза…»",
+            es: "«Y al llegar a lo de „creo en la resurrección de la carne y la vida perdurable“, la voz de don Manuel se zambullía, como en un lago, en la del pueblo todo, y era que él se callaba.»",
+            note: "Молчание пастыря внутри общего хора — ключевая метафора повести: народная вера несёт на себе неверующего священника так же, как вода озера держит пловца."
+          },
+          commentary: "Образ Бласильо-дурачка выполняет в повести роль трагического двойника-эха. То, что дон Мануэль обязан скрывать в тайниках рассудка ради спокойствия паствы, слабоумный Бласильо бессознательно выносит на улицы деревни. Его неразумие оказывается высшей восприимчивостью к чужому страданию, предвосхищая их общую кончину в финале книги.",
+          characters: ["Дон Мануэль Буэно", "Бласильо-дурачок", "Мать Анхелы (Симпличия)"]
+        },
+        {
+          file: "kolegio.html",
+          num: 4,
+          group: "nov",
+          shortTitle: "Возвращение из пансиона",
+          title: "Эпизод 4. Возвращение из монастырского пансиона и первая исповедь",
+          summary: "Пятнадцатилетняя Анхела возвращается в деревню, читает городские книги и задаёт пастырю роковые вопросы о бессмертии, аде и грехе.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы VII–IX",
+          readTime: "6 мин",
+          epigraph: {
+            ru: "«Не читай слишком много, дочка; а главное — не читай богословских тонкостей. Читай жития, читай стихи, читай сказки, чтобы душа твоя видела светлые сны, и молись… молись за нас!»",
+            es: "«Lee, hija mía, lee sobre todo libros de piedad que te den contento de vivir, un contento tranquilo y silencioso, y reza… reza por nosotros.»"
+          },
+          paragraphs: [
+            "Проведя пять лет в монастырском колледже в городе Ренаде, пятнадцатилетняя Анхела возвращается в родную Вальверде-де-Лусерна. В пансионе среди городских подруг и монахинь она постоянно рассказывала о своём деревенском священнике как о живом святом, но вместе с тем городское образование и сундук книг, оставшийся от покойного отца, пробудили в девушке беспокойную рефлексию и вкус к богословским вопросам.",
+            "Едва ступив под своды родного дома, Анхела спешит на исповедь к дону Мануэлю. В полумраке исповедальни происходит первая по-настоящему интимная встреча двух душ. Девушка ждёт привычных наставлений, но замечает, что священник слушает её детские сомнения с какой-то странной робостью и сам начинает волноваться. Когда она признаётся, что её мучают мысли о вечных муках грешников и природе дьявола, дон Мануэль мягко обрывает её: «Бойся не дьявола, Анхелина, а праздного любопытства ума, которое подтачивает радость жизни».",
+            "В один из следующих дней Анхела решается спросить его напрямик: «Дон Мануэль, а существует ли ад?». Священник, не меняя выражения лица, но глядя куда-то поверх её головы в сторону озерной глади, отвечает: «Для тебя, дочка, нет; для других — кто знает?». — «Значит, вы сами в него не верите?» — настаивает девушка. И слышит ответ, который навсегда врезается ей в память: «Я верую во всё, чему учит Святая Матерь Римская Католическая Апостольская Церковь. И этого достаточно. Не заглядывай на дно колодца, где спит тёмная вода».",
+            "Постепенно роли духовника и кающейся незаметно меняются местами. Чем чаще Анхела беседует с пастырем, тем сильнее в ней пробуждается не дочернее, а материнское чувство: она ощущает, что этот могучий человек, служащий опорой сотням людей, сам задыхается от невысказанной муки и нуждается в женском, материнском утешении.",
+            "Однажды в конце исповеди дон Мануэль внезапно склоняет голову и шепчет ей сквозь решётку: «Помолись за меня, Анхелина! Твоя молитва чиста, как горный ручей, — помолись за своего пастыря». С этого дня девушка перестаёт быть просто одной из овец стада: она становится тайной свидетельницей его внутренней Голгофы."
+          ],
+          scene: {
+            title: "Ключевая сцена: Вопрос об аде и материнский инстинкт Анхелы",
+            quote: "«И тогда во мне, шестнадцатилетней девчонке, впервые шевельнулось странное, почти святотатственное, но непреодолимое чувство духовного материнства: мне захотелось взять на руки душу моего духовного отца и убаюкать её, как больного младенца…»",
+            es: "«Empezaba yo a sentir una especie de afecto maternal hacia mi padre espiritual; quería aliviarle del peso de su cruz de nacimiento.»",
+            note: "Мотив «духовного материнства» (maternidad espiritual) — сквозная тема прозы Унамуно (ср. «Тётя Тула»): женщина у него выступает хранительницей живого сострадания там, где мужской разум терпит крушение."
+          },
+          commentary: "Четвёртый эпизод переводит повесть из плана коллективной хроники в план экзистенциальной драмы. Книги отца Анхелы символизируют вторжение критического разума (ratio) в наивную «веру угольщика» (fe del carbonero). Дон Мануэль пытается оградить девушку от книги бытия, потому что сам уже отравлен плодом древа познания.",
+          characters: ["Анхела Карбальино", "Дон Мануэль Буэно"]
+        },
+        {
+          file: "lazaro.html",
+          num: 5,
+          group: "nov",
+          shortTitle: "Приезд Ласаро",
+          title: "Эпизод 5. Приезд Ласаро из Нового Света",
+          summary: "Из Америки возвращается брат Анхелы — прогрессист и антиклерикал Ласаро, намеренный спасти родных от «средневекового мракобесия» и власти деревенского попа.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы X–XI",
+          readTime: "6 мин",
+          epigraph: {
+            ru: "«Какая там святость! Тут пахнет средневековой теократией, феодальным болотом, в котором тонут живые силы страны! Мы переедем в город, к свету и культуре…»",
+            es: "«¡Qué atraso, qué ignorancia! Esto es un feudo medieval; aquí no se puede vivir…»"
+          },
+          paragraphs: [
+            "Проходит ещё восемь лет. Анхеле исполняется двадцать четыре года, когда в Вальверде-де-Лусерна из Америки возвращается её старший брат Ласаро (Лазарь). Разбогатевший за океаном, полный энергии и самоуверенности, Ласаро привозит с собой весь набор позитивистских, прогрессистских и антиклерикальных убеждений рубежа веков. Для него тихая озерная деревня — не благословенный ковчег, а «средневековая вотчина», скованная предрассудками и поповским гипнозом.",
+            "С первых же дней Ласаро объявляет матери и сестре своё твёрдое решение: продать деревенский дом и увезти обеих в большой город, возможно в сам Мадрид, где есть газеты, театры, наука и общественное движение. Рассказы Анхелы и матери о праведности дона Мануэля вызывают у него лишь снисходительную усмешку: он убеждён, что перед ним очередной хитрый клерикал, умеющий держать тёмных мужиков в узде.",
+            "Однако мать и сестра наотрез отказываются покидать могилы предков и берега озера. Раздражённый Ласаро начинает присматриваться к своему главному «противнику». Поначалу он демонстративно не ходит в церковь по воскресеньям и пытается вести среди крестьян просветительские беседы о профсоюзах, аграрной реформе и вреде суеверий. Но к его изумлению, никто в деревне с ним не спорит, а сам дон Мануэль при первой встрече пожимает ему руку с открытой, братской сердечностью.",
+            "Больше того: Ласаро вскоре убеждается, что священник Вальверде-де-Лусерна вовсе не похож на карикатурных церковников из столичных памфлетов. Дон Мануэль не берёт денег с бедняков, не вмешивается в политические распри, сам чинит школьную крышу и знает каждую травинку в горах. Антиклерикальная броня Ласаро даёт первую трещину: «Нет, этот человек не похож на других, — признаётся он сестре, — он слишком умён и слишком печален, чтобы верить в те басни, которые рассказывает старухам».",
+            "Между двумя мужчинами — деревенским пастырем и американским вольнодумцем — начинается незримое притяжение. Они начинают встречаться на прогулках вдоль старого монастыря и берега озера. Ласаро ждёт от священника спора о Дарвине и социализме, но дон Мануэль лишь грустно улыбается: «Пусть люди устраивают жизнь как хотят, дон Ласаро; беда не в дурном устройстве общества, а в том, что человек рождается на смерть и знает об этом»."
+          ],
+          scene: {
+            title: "Ключевая сцена: Спор о прогрессе и единственном вопросе",
+            quote: "«— Вы хотите перестроить деревню по науке, дон Ласаро? Что ж, стройте синдикаты и проводите дороги. Только помните: никакой прогресс не утешит мать, потерявшую ребёнка, и не закроет бездну, которая глядит на нас со дна озера в бессонную ночь…»",
+            es: "«Sí, ya sé que usted quiere fundar un sindicato… No me parece mal. Todo lo que sea distraer al pueblo, hacerle olvidar que tiene que morir…»",
+            note: "В диалоге Ласаро и дона Мануэля сталкиваются две эпохи испанской мысли: позитивистский реформизм («европеизация Испании») и трагический экзистенциализм самого Унамуно."
+          },
+          commentary: "Имя Ласаро (Лазарь) выбрано Унамуно с евангельской точностью (Ин. 11): брат Марфы и Марии, которого Христос вызвал из гроба на четвёртый день. Но в повести «воскрешение Лазаря» произойдёт парадоксальным образом: рационалист воскреснет не к ортодоксальной догме, а к деятельному состраданию и соучастию в мученичестве дона Мануэля.",
+          characters: ["Ласаро Карбальино", "Дон Мануэль Буэно", "Анхела Карбальино", "Мать Анхелы (Симпличия)"]
+        },
+        {
+          file: "mat.html",
+          num: 6,
+          group: "nov",
+          shortTitle: "Кончина матери",
+          title: "Эпизод 6. Кончина матери и обещание у изголовья",
+          summary: "Смертельная болезнь матери Карбальино; ради её мирного ухода дон Мануэль убеждает неверующего Ласаро дать святую клятву молиться за неё.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы XII–XIII",
+          readTime: "6 мин",
+          epigraph: {
+            ru: "«Обещайте ей, дон Ласаро! Когда вы будете молиться за неё, матушка ваша будет в вас самом, а значит — на небесах. Не отнимайте у умирающей её неба!»",
+            es: "«Su cielo es seguir viéndote, y ahora es cuando hay que salvarla. Dile que rezarás por ella.»"
+          },
+          paragraphs: [
+            "Переломным событием в судьбе семьи Карбальино становится тяжёлая болезнь старой матери — доньи Симпличии. Тихая, беззаветно верующая женщина угасает на глазах у детей, но её томит не страх физической смерти, а одна-единственная материнская тревога: она боится, что из-за своего неверия её сын Ласаро после смерти попадёт в ад или в небытие и они никогда больше не встретятся в Царствии Небесном.",
+            "У постели умирающей сходятся дон Мануэль и Ласаро. Священник видит, что душа старой женщины мечется и не может отойти с миром. Тогда он отводит Ласаро к окну, выходящему на озеро, и тихо, но властно требует от него: «Подойдите к матери и дайте ей слово чести, что будете молиться за неё каждый день и встретитесь с ней в вечной жизни».",
+            "Ласаро, воспитанный в культе рационалистической прямоты, вспыхивает: «Но ведь вы знаете, дон Мануэль, что я не верю! Я не могу лгать собственной матери на смертном одре — это лицемерие!». И тут лицо священника преображается. Схватив Ласаро за плечо, он горячо шепчет: «Лгать? А разве вы знаете, где правда, а где ложь? Разве утешить умирающую мать — это ложь? Неужели ваше гордое книжное правдолюбие дороже вам её последнего вздоха? Обещайте ей сейчас же!».",
+            "Потрясённый силой этого сострадания, Ласаро опускается на колени у изголовья матери, целует её высохшую руку и сквозь слёзы произносит: «Матушка, клянусь тебе: я буду молиться за тебя Господу Богу, как учила ты меня в детстве». Лицо умирающей озаряется неземным покоем. Дон Мануэль благословляет её словами удивительной богословской смелости: «Уходите с миром, сестра Симпличия; вы не покинете своих детей — ваш дух останется здесь, у этого очага, над этим озером, ибо Бог везде, где любят и помнят».",
+            "Мать умирает тихо, с улыбкой на устах, глядя одновременно на сына, дочь и священника. Похороны на сельском кладбище над озером сближают Ласаро и дона Мануэля окончательно: отныне между ними возникает тайный заговор милосердия."
+          ],
+          scene: {
+            title: "Ключевая сцена: Клятва у смертного одра",
+            quote: "«— Но как же я дам слово молиться, если у меня нет веры? — прошептал брат.\n— Дайте слово! — почти приказал дон Мануэль. — Молитва ради любви к матери сама родит то, чего не может родить ваш рассудок. Истина, которая убивает надежду умирающего, — не истина, а жестокость!»",
+            es: "«—¡Pero si sabe usted que no puedo engañarla! —¡Engañarla! ¡Engañarla! ¿Y qué es la verdad? ¡Dile que rezarás por ella!»",
+            note: "Здесь впервые в действии раскрывается этический закон дона Мануэля: сострадательная иллюзия («благочестивый обман», fraude piadoso) нравственно выше безжалостной голой правды."
+          },
+          commentary: "Имя матери — Симпличия (Simplicia, от лат. simplex — «простая, простодушная») — олицетворяет ту самую детскую, цельную народную веру, которую защищает дон Мануэль. Сцена её кончины показывает, как священник переосмысляет бессмертие души: «небо» матери — это её продолжающееся присутствие в памяти живых детей и в общей душе Вальверде-де-Лусерна.",
+          characters: ["Мать Анхелы (Симпличия)", "Ласаро Карбальино", "Дон Мануэль Буэно", "Анхела Карбальино"]
+        },
+        {
+          file: "prichastie.html",
+          num: 7,
+          group: "nov",
+          shortTitle: "Причастие Ласаро и тайна",
+          title: "Эпизод 7. Причастие Ласаро и страшная тайна",
+          summary: "Ласаро причащается на глазах у ликующей деревни; бледный дон Мануэль роняет святую гостию, а вернувшись домой, брат открывает Анхеле бездну неверия пастыря.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы XIV–XVI",
+          readTime: "8 мин",
+          epigraph: {
+            ru: "«Правда? Правда, Ласаро, быть может, есть нечто столь ужасное, столь невыносимое, столь смертоносное, что простым людям нельзя бы и выжить с нею…»",
+            es: "«¿La verdad? La verdad, Lázaro, es acaso algo terrible, algo intolerable, algo mortal; la gente sencilla no podría vivir con ella.»"
+          },
+          paragraphs: [
+            "После смерти матери Ласаро каждый вечер уходит гулять с доном Мануэлем к развалинам старого цистерцианского аббатства на берегу озера. Анхела с замиранием сердца следит за этими прогулками, надеясь, что святой пастырь совершит очередное чудо и обратит её брата-вольнодумца к вере предков. И вот однажды наступает день, который вся Вальверде-де-Лусерна воспринимает как великое торжество церкви.",
+            "Во время воскресной мессы, когда крестьяне подходят к алтарной преграде для святого причастия, из толпы выходит Ласаро Карбальино и преклоняет колени рядом с односельчанами. По храму проносится вздох радостного изумления; многие старики и женщины плачут от умиления: блудный сын вернулся в лоно Бога! Но зоркий взгляд Анхелы замечает нечто странное и жуткое.",
+            "Подходя с чашей к Ласаро, дон Мануэль вдруг смертельно бледнеет; его пальцы, держащие белую облатку (гостию), начинают так сильно дрожать, что святые дары выскальзывают и падают на ступень алтаря. Сам Ласаро, стоя на коленях, осторожно поднимает облатку и кладёт её себе в уста, а по лицу священника скатывается крупная слеза. В этот самый миг за открытыми дверями храма по залитой солнцем улице проходит Бласильо-дурачок и надрывно кричит: «Боже Мой, Боже Мой! для чего Ты Меня оставил?» — и Ласаро вздрагивает всем телом.",
+            "Едва брат и сестра возвращаются домой и запирают за собой дверь, счастливая Анхела бросается Ласаро на шею: «Ах, Ласаро, какую радость ты доставил всем нам, всей деревне, и живым, и матушке на небесах!». Но брат мягко отстраняет её, садится к столу и, глядя ей прямо в глаза, произносит слова, от которых у девушки холодеет кровь: «Ты должна знать правду, Анхела. Я причастился не потому, что уверовал в загробную жизнь. Я причастился потому, что меня умолил об этом дон Мануэль — наш святой мученик, который сам не верит ни в воскресение плоти, ни в вечную жизнь!».",
+            "Ошеломлённой сестре Ласаро пересказывает свои ночные беседы со священником у озера. Когда Ласаро упрекнул его в том, что тот поддерживает в народе суеверия, дон Мануэль открыл ему свою душу до дна: «Вы думаете, дон Ласаро, я сам верю в то, что проповедую? Если бы я не заставлял себя каждый день петь с ними и трудиться до изнеможения, я бы давно сошёл с ума от ужаса небытия! Но я поставлен здесь не для того, чтобы будить их к отчаянию, а чтобы баюкать их души светлым сном бессмертия. Перейдите на мою сторону, Ласаро: притворитесь верующим ради их счастья, станьте соучастником моего святого обмана!»."
+          ],
+          scene: {
+            title: "Ключевая сцена: Шепот у алтаря и исповедь у озера",
+            quote: "«А в следующее причастие рука дона Мануэля уже не дрогнула; наклонившись к уху брата после латинских слов „In vitam aeternam“ („В жизнь вечную“), он едва слышно прошептал ему: „Нет иной вечной жизни, кроме этой… пусть же им снится, что она вечна… вечна в своей краткости…“»",
+            es: "«No hay más vida eterna que ésta… que la sueñen eterna… eterna de unos pocos años…»",
+            note: "Литургическая формула причастия соединяется здесь с тайным паролем двух посвящённых: таинство совершается во имя земной любви к людям перед лицом вечного ничто."
+          },
+          commentary: "Седьмой эпизод — драматическая кульминация всей повести. Сквозной барочный образ испанской культуры — «Жизнь есть сон» Педро Кальдерона де ла Барки — получает у Унамуно трагическое преломление: если у Кальдерона человек пробуждается от земного сна к вечной реальности Бога, то у дона Мануэля за пределами сна жизни зияет пустота, и потому высшее милосердие состоит в том, чтобы не дать спящим проснуться раньше смерти.",
+          characters: ["Ласаро Карбальино", "Дон Мануэль Буэно", "Анхела Карбальино", "Бласильо-дурачок"]
+        },
+        {
+          file: "progulka.html",
+          num: 8,
+          group: "nov",
+          shortTitle: "Ночные воды и отпущение грехов",
+          title: "Эпизод 8. Ночные воды, соблазн бездны и отпущение грехов",
+          summary: "Признание священника о наследственной тяге к самоубийству в водах озера, его ответ о «первородном грехе рождения» и сцена, где духовник просит отпущения грехов у Анхелы.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы XVII–XIX",
+          readTime: "7 мин",
+          epigraph: {
+            ru: "«Как манит меня эта вода, Ласаро, какое тихое забытьё сулит её глубина! Мой бедный отец всю жизнь боролся с искушением наложить на себя руки, и эта отрава течёт в моей крови…»",
+            es: "«¡Cómo me llama esa agua que tan silenciosa refleja el cielo! Mi pobre padre, que murió de cerca de noventa años, se pasó la vida, según me lo confesó él mismo, torturado por la tentación del suicidio…»"
+          },
+          paragraphs: [
+            "Узнав тайну дона Мануэля от брата, Анхела отправляется в церковь со смятенным и разрывающимся от жалости сердцем. На исповеди между ней и священником больше нет преград. Глядя на его осунувшееся лицо, она тихо спрашивает: «Отец мой, правда ли то, что сказал мне Ласаро? Неужели вы сами… не веруете?». В наступившем молчании слышно лишь, как гудит ветер под сводами храма. Дон Мануэль глухим, точно из могилы, голосом отвечает вопросом на вопрос: «А ты, Анхелина? Ты-то веруешь, как верила в десять лет? Веруешь ли ты?». — «Верую, отец мой!» — со слезами отвечает она.",
+            "Тогда происходит сцена, переворачивающая все церковные каноны: седовласый священник склоняет голову перед простой деревенской девушкой и шепчет: «Тогда прости меня, дочка, и именем народа, именем Христа дай мне отпущение грехов!». И Анхела, дрожа и повинуясь тому самому материнскому порыву, осеняет своего духовного отца крестным знамением: «Отпускаю тебе грехи твои во имя Отца, и Сына, и Святого Духа». Оба выходят из храма просветлённые и связанные нерасторжимой тайной.",
+            "Тем временем Ласаро становится правой рукой пастыря во всех деревенских делах. Во время ночных обходов берегом озера дон Мануэль поверяет ученику самые тёмные глубины своей души. Оказывается, спокойная гладь озера, в которой отражаются звёзды и гора, всю жизнь действует на него как гибельный магнит: его отец почти девяносто лет боролся с наследственной манией самоубийства, и сам дон Мануэль в часы одиночества слышит со дна озера безмолвный зов — шагнуть в тёмную воду и навсегда погасить муку сознания. Вот почему он всегда хоронил самоубийц на освящённой земле кладбища, утверждая, что в последнюю секунду безумцы непременно каются.",
+            "В одну из полнолунных ночей, когда горный ветер рябит поверхность озера и лунный свет дробится в волнах, дон Мануэль говорит Ласаро: «Погляди, вода молится! Сейчас она шепчет: Janua coeli, врата небесные, ora pro nobis, молись за нас…». И с его ресниц на прибрежную траву падают две тяжёлые слезы, в которых, как в каплях росы, вспыхивает серебряный отсвет полной луны.",
+            "В беседах с Ласаро дон Мануэль даже вспоминает знаменитую фразу Карла Маркса: «Да, я знаю, что один из вождей того, что они зовут социальной революцией, назвал религию опиумом для народа. Опиум… Опиум! Что ж, пусть так! Дадим же им этот благословенный опиум, чтобы они спали и видели добрые сны и не чувствовали ужаса бытия, от которого я сам не могу уснуть!». А когда Анхела однажды спрашивает его, в чём же состоит наш главный грех, за который мы просим прощения в молитве, дон Мануэль отвечает словами Кальдерона: «Величайший грех человека, дочка, — это то, что он родился на свет»."
+          ],
+          scene: {
+            title: "Ключевая сцена: Исповедь духовника и слеза на берегу озера",
+            quote: "«— Во имя Бога и народа нашего, Анхелина, отпусти мне мой грех!\nИ я, трепеща всем существом, но чувствуя в груди торжественную тишину, произнесла над его склонённой седой головой слова разрешительной молитвы…»",
+            es: "«—En nombre del pueblo, ¿me absuelves, Ángela? —Y yo, sintiéndome como penetrada de un misterioso sacerdocio, le dije: „En nombre de Dios Padre, Hijo y Espíritu Santo, le absuelvo, padre“.»",
+            note: "Унамуно создаёт образ «всеобщего священства милосердия»: таинство покаяния совершается там, где одна страдающая человеческая душа принимает на себя боль другой."
+          },
+          commentary: "Восьмой эпизод раскрывает символику воды во всей её двойственности: река (бегущий поток истории и перемен) противопоставлена стоячему горному озеру. Для народа озеро — купель веры и зеркало звёздного неба; для дона Мануэля — колодец небытия и постоянного искушения смертью, которому он противостоит только ради паствы.",
+          characters: ["Дон Мануэль Буэно", "Анхела Карбальино", "Ласаро Карбальино", "Озеро и Гора"]
+        },
+        {
+          file: "konchina.html",
+          num: 9,
+          group: "nov",
+          shortTitle: "Кресло у алтаря и кончина",
+          title: "Эпизод 9. Кресло у алтаря: последняя проповедь и двойная смерть",
+          summary: "Болезнь дона Мануэля, его завет Ласаро стать новым Иисусом Навином для народа и кончина в храме под чтение «Верую» рука об руку с Бласильо.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы XX–XXI",
+          readTime: "8 мин",
+          epigraph: {
+            ru: "«И когда дошли мы до слов: „В воскресение плоти и в жизнь вечную“, весь народ почувствовал: его святой отдал Богу душу. А когда стали мы будить Бласильо, оказалось, что и дурачок опочил навеки…»",
+            es: "«Y al llegar a „la resurrección de la carne y la vida perdurable“ todo el pueblo sintió que su santo había entregado su alma a Dios… Y al ir a despertar a Blasillo nos encontramos con que se había dormido en el Señor para siempre.»"
+          },
+          paragraphs: [
+            "Непрестанное внутреннее горение подтачивает силы дона Мануэля. Он стареет и слабеет стремительно; его шаги становятся тяжёлыми, голос теряет былую бронзовую звучность, а затем наступает паралич ног. Чувствуя приближение конца, священник призывает к своей постели только двоих — Ласаро и Анхелу — для последнего, сокровенного прощания без свидетелей.",
+            "Оставшись с ними наедине, умирающий пастырь обращается к Ласаро как ветхозаветный Моисей на горе Нево к своему преемнику Иисусу Навину: «Мне, как Моисею, суждено было узреть лицо Господа — то есть заглянуть в бездну — и умереть на границе земли обетованной, не ступив в неё. А ты, Ласаро, останься с моим народом, береги наших бедных овечек, чтобы не погасло их утешение! И ты, Анхела, молись за всех рождённых на свет, чтобы им до последнего часа снился сон о воскресении и вечной жизни… А мне так хочется спать, спать без конца, спать целую вечность и забыть все сны!».",
+            "Наступает Страстная неделя. Дон Мануэль не желает умирать в четырёх стенах спальни — верный своему обету «не умирать в одиночестве», он просит прихожан перенести его на руках в кресле прямо в приходской храм и поставить у подножия алтаря. Вся Вальверде-де-Лусерна от мала до велика собирается в церкви. В ослабевших руках священника — деревянное распятие; по правую и левую руку стоят Ласаро и Анхела.",
+            "Вдруг сквозь толпу к алтарю протискивается Бласильо-дурачок. Он тянется к руке своего покровителя, чтобы поцеловать её; крестьяне пытаются оттащить юродивого, чтобы не тревожить умирающего, но дон Мануэль останавливает их слабым движением головы: «Оставьте его, пустите ко мне! Подойди ближе, Бласильо, дай мне твою руку». Счастливый дурачок опускается на колени, прижимается щекой к ладони пастыря и замирает.",
+            "Собрав последние силы, дон Мануэль произносит прощальное слово: «Друзья мои! Ничего нового я вам не скажу — всё я вам уже говорил своей жизнью. Живите в мире и согласии и уповайте, что все мы увидимся когда-нибудь в другой Вальверде-де-Лусерне, затерянной среди ночных звёзд, что светят над нашей горой и отражаются в нашем озере. Будьте добрыми — этого довольно. А теперь прочтите все как один „Отче наш“, „Радуйся, Мария“, „Славься, Царица“ и „Верую“».",
+            "Под гул соборной молитвы всей деревни веки дона Мануэля медленно опускаются. И в тот самый миг, когда сотни голосов произносят заключительные слова Символа веры — «В воскресение плоти и в жизнь вечную», — сердце священника останавливается. А когда прихожане наклоняются, чтобы разжать пальцы задремавшего у его колен Бласильо, они с благоговейным трепетом обнаруживают, что слабоумный мальчик умер одновременно со своим святым покровителем. Деревне приходится рыть две могилы рядом; а дона Мануэля кладут в гроб, сколоченный из тех самых шести досок старого грецкого ореха, которые он некогда распилил своими руками."
+          ],
+          scene: {
+            title: "Ключевая сцена: Смерть рука об руку с Бласильо под хор «Верую»",
+            quote: "«И не пришлось закрывать ему глаза, потому что умер он с закрытыми глазами. А когда стали мы будить Бласильо, державшего его за руку, оказалось, что и дурачок опочил в Господе навеки. Так что хоронить пришлось двоих…»",
+            es: "«Y no hubo que cerrarle los ojos, porque se murió con ellos cerrados. Y al ir a despertar a Blasillo nos encontramos con que se había dormido en el Señor para siempre. Así que hubo que enterrar dos cuerpos.»",
+            note: "Одновременная смерть мудреца-скептика дона Мануэля и невинного юродивого Бласильо знаменует их мистическое воссоединение: страдающий разум и чистая бессознательная вера уходят в вечность нераздельно."
+          },
+          commentary: "Деревня воспринимает кончину дона Мануэля как прямое вознесение праведника: крестьяне разбирают на реликвии щепки от его гроба, лоскутки сутаны и листья с его могилы. Никто в Вальверде-де-Лусерна даже не подозревает о трагедии его неверия — для народа его жизнь и смерть стали высшим доказательством бытия Бога.",
+          characters: ["Дон Мануэль Буэно", "Бласильо-дурачок", "Ласаро Карбальино", "Анхела Карбальино", "Вальверде-де-Лусерна"]
+        },
+        {
+          file: "nasledie.html",
+          num: 10,
+          group: "nov",
+          shortTitle: "Путь Ласаро и вопрос Анхелы",
+          title: "Эпизод 10. Путь Ласаро, «опиум утешения» и вопросы пятидесятилетней Анхелы",
+          summary: "Ласаро продолжает дело учителя, наставляет нового священника и вскоре умирает; постаревшая Анхела подводит итог своей исповеди.",
+          badge: "эпизод повести",
+          chaptersOrig: "Главы XXII–XXIV",
+          readTime: "7 мин",
+          epigraph: {
+            ru: "«И я верила и верю, что Господь наш, по сокровенным и святым Своим замыслам, сам внушил им обоим веру в то, будто они не веруют… А сама я — верую?»",
+            es: "«Y yo, ¿creo? Y al escribir esto ahora, en mi vieja casa materna, a mis más de cincuenta años, cuando empiezan a blanquear con mi cabeza mis recuerdos…»"
+          },
+          paragraphs: [
+            "После похорон дона Мануэля Ласаро свято исполняет данный учителю обет. Он продолжает ходить на каждую мессу, помогает беднякам и подробно записывает в тетрадь все беседы и изречения покойного пастыря — записи, которые позже лягут в основу рукописи самой Анхелы. «Он сотворил из меня нового человека, Анхела, — говорит брат, — он воскресил меня, как подлинного евангельского Лазаря! Он исцелил меня от пустого прогрессизма и дал мне живую веру — веру в утешение жизни и милосердие к людям».",
+            "В разговоре с сестрой Ласаро формулирует итоговый урок дона Мануэля: в мире существуют две породы людей, одинаково опасных и губительных для народа. Первые — фанатики-инквизиторы, которые настолько слепо уверены в загробном воздаянии, что заставляют людей презирать и калечить земную жизнь ради будущей; вторые — бездушные догматики неверия, которые отнимают у страдающего народа его единственную надежду на вечность, не давая взамен ничего, кроме холодного отчаяния.",
+            "Когда в Вальверде-де-Лусерна присылают нового, молодого приходского священника, желающего ревностно наставлять паству в догматике, Ласаро мягко советует ему: «Поменьше богословия, отец мой, и побольше живой религии! Не тревожьте их умы спорами — просто идите по стопам святого Мануэля». Однако без своего духовного вождя Ласаро сам начинает быстро угасать, словно дерево, лишившееся корней. Он часто приходит на могилу дона Мануэля и подолгу смотрит на неподвижную гладь озера.",
+            "Вскоре болезнь сваливает и Ласаро. Умирая на руках у сестры, он шепчет, что вместе с ним уходит в землю ещё одна частица души дона Мануэля, но остальные частицы будут жить в каждом крестьянине Вальверде-де-Лусерна. Сельчане провожают Ласаро в последний путь с молитвой, поручая его душу заступничеству «святого Мануэля Доброго, мученика».",
+            "Оставшись совершенно одна в старом материнском доме, разменявшая шестой десяток Анхела заканчивает свою рукопись. Её волосы тронуты сединой, а за окном падает тихий снег, который ложится на каменную гору и тает, касаясь тёмной поверхности озера. Оглядываясь на прожитую жизнь, Анхела вдруг спрашивает себя: где кончается сон и начинается явь? И она приходит к удивительному прозрению: дон Мануэль и Ласаро умерли, полагая, что они не верят в бессмертие, но на самом деле вся их жертвенная жизнь была высшим актом веры, а Бог нарочно скрыл это от их гордого разума, чтобы сделать их мучениками любви."
+          ],
+          scene: {
+            title: "Ключевая сцена: Снег над озером и финальный вопрос рассказчицы",
+            quote: "«Снег ложится на гору и хранит память о моём отце и брате; снег падает в озеро и исчезает в нём, храня тайну нашего святого Мануэля… А сама я — верую? И, пиша эти строки здесь, в старом материнском доме, на шестом десятке лет, когда вместе с головой моей начинают седеть и мои воспоминания, — знаю ли я сама, что было явью, а что сном?»",
+            es: "«Nieva sobre el lago, nieva sobre la montaña… Y yo, ¿creo?»",
+            note: "Образ снега, задерживающегося на вершине горы (явная память, традиция) и мгновенно растворяющегося в воде озера (тайна, безмолвие вечности), завершает симфонию природных символов повести."
+          },
+          commentary: "Короткий вопрос Анхелы «А сама я — верую?» («Y yo, ¿creo?») взрывает однозначность повествования. Оказывается, простодушная рассказчица не осталась в стороне от трагической тайны своих героев: приняв их исповедь, она сама приобщилась к их «агонии» — вечному спору между знанием о смерти и жаждой бессмертия.",
+          characters: ["Анхела Карбальино", "Ласаро Карбальино", "Дон Мануэль Буэно", "Озеро и Гора"]
+        },
+        {
+          file: "epilog.html",
+          num: 11,
+          group: "fin",
+          shortTitle: "Послесловие и эпилог",
+          title: "Послесловие. Записка Мигеля де Унамуно, озеро Санабрия и судьба повести",
+          summary: "Выход автора на сцену: тайна «найденной рукописи» Анхелы, библейский спор архангела Михаила с дьяволом, поездка на озеро Санабрия в 1930 году и место книги в мировой литературе.",
+          badge: "послесловие издания",
+          chaptersOrig: "Глава XXV (Эпилог) и Пролог 1933 г.",
+          readTime: "7 мин",
+          epigraph: {
+            ru: "«Как попали в мои руки этот документ, эти записки Анхелы Карбальино? То, читатель, тайна, которую я должен хранить в молчании. Скажу лишь, что Аугосто Перес из моего романа „Туман“ и святой Мануэль Добрый реальнее меня самого…»",
+            es: "«¿Cómo ha venido a parar a mis manos este documento, esta memoria de Ángela Carballino? Eso sí que es, lector, algo que debo guardar en secreto.»"
+          },
+          paragraphs: [
+            "Двадцать пятая, заключительная главка повести написана уже не от лица Анхелы Карбальино, а от имени самого Мигеля де Унамуно. Прибегая к классическому сервантесовскому приёму «найденной рукописи», писатель заявляет, что публикует подлинные записки жительницы Вальверде-де-Лусерна почти без исправлений, лишь кое-где выправив слог, и отказывается раскрыть, каким путём эта исповедь оказалась на его письменном столе.",
+            "Размышляя над рукописью Анхелы, Унамуно приводит загадочный стих из Соборного послания апостола Иуды (ст. 9), где рассказывается, как архангел Михаил (небесный покровитель самого Мигеля де Унамуно!) спорил с дьяволом о теле Моисея, умершего на пороге Земли обетованной, и не смел произнести укоризненного суда, но сказал: «Да запретит тебе Господь!». Так и автор вырывает память о «неверующем святом» Мануэле из рук догматического осуждения, оставляя суд над его измученной душой единому Богу.",
+            "В завершение эпилога Унамуно высказывает парадоксальную мысль, идущую ещё дальше прозрения Анхелы: если бы дон Мануэль и Ласаро в порыве отчаянной откровенности вышли на амвон и во всеуслышание объявили крестьянам Вальверде-де-Лусерна, что они не верят ни в Бога, ни в загробную жизнь, народ попросту не понял бы их и не поверил бы их словам! Ибо для живого сердца деревни слова — ничто, а дела милосердия — всё: «Судите о дереве по плодам его, а не по шелесту листьев».",
+            "История создания повести тесно переплетена с драматической биографией самого Унамуно. Шесть лет (1924–1930) великий философ и ректор Саламанкского университета провёл в политическом изгнании — сперва на острове Фуэртевентура, затем во Франции, в приграничном городке Андай, откуда каждый день с тоской смотрел на испанский берег. В феврале 1930 года, после падения диктатуры Примо де Риверы, он триумфально вернулся на родину, а 1 июня 1930 года впервые посетил высокогорное ледниковое озеро Санабрия и полуразрушенный монастырь Сан-Мартин-де-ла-Кастаньеда в провинции Самора.",
+            "Увиденное там зеркало тёмной воды в чаше гор, нищие глинобитные деревушки Риба-де-Лаго и старинное санабрийское предание о затонувшем на дне озера городе Вальверде-де-Лусерна потрясли шестидесятипятилетнего писателя. Осенью 1930 года он на одном дыхании написал повесть, датировав рукопись ноябрём 1930-го. Впервые «Святой Мануэль Добрый, мученик» увидел свет 13 марта 1931 года в мадридском журнале «La Novela de Hoy» (№ 461), а в 1933 году вышел отдельной книгой с авторским прологом и двумя санабрийскими стихотворениями.",
+            "Критики и читатели сразу признали небольшую повесть вершиной художественной прозы Унамуно — его духовным и литературным завещанием. То, что в трактатах «О трагическом чувстве жизни у людей и народов» (1913) и «Агония христианства» (1925) излагалось на языке философской диалектики, здесь обрело кристальную прозрачность притчи, встав в один ряд с «Легендой о Великом Инквизиторе» Достоевского и поздними повестями Льва Толстого."
+          ],
+          scene: {
+            title: "Ключевая сцена: Санабрийское стихотворение Унамуно (1 июня 1930 г.)",
+            quote: "«Сан-Мартин-де-ла-Кастаньеда,\nодиночества зерцало,\nв этих водах изначала\nвсе века, и дни, и беды…\nСпит Вальверде-де-Лусерна,\nи над звонницей подводной\nагонийный звон отходной\nв муке вечной плачет мерно…»",
+            es: "«San Martín de Castañeda, / espejo de soledades, / el lago recoge edades / de antes del hombre y se queda / soñando en la santa calma / del cielo de las alturas…»",
+            note: "Это стихотворение Мигель де Унамуно включил в авторский пролог 1933 года как лирический камертон всей повести."
+          },
+          commentary: "Завершая повесть фразой «Верить в то, чего мы не видели, учил нас святой Мануэль Добрый, мученик, — значит верить в то, что мы видим каждый день», Унамуно снимает противоречие между литературой и жизнью: литературный герой оказывается долговечнее своего создателя, продолжая утешать и тревожить каждое новое поколение читателей.",
+          characters: ["Мигель де Унамуно (автор-издатель)", "Анхела Карбальино", "Дон Мануэль Буэно"]
+        }
+      ],
+      charactersPage: {
+        file: "personazhi.html",
+        title: "Герои, места и символы Вальверде-де-Лусерна",
+        subtitle: "Имена в повести Мигеля де Унамуно образуют прозрачную библейскую и философскую систему: каждое лицо и каждая деталь пейзажа несут двойную — земную и метафизическую — нагрузку.",
+        sections: [
+          {
+            heading: "Главные действующие лица",
+            items: [
+              {
+                name: "Дон Мануэль Буэно (Святой Мануэль Добрый)",
+                etymology: "Евр. Эммануил («С нами Бог») + исп. Bueno («Добрый»)",
+                desc: "Приходской священник озерного селения Вальверде-де-Лусерна. Высокий, стройный, с головой, поднятой как горный пик, и глазами цвета озерной синевы. Одарённый даром слова и безграничным деятельным милосердием, он хранит от паствы страшную тайну: его собственный разум не способен поверить в бессмертие души и воскресение плоти. Всю жизнь он несёт крест «благочестивого обмана», растворяя своё отчаяние в труде ради односельчан, чтобы сохранить для них утешительный сон вечной жизни."
+              },
+              {
+                name: "Анхела Карбальино (Анхелина, Анхелита)",
+                etymology: "Греч. Ángelos («Вестница, ангел») + исп. Carballino / carbón («дубовая роща / уголь»)",
+                desc: "Рассказчица повести, пишущая свои мемуары-исповедь на шестом десятке лет, когда в епархии начинается процесс беатификации дона Мануэля. Воспитанная в городском монастырском пансионе и читавшая книги отца, она становится духовной дочерью, а затем и «духовной матерью» своего пастыря, выслушивая его исповедь и даруя ему отпущение грехов."
+              },
+              {
+                name: "Ласаро Карбальино",
+                etymology: "Евр. Элеазар / Лазарь («Бог помог», воскрешённый Христом брат Марфы и Марии)",
+                desc: "Старший брат Анхелы, вернувшийся из Америки убеждённым прогрессистом, рационалистом и антиклерикалом. Поначалу видит в доне Мануэле врага просвещения, но после смерти матери и ночных бесед у озера узнаёт тайну священника. Потрясённый его жертвенностью, Ласаро принимает публичное причастие и становится ближайшим сподвижником пастыря, продолжая его дело после смерти учителя."
+              },
+              {
+                name: "Бласильо-дурачок (Blasillo el bobo)",
+                etymology: "Святой Власий (Blas) — покровитель страждущих горлом и речью",
+                desc: "От рождения слабоумный деревенский юродивый, любимец дона Мануэля. Олицетворяет чистую, дорефлексивную, младенческую привязанность и слепую веру. С поразительной точностью копирует интонации священника, разнося по улицам деревни как живое эхо его отчаянный возглас Страстной пятницы: «Боже Мой, Боже Мой! для чего Ты Меня оставил?». Умирает в один миг с доном Мануэлем, сжимая его руку у алтаря."
+              },
+              {
+                name: "Мать Анхелы и Ласаро (донья Симпличия)",
+                etymology: "Лат. Simplicia («Простая, простодушная»)",
+                desc: "Вдова, воплощающая бесхитростную материнскую набожность и традиционную «веру угольщика». Её безмятежная кончина, ради которой дон Мануэль заставляет Ласаро дать клятву молиться, служит главным нравственным оправданием сострадательного притворства пастыря."
+              },
+              {
+                name: "Бродячий клоун, Перроте и старый отец дона Мануэля",
+                etymology: "Эпизодические зеркала судьбы главного героя",
+                desc: "Ярмарочный паяц, смешащий детей в час смерти собственной жены, узнаётся доном Мануэлем как собрат по трагическому ремеслу утешения. Крестьянин Перроте являет чудо нравственного преображения без угроз и проповедей. Незримый образ отца дона Мануэля вводит тему наследственного искушения самоубийством."
+              }
+            ]
+          },
+          {
+            heading: "Пространство и символы повести",
+            items: [
+              {
+                name: "Вальверде-де-Лусерна и затонувший город",
+                etymology: "Исп. Valverde («Зелёная долина») + Lucerna («Светильник, лампада»)",
+                desc: "Вымышленное селение, созданное Унамуно по следам поездки на озеро Санабрия (Самора) и местных легенд о граде Лусерна, покоящемся на дне озера. Символизирует «интраисторию» — глубинную, тысячелетнюю жизнь народа, текущую под шумной поверхностью политических событий, где живые и умершие составляют единую семью."
+              },
+              {
+                name: "Озеро и Гора (Пенья-дель-Буитре)",
+                etymology: "Две вертикали пейзажа: бездна сомнения и твердыня веры",
+                desc: "Скалистая вершина горы, отражающаяся в воде, символизирует устремлённость к небу, твёрдость догмата и зримый облик дона Мануэля в глазах прихожан. Тёмная стоячая вода озера — образ тайного сомнения, забвения, манящего самоубийства и безмолвного ничто, в котором тонет голос священника на словах о воскресении плоти."
+              },
+              {
+                name: "Старый грецкий орех и шесть досок",
+                etymology: "Древо жизни, ставшее колыбелью смерти",
+                desc: "Могучий орех, под сенью которого дон Мануэль резвился ребёнком и беседовал с крестьянами. Когда дерево засыхает, священник сам распиливает его ствол на шесть досок для гробов беднякам — и в гробу из этих самых досок находит последнее упокоение сам."
+              },
+              {
+                name: "Снег над водой и камнем",
+                etymology: "Финальная метафора памяти и забвения",
+                desc: "Снег, который в конце книги белит вершину горы (сохраняя историческую память о делах праведника), но мгновенно тает, падая на зеркало озера (растворяя его личную трагедию в тайне бытия)."
+              }
+            ]
+          }
+        ]
+      },
+      aboutPage: {
+        file: "o-knige.html",
+        title: "О повести и авторе: Мигель де Унамуно и «Трагическое чувство жизни»",
+        subtitle: "Как поездка шестидесятипятилетнего философа к горному озеру в провинции Самора летом 1930 года породила одну из величайших философских повестей XX века.",
+        sections: [
+          {
+            heading: "Автор: Мигель де Унамуно (1864–1936)",
+            paragraphs: [
+              "Мигель де Унамуно-и-Хуго родился 29 сентября 1864 года в Бильбао в баскской католической семье и скончался 31 декабря 1936 года в Саламанке. Философ-экзистенциалист, поэт, романист, драматург и эллинист, он в 1900 году возглавил старейший в Испании Саламанкский университет и стал духовным лидером «Поколения 98 года» — плеяды мыслителей и художников, искавших пути духовного возрождения Испании после крушения империи.",
+              "Непримиримый критик любой тирании и догматизма, Унамуно в 1924 году был смещён с поста ректора и сослан военной диктатурой генерала Примо де Риверы на Канарские острова, а затем добровольно провёл шесть лет в изгнании во Франции. Вернувшись в Испанию в феврале 1930 года как национальный герой, он спустя несколько месяцев написал «Святого Мануэля Доброго, мученика» — книгу, в которой подвёл итог своим сорокалетним религиозно-философским исканиям."
+            ]
+          },
+          {
+            heading: "История создания и озеро Санабрия",
+            paragraphs: [
+              "1 июня 1930 года Унамуно посетил ледниковое озеро Санабрия (Lago de Sanabria) на северо-западе Испании, близ границы с Португалией. На крутом склоне над водой лежали руины средневекового цистерцианского монастыря Сан-Мартин-де-ла-Кастаньеда, а у самой кромки берега ютилась нищая, полувымершая деревушка Риба-де-Лаго. Местные крестьяне рассказали писателю старинную легенду о том, что на дне озера покоится затопленный город Вальверде-де-Лусерна, чьи колокола звонят в ночь на Ивана Купалу.",
+              "Повесть была написана в Саламанке в ноябре 1930 года и впервые напечатана 13 марта 1931 года в мадридской популярной серии «La Novela de Hoy» (выпуск № 461, ставший последним в истории журнала накануне провозглашения Второй республики). В 1933 году издательство «Espasa-Calpe» выпустило книгу «„Святой Мануэль Добрый, мученик“ и ещё три истории», куда вошли также повести «Роман о доне Сандальо, игроке в шахматы», «Бедный богатый человек, или Комическое чувство жизни» и «Одна любовная история»."
+            ]
+          },
+          {
+            heading: "Философский ключ: «Агония» и «Интраистория»",
+            paragraphs: [
+              "В основе повести лежит центральная идея философского трактата Унамуно «О трагическом чувстве жизни у людей и народов» (1913). Согласно Унамуно, человек раздирается непримиримым противоречием: его критический разум (голова) неумолимо доказывает конечность бытия и смертность индивидуального сознания, тогда как его сердце и воля неистребимо жаждут личного бессмертия. Это вечное противоборство разума и веры Унамуно называет греческим словом «агония» (ἀγωνία — борьба, поединок).",
+              "Дон Мануэль Буэно — не лицемер и не холодный атеист, а «агонист»: он не может поверить умом, но всей жизнью хочет верить и потому посвящает себя тому, чтобы оберегать спасительную веру в других. Разграничивая шумную внешнюю «историю» (газеты, партии, смены режимов) и безмолвную «интраисторию» (вековечный труд и молитву простых людей, подобных толще воды под волнами), Унамуно показывает, что подлинная святость рождается из сострадания к человеческой хрупкости."
+            ]
+          },
+          {
+            heading: "Об этом издании",
+            paragraphs: [
+              "Перед вами многостраничное читательское издание-путеводитель по повести Мигеля де Унамуно: десять сюжетных эпизодов, следующих за композицией исповеди Анхелы Карбальино, и послесловие об авторском эпилоге и судьбе книги. В оригинале повесть разделена на двадцать пять небольших нумерованных главок без заглавий; деление на тематические эпизоды с ключевыми сценами, параллельными цитатами на испанском языке и аналитическим комментарием выполнено для углублённого и удобного чтения.",
+              "В оформлении издания предусмотрены три цветовые темы («Светлая бумага», «Сепия» и «Ночь»), плавная регулировка кегля, выбор гарнитуры и ширины набора, система закладок для отдельных глав и абзацев, сквозной поиск и лента прогресса чтения."
+            ]
+          }
+        ]
+      }
+    };
+  </script>
+
+  <script>
+    // =========================================================================
+    // ЧИТАТЕЛЬСКИЙ ДВИЖОК (ЧИСТЫЙ JS: НАВИГАЦИЯ, ТЕМЫ, ЗАКЛАДКИ, ПОИСК)
+    // =========================================================================
+    (function () {
+      const STORAGE_KEYS = {
+        theme: "unamuno_reader_theme",
+        fontSize: "unamuno_reader_fontsize",
+        fontType: "unamuno_reader_fonttype",
+        widthType: "unamuno_reader_widthtype",
+        esGloss: "unamuno_reader_esgloss",
+        visited: "unamuno_reader_visited",
+        bookmarks: "unamuno_reader_bookmarks",
+        lastPage: "unamuno_reader_lastpage"
+      };
+
+      const state = {
+        theme: localStorage.getItem(STORAGE_KEYS.theme) || "paper",
+        fontSize: parseInt(localStorage.getItem(STORAGE_KEYS.fontSize) || "19", 10),
+        fontType: localStorage.getItem(STORAGE_KEYS.fontType) || "serif",
+        widthType: localStorage.getItem(STORAGE_KEYS.widthType) || "normal",
+        esGloss: localStorage.getItem(STORAGE_KEYS.esGloss) || "show",
+        visited: JSON.parse(localStorage.getItem(STORAGE_KEYS.visited) || "[]"),
+        bookmarks: JSON.parse(localStorage.getItem(STORAGE_KEYS.bookmarks) || "[]"),
+        currentFile: "index.html"
+      };
+
+      function detectInitialFile() {
+        if (window.FORCED_PAGE_FILE) return window.FORCED_PAGE_FILE;
+        const params = new URLSearchParams(window.location.search);
+        if (params.get("page")) return params.get("page");
+        const path = window.location.pathname;
+        const lastSegment = path.split("/").pop();
+        if (lastSegment && lastSegment.endsWith(".html")) {
+          return lastSegment;
+        }
+        return "index.html";
+      }
+
+      function applyPreferences() {
+        const root = document.documentElement;
+        root.setAttribute("data-theme", state.theme);
+        root.setAttribute("data-font", state.fontType);
+        root.setAttribute("data-width", state.widthType);
+        root.setAttribute("data-es", state.esGloss);
+        root.style.setProperty("--reader-font-size", state.fontSize + "px");
+
+        document.querySelectorAll(".theme-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-set-theme") === state.theme);
+        });
+        document.querySelectorAll(".font-type-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-set-font") === state.fontType);
+        });
+        document.querySelectorAll(".width-type-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-set-width") === state.widthType);
+        });
+        document.querySelectorAll(".es-type-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-set-es") === state.esGloss);
+        });
+
+        const badge = document.getElementById("bookmarksCountBadge");
+        if (badge) badge.textContent = String(state.bookmarks.length);
+
+        const progCount = document.getElementById("settingsProgressCount");
+        if (progCount) progCount.textContent = `${state.visited.length} из ${window.UNAMUNO_BOOK.episodes.length}`;
+      }
+
+      function markVisited(file) {
+        const isEpisode = window.UNAMUNO_BOOK.episodes.some((ep) => ep.file === file);
+        if (isEpisode) {
+          if (!state.visited.includes(file)) {
+            state.visited.push(file);
+            localStorage.setItem(STORAGE_KEYS.visited, JSON.stringify(state.visited));
+          }
+          localStorage.setItem(STORAGE_KEYS.lastPage, file);
+        }
+      }
+
+      function renderEpisodeStrip() {
+        const strip = document.getElementById("episodeProgressStrip");
+        if (!strip) return;
+        const eps = window.UNAMUNO_BOOK.episodes;
+        strip.innerHTML = eps
+          .map((ep) => {
+            const isCurrent = state.currentFile === ep.file;
+            const isVisited = state.visited.includes(ep.file);
+            const cls = ["ep-dot", isCurrent ? "current" : "", isVisited ? "visited" : ""].filter(Boolean).join(" ");
+            return `<a href="${ep.file}" class="${cls}" title="${ep.num}. ${ep.shortTitle}" aria-label="${ep.title}"></a>`;
+          })
+          .join("");
+      }
+
+      function updateNavHighlight() {
+        document.querySelectorAll("[data-nav]").forEach((link) => {
+          const target = link.getAttribute("data-nav");
+          const isEpisode = window.UNAMUNO_BOOK.episodes.some((e) => e.file === state.currentFile);
+          if (target === state.currentFile || (target === "ispoved.html" && isEpisode)) {
+            link.classList.add("active");
+          } else {
+            link.classList.remove("active");
+          }
+        });
+      }
+
+      function getHeroSvg() {
+        return `
+          <svg viewBox="0 0 420 270" role="img" aria-label="Вальверде-де-Лусерна: гора Пенья-дель-Буитре, сельская колокольня, звёзды и отражение затонувшего храма в озере Санабрия" class="w-full h-auto rounded-xl border" style="border-color: var(--border-color); background: linear-gradient(180deg, var(--lake-deep) 0%, var(--lake-water) 54%, var(--lake-deep) 100%);">
+            <!-- Stars & Full Moon -->
+            <circle cx="82" cy="48" r="21" fill="var(--gold-star)" opacity="0.9" />
+            <circle cx="90" cy="43" r="18" fill="var(--lake-deep)" opacity="0.22" />
+            <circle cx="170" cy="30" r="1.8" fill="#fff8e7" opacity="0.85" />
+            <circle cx="220" cy="44" r="1.4" fill="#fff8e7" opacity="0.7" />
+            <circle cx="268" cy="24" r="2" fill="#fff8e7" opacity="0.9" />
+            <circle cx="355" cy="38" r="1.6" fill="#fff8e7" opacity="0.75" />
+            <circle cx="42" cy="76" r="1.5" fill="#fff8e7" opacity="0.65" />
+
+            <!-- Mountain Peña del Buitre -->
+            <path d="M0 152 L75 98 L138 126 L235 44 L318 112 L368 88 L420 152 Z" fill="#1d2833" opacity="0.88" />
+            <path d="M235 44 L268 112 L208 118 Z" fill="#2c3d4f" opacity="0.65" />
+            <!-- Snow cap -->
+            <path d="M235 44 L254 70 L238 66 L226 74 L216 67 Z" fill="#f5f2eb" opacity="0.85" />
+
+            <!-- Village Church & Cypresses on the Shore -->
+            <path d="M0 152 C90 146 330 146 420 152 L420 160 L0 160 Z" fill="#151d24" />
+            <!-- Church Bell Tower -->
+            <rect x="288" y="102" width="26" height="52" fill="#d9cbb3" opacity="0.92" />
+            <polygon points="284,102 301,82 318,102" fill="#8b3324" />
+            <path d="M297 118 a4 5 0 0 1 8 0 v10 h-8 Z" fill="#1b2631" />
+            <circle cx="301" cy="122" r="2.2" fill="var(--gold-star)" />
+            <rect x="314" y="124" width="38" height="30" fill="#cbbba0" opacity="0.88" />
+            <polygon points="312,124 333,110 355,124" fill="#7a2e18" />
+            <!-- Cross -->
+            <path d="M301 73 v9 M297 77 h8" stroke="var(--gold-star)" stroke-width="1.8" stroke-linecap="round" />
+
+            <!-- Cypresses -->
+            <path d="M268 154 C264 132 268 115 271 108 C274 115 278 132 274 154 Z" fill="#13221f" />
+            <path d="M364 154 C361 136 364 122 367 116 C370 122 373 136 370 154 Z" fill="#13221f" />
+
+            <!-- Lake Surface & Ripples -->
+            <rect x="0" y="156" width="420" height="114" fill="#122230" opacity="0.78" />
+            <line x1="20" y1="165" x2="145" y2="165" stroke="#fff8e7" stroke-width="0.8" opacity="0.3" />
+            <line x1="250" y1="170" x2="390" y2="170" stroke="#fff8e7" stroke-width="0.8" opacity="0.28" />
+
+            <!-- Moon Reflection on Water -->
+            <ellipse cx="82" cy="182" rx="18" ry="3.2" fill="var(--gold-star)" opacity="0.55" />
+            <ellipse cx="82" cy="194" rx="13" ry="2.4" fill="var(--gold-star)" opacity="0.4" />
+            <ellipse cx="82" cy="205" rx="8" ry="1.8" fill="var(--gold-star)" opacity="0.28" />
+
+            <!-- Submerged Bell Tower of Ancient Valverde de Lucerna at the Bottom of the Lake -->
+            <g opacity="0.32">
+              <path d="M235 256 L195 190 L275 190 Z" fill="#2c4459" />
+              <rect x="288" y="162" width="26" height="50" fill="#d9cbb3" />
+              <polygon points="284,212 301,232 318,212" fill="#8b3324" />
+              <path d="M297 192 a4 5 0 0 0 8 0 v-10 h-8 Z" fill="#0e1821" />
+              <circle cx="301" cy="190" r="2.5" fill="var(--gold-star)" />
+              <!-- Sound waves of submerged bell -->
+              <circle cx="301" cy="212" r="18" fill="none" stroke="var(--gold-star)" stroke-width="1" stroke-dasharray="3 3" />
+              <circle cx="301" cy="212" r="30" fill="none" stroke="var(--gold-star)" stroke-width="0.8" stroke-dasharray="2 4" />
+            </g>
+          </svg>
+        `;
+      }
+
+      function renderIndexPage() {
+        const book = window.UNAMUNO_BOOK;
+        const novEpisodes = book.episodes.filter((e) => e.group === "nov");
+        const finEpisodes = book.episodes.filter((e) => e.group === "fin");
+        const lastFile = localStorage.getItem(STORAGE_KEYS.lastPage);
+        const lastEp = book.episodes.find((e) => e.file === lastFile);
+
+        const continueBanner = lastEp
+          ? `
+            <div class="mb-8 p-4 rounded-xl border flex flex-wrap items-center justify-between gap-3" style="background: var(--bg-card); border-color: var(--accent-border);">
+              <div>
+                <div class="text-xs uppercase tracking-wider font-semibold" style="color: var(--accent); font-family: system-ui, sans-serif;">Продолжить чтение · Прочитано ${state.visited.length} из 11 глав</div>
+                <div class="font-bold text-base mt-0.5">${lastEp.title}</div>
+              </div>
+              <a href="${lastEp.file}" class="px-4 py-2 rounded-lg text-sm font-semibold text-white no-underline" style="background: var(--accent); font-family: system-ui, sans-serif;">Перейти к главе →</a>
+            </div>
+          `
+          : "";
+
+        return `
+          <section class="grid grid-cols-1 md:grid-cols-12 gap-7 items-center mb-10 pb-8 border-b" style="border-color: var(--border-color);">
+            <div class="md:col-span-7 space-y-3.5">
+              <p class="text-xs uppercase tracking-widest font-semibold m-0" style="color: var(--accent); font-family: system-ui, sans-serif;">${book.meta.author} · ${book.meta.originalTitle} (${book.meta.year})</p>
+              <h1 class="text-3xl md:text-4xl font-bold leading-tight m-0">${book.meta.title}</h1>
+              <p class="text-base leading-relaxed m-0" style="color: var(--text-muted);">${book.meta.subtitle}</p>
+              <blockquote class="epigraph my-4">
+                <p class="m-0 text-sm md:text-base">«Если бы только в этой жизни мы надеялись на Христа, то мы были бы несчастнее всех человеков…»</p>
+                <footer class="text-xs mt-1.5 not-italic" style="color: var(--text-muted);">— 1-е послание апостола Павла к Коринфянам, 15:19 (эпиграф Мигеля де Унамуно)</footer>
+              </blockquote>
+              <div class="flex flex-wrap gap-2.5 pt-1" style="font-family: system-ui, sans-serif;">
+                <a href="ispoved.html" class="px-4 py-2.5 rounded-lg text-sm font-semibold text-white no-underline transition hover:opacity-95" style="background: var(--accent);">Начать чтение с 1-го эпизода</a>
+                <a href="personazhi.html" class="px-4 py-2.5 rounded-lg text-sm font-medium border no-underline transition" style="background: var(--bg-card); color: var(--text-main); border-color: var(--border-color);">Словарь героев и символов</a>
+                <a href="o-knige.html" class="px-4 py-2.5 rounded-lg text-sm font-medium border no-underline transition" style="background: var(--bg-card); color: var(--text-main); border-color: var(--border-color);">О повести и авторе</a>
+              </div>
+            </div>
+            <div class="md:col-span-5">
+              ${getHeroSvg()}
+              <p class="text-xs text-center mt-2 m-0 italic" style="color: var(--text-faint);">Вальверде-де-Лусерна между горой Пенья-дель-Буитре и подводной звонницей озера</p>
+            </div>
+          </section>
+
+          ${continueBanner}
+
+          <section id="toc" class="space-y-8">
+            <section data-group="nov">
+              <div class="flex items-baseline justify-between mb-4">
+                <h2 class="text-xl font-bold m-0">Повесть — десять эпизодов исповеди Анхелы Карбальино</h2>
+                <span class="text-xs" style="color: var(--text-muted); font-family: system-ui, sans-serif;">10 глав</span>
+              </div>
+              <ol class="toc-list">
+                ${novEpisodes
+                  .map((ep) => {
+                    const isRead = state.visited.includes(ep.file);
+                    return `
+                      <li class="toc-item">
+                        <a href="${ep.file}">
+                          <span class="toc-title">${ep.title} ${isRead ? '<span title="Прочитано" style="color:var(--accent);">✓</span>' : ""}</span>
+                          <span class="toc-desc">${ep.summary}</span>
+                          <span class="toc-badge">${ep.badge} · ${ep.readTime}</span>
+                        </a>
+                      </li>
+                    `;
+                  })
+                  .join("")}
+              </ol>
+            </section>
+
+            <section data-group="fin">
+              <h2 class="text-xl font-bold mb-4">Послесловие и авторский эпилог</h2>
+              <ol class="toc-list">
+                ${finEpisodes
+                  .map((ep) => {
+                    const isRead = state.visited.includes(ep.file);
+                    return `
+                      <li class="toc-item">
+                        <a href="${ep.file}">
+                          <span class="toc-title">${ep.title} ${isRead ? '<span title="Прочитано" style="color:var(--accent);">✓</span>' : ""}</span>
+                          <span class="toc-desc">${ep.summary}</span>
+                          <span class="toc-badge">${ep.badge} · ${ep.readTime}</span>
+                        </a>
+                      </li>
+                    `;
+                  })
+                  .join("")}
+              </ol>
+            </section>
+
+            <section data-group="ref">
+              <h2 class="text-xl font-bold mb-4">Справочный аппарат издания</h2>
+              <ol class="toc-list">
+                <li class="toc-item">
+                  <a href="personazhi.html">
+                    <span class="toc-title">Герои, места и символы Вальверде-де-Лусерна</span>
+                    <span class="toc-desc">Библейская ономастика (Мануэль — Эммануил, Ласаро — Лазарь, Анхела — Вестница, Бласильо-дурачок), география озера и горы, старый орех и снег над водой.</span>
+                    <span class="toc-badge">словарь издания</span>
+                  </a>
+                </li>
+                <li class="toc-item">
+                  <a href="o-knige.html">
+                    <span class="toc-title">О повести и авторе: Мигель де Унамуно и «Трагическое чувство жизни»</span>
+                    <span class="toc-desc">Судьба ректора Саламанкского университета, поездка на озеро Санабрия 1 июня 1930 года, публикация 1931 года и философские понятия «агонии» и «интраистории».</span>
+                    <span class="toc-badge">о повести</span>
+                  </a>
+                </li>
+              </ol>
+            </section>
+
+            <p class="text-sm pt-2" style="color: var(--text-muted);">
+              Деление на десять эпизодов и послесловие — редакционное: в оригинале 1931 года повесть состоит из двадцати пяти небольших главок без заглавий. Каждая страница содержит подробное литературное изложение эпизода, ключевую сцену с испанским подстрочником, философский комментарий и перечень действующих лиц.
+            </p>
+          </section>
+        `;
+      }
+
+      function renderEpisodePage(ep) {
+        const eps = window.UNAMUNO_BOOK.episodes;
+        const idx = eps.findIndex((item) => item.file === ep.file);
+        const prevEp = idx > 0 ? eps[idx - 1] : null;
+        const nextEp = idx < eps.length - 1 ? eps[idx + 1] : null;
+        const pageBookmarked = state.bookmarks.some((b) => b.id === ep.file);
+
+        return `
+          <article>
+            <!-- Top Episode Meta Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-6 border-b text-xs" style="border-color: var(--border-color); color: var(--text-muted); font-family: system-ui, sans-serif;">
+              <div class="flex items-center gap-2">
+                <a href="index.html" class="hover:underline" style="color: var(--accent);">← Оглавление</a>
+                <span>·</span>
+                <span>Страница ${ep.num} из ${eps.length}</span>
+                <span>·</span>
+                <span>${ep.chaptersOrig}</span>
+                <span>·</span>
+                <span>Время чтения: ${ep.readTime}</span>
+              </div>
+              <button type="button" id="togglePageBookmarkBtn" data-bm-file="${ep.file}" data-bm-title="${ep.title}" class="ctrl-btn ${pageBookmarked ? "active" : ""}">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="${pageBookmarked ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+                <span>${pageBookmarked ? "В закладках" : "В закладки"}</span>
+              </button>
+            </div>
+
+            <!-- Episode Heading -->
+            <header class="mb-7">
+              <h1 class="text-2xl md:text-3xl font-bold leading-snug mb-3">${ep.title}</h1>
+              <p class="text-base m-0" style="color: var(--text-muted);">${ep.summary}</p>
+              <blockquote class="epigraph">
+                <div>${ep.epigraph.ru}</div>
+                <span class="spanish-gloss">${ep.epigraph.es}</span>
+              </blockquote>
+            </header>
+
+            <!-- Main Literary Narrative -->
+            <div class="book-prose">
+              ${ep.paragraphs
+                .map((para, pIdx) => {
+                  const bmId = `${ep.file}#p${pIdx + 1}`;
+                  const isSaved = state.bookmarks.some((b) => b.id === bmId);
+                  return `
+                    <div class="para-wrapper" id="p${pIdx + 1}">
+                      <button
+                        type="button"
+                        class="para-bookmark-btn ${isSaved ? "saved" : ""}"
+                        data-para-bm="${bmId}"
+                        data-para-file="${ep.file}"
+                        data-para-title="${ep.shortTitle} · абз. ${pIdx + 1}"
+                        data-para-text="${para.slice(0, 140).replace(/"/g, "&quot;")}…"
+                        title="Сохранить абзац в закладки"
+                        aria-label="Сохранить абзац в закладки"
+                      >
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="${isSaved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+                      </button>
+                      <p class="${pIdx === 0 ? "lead-para" : ""}">${para}</p>
+                    </div>
+                  `;
+                })
+                .join("")}
+            </div>
+
+            <!-- Key Dramatic Scene Callout -->
+            <aside class="scene-box">
+              <div class="text-xs uppercase tracking-wider font-bold mb-2" style="color: var(--accent); font-family: system-ui, sans-serif;">${ep.scene.title}</div>
+              <blockquote class="m-0 italic text-base leading-relaxed whitespace-pre-line">${ep.scene.quote}</blockquote>
+              <span class="spanish-gloss">Оригинал: ${ep.scene.es}</span>
+              <p class="text-sm mt-3 mb-0 pt-2.5 border-t" style="color: var(--text-muted); border-color: var(--border-color);">${ep.scene.note}</p>
+            </aside>
+
+            <!-- Philosophical & Literary Commentary -->
+            <section class="p-5 rounded-xl border my-6" style="background: var(--bg-elevated); border-color: var(--border-color);">
+              <h2 class="text-sm uppercase tracking-wider font-bold mt-0 mb-2" style="color: var(--accent); font-family: system-ui, sans-serif;">Философский и символический комментарий</h2>
+              <p class="m-0 text-sm md:text-base leading-relaxed" style="color: var(--text-main);">${ep.commentary}</p>
+            </section>
+
+            <!-- Characters & Symbols in this Episode -->
+            <section class="my-6" style="font-family: system-ui, sans-serif;">
+              <div class="text-xs uppercase tracking-wider font-semibold mb-2.5" style="color: var(--text-muted);">Действующие лица и образы эпизода:</div>
+              <div class="flex flex-wrap gap-2">
+                ${ep.characters
+                  .map(
+                    (ch) => `
+                  <a href="personazhi.html" class="px-3 py-1.5 rounded-full text-xs font-medium border no-underline transition hover:opacity-85" style="background: var(--bg-card); color: var(--text-main); border-color: var(--border-color);">
+                    ${ch} →
+                  </a>
+                `
+                  )
+                  .join("")}
+              </div>
+            </section>
+
+            <!-- Prev / Next Pager -->
+            <nav class="pager-grid" aria-label="Переход между главами" style="font-family: system-ui, sans-serif;">
+              ${
+                prevEp
+                  ? `<a href="${prevEp.file}" class="pager-card">
+                      <span class="text-xs uppercase tracking-wider mb-1" style="color: var(--text-muted);">← Предыдущая страница</span>
+                      <span class="font-bold text-sm" style="color: var(--accent);">${prevEp.title}</span>
+                    </a>`
+                  : `<a href="index.html" class="pager-card">
+                      <span class="text-xs uppercase tracking-wider mb-1" style="color: var(--text-muted);">← На главную</span>
+                      <span class="font-bold text-sm" style="color: var(--accent);">Оглавление издания</span>
+                    </a>`
+              }
+              ${
+                nextEp
+                  ? `<a href="${nextEp.file}" class="pager-card text-right">
+                      <span class="text-xs uppercase tracking-wider mb-1" style="color: var(--text-muted);">Следующая страница →</span>
+                      <span class="font-bold text-sm" style="color: var(--accent);">${nextEp.title}</span>
+                    </a>`
+                  : `<a href="personazhi.html" class="pager-card text-right">
+                      <span class="text-xs uppercase tracking-wider mb-1" style="color: var(--text-muted);">Справочный раздел →</span>
+                      <span class="font-bold text-sm" style="color: var(--accent);">Герои, места и символы</span>
+                    </a>`
+              }
+            </nav>
+          </article>
+        `;
+      }
+
+      function renderCharactersPage() {
+        const cp = window.UNAMUNO_BOOK.charactersPage;
+        return `
+          <article>
+            <div class="pb-4 mb-6 border-b text-xs" style="border-color: var(--border-color); color: var(--text-muted); font-family: system-ui, sans-serif;">
+              <a href="index.html" class="hover:underline" style="color: var(--accent);">← Оглавление</a>
+              <span> · Справочник героев, мест и символов</span>
+            </div>
+            <h1 class="text-2xl md:text-3xl font-bold mb-3">${cp.title}</h1>
+            <p class="text-base mb-8" style="color: var(--text-muted);">${cp.subtitle}</p>
+
+            <div class="space-y-9">
+              ${cp.sections
+                .map(
+                  (sec) => `
+                <section>
+                  <h2 class="text-xl font-bold mb-4 pb-2 border-b" style="border-color: var(--border-color);">${sec.heading}</h2>
+                  <ul class="list-none p-0 m-0 grid grid-cols-1 gap-4">
+                    ${sec.items
+                      .map(
+                        (item) => `
+                      <li class="p-5 rounded-xl border" style="background: var(--bg-card); border-color: var(--border-color);">
+                        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+                          <h3 class="text-lg font-bold m-0" style="color: var(--accent);">${item.name}</h3>
+                          <span class="text-xs italic" style="color: var(--text-muted);">${item.etymology}</span>
+                        </div>
+                        <p class="m-0 text-sm md:text-base leading-relaxed">${item.desc}</p>
+                      </li>
+                    `
+                      )
+                      .join("")}
+                  </ul>
+                </section>
+              `
+                )
+                .join("")}
+            </div>
+
+            <nav class="pager-grid" style="font-family: system-ui, sans-serif;">
+              <a href="epilog.html" class="pager-card">
+                <span class="text-xs uppercase tracking-wider mb-1" style="color: var(--text-muted);">← К послесловию</span>
+                <span class="font-bold text-sm" style="color: var(--accent);">Послесловие. Записка Мигеля де Унамуно</span>
+              </a>
+              <a href="o-knige.html" class="pager-card text-right">
+                <span class="text-xs uppercase tracking-wider mb-1" style="color: var(--text-muted);">Далее →</span>
+                <span class="font-bold text-sm" style="color: var(--accent);">О повести и авторе</span>
+              </a>
+            </nav>
+          </article>
+        `;
+      }
+
+      function renderAboutPage() {
+        const ap = window.UNAMUNO_BOOK.aboutPage;
+        return `
+          <article>
+            <div class="pb-4 mb-6 border-b text-xs" style="border-color: var(--border-color); color: var(--text-muted); font-family: system-ui, sans-serif;">
+              <a href="index.html" class="hover:underline" style="color: var(--accent);">← Оглавление</a>
+              <span> · Историко-литературная справка</span>
+            </div>
+            <h1 class="text-2xl md:text-3xl font-bold mb-3">${ap.title}</h1>
+            <p class="text-base mb-8" style="color: var(--text-muted);">${ap.subtitle}</p>
+
+            <div class="space-y-7 book-prose">
+              ${ap.sections
+                .map(
+                  (sec) => `
+                <section>
+                  <h2 class="text-xl font-bold mb-3" style="color: var(--accent);">${sec.heading}</h2>
+                  ${sec.paragraphs.map((p) => `<p>${p}</p>`).join("")}
+                </section>
+              `
+                )
+                .join("")}
+            </div>
+
+            <nav class="pager-grid" style="font-family: system-ui, sans-serif;">
+              <a href="personazhi.html" class="pager-card">
+                <span class="text-xs uppercase tracking-wider mb-1" style="color: var(--text-muted);">← Справочник</span>
+                <span class="font-bold text-sm" style="color: var(--accent);">Герои, места и символы</span>
+              </a>
+              <a href="ispoved.html" class="pager-card text-right">
+                <span class="text-xs uppercase tracking-wider mb-1" style="color: var(--text-muted);">Перейти к тексту →</span>
+                <span class="font-bold text-sm" style="color: var(--accent);">Эпизод 1. Исповедь Анхелы и образ пастыря</span>
+              </a>
+            </nav>
+          </article>
+        `;
+      }
+
+      function renderPage(file, pushHistory = false) {
+        state.currentFile = file;
+        markVisited(file);
+
+        const root = document.getElementById("pageRoot");
+        if (!root) return;
+
+        const book = window.UNAMUNO_BOOK;
+        const ep = book.episodes.find((item) => item.file === file);
+
+        if (ep) {
+          root.innerHTML = renderEpisodePage(ep);
+          document.title = `${ep.shortTitle} — ${book.meta.title} — ${book.meta.author}`;
+        } else if (file === "personazhi.html") {
+          root.innerHTML = renderCharactersPage();
+          document.title = `Герои и символы — ${book.meta.title} — ${book.meta.author}`;
+        } else if (file === "o-knige.html") {
+          root.innerHTML = renderAboutPage();
+          document.title = `О повести — ${book.meta.title} — ${book.meta.author}`;
+        } else {
+          state.currentFile = "index.html";
+          root.innerHTML = renderIndexPage();
+          document.title = `${book.meta.title} — ${book.meta.author} — читательское издание`;
+        }
+
+        if (pushHistory) {
+          try {
+            window.history.pushState({ file: state.currentFile }, "", state.currentFile);
+          } catch (err) {
+            // Fallback if pushState is restricted on file:// protocol
+          }
+        }
+
+        renderEpisodeStrip();
+        updateNavHighlight();
+        applyPreferences();
+        bindPageBookmarkEvents();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function toggleBookmark(bmObj) {
+        const idx = state.bookmarks.findIndex((b) => b.id === bmObj.id);
+        if (idx >= 0) {
+          state.bookmarks.splice(idx, 1);
+        } else {
+          state.bookmarks.unshift(bmObj);
+        }
+        localStorage.setItem(STORAGE_KEYS.bookmarks, JSON.stringify(state.bookmarks));
+        applyPreferences();
+      }
+
+      function bindPageBookmarkEvents() {
+        const pageBtn = document.getElementById("togglePageBookmarkBtn");
+        if (pageBtn) {
+          pageBtn.addEventListener("click", () => {
+            const file = pageBtn.getAttribute("data-bm-file");
+            const title = pageBtn.getAttribute("data-bm-title");
+            toggleBookmark({
+              id: file,
+              file: file,
+              title: title,
+              snippet: "Закладка на главу целиком"
+            });
+            renderPage(state.currentFile, false);
+          });
+        }
+
+        document.querySelectorAll("[data-para-bm]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const id = btn.getAttribute("data-para-bm");
+            const file = btn.getAttribute("data-para-file");
+            const title = btn.getAttribute("data-para-title");
+            const snippet = btn.getAttribute("data-para-text");
+            toggleBookmark({ id, file, title, snippet });
+            const isSaved = state.bookmarks.some((b) => b.id === id);
+            btn.classList.toggle("saved", isSaved);
+            const svg = btn.querySelector("svg");
+            if (svg) svg.setAttribute("fill", isSaved ? "currentColor" : "none");
+          });
+        });
+      }
+
+      function renderBookmarksModalList() {
+        const container = document.getElementById("bookmarksList");
+        if (!container) return;
+        if (state.bookmarks.length === 0) {
+          container.innerHTML = `<p class="m-0 py-4 text-center" style="color: var(--text-muted);">У вас пока нет сохранённых закладок. Нажмите «В закладки» вверху любой главы или значок закладки слева от любого абзаца.</p>`;
+          return;
+        }
+        container.innerHTML = state.bookmarks
+          .map(
+            (bm) => `
+          <div class="p-3 rounded-lg border flex items-start justify-between gap-3" style="background: var(--bg-card); border-color: var(--border-color);">
+            <div>
+              <a href="${bm.file}" data-jump-bm="${bm.file}" class="font-bold text-sm hover:underline" style="color: var(--accent);">${bm.title}</a>
+              <p class="m-0 mt-1 text-xs leading-relaxed" style="color: var(--text-muted);">${bm.snippet}</p>
+            </div>
+            <button type="button" data-remove-bm="${bm.id}" class="ctrl-btn text-xs" title="Удалить закладку">✕</button>
+          </div>
+        `
+          )
+          .join("");
+
+        container.querySelectorAll("[data-remove-bm]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const id = btn.getAttribute("data-remove-bm");
+            state.bookmarks = state.bookmarks.filter((b) => b.id !== id);
+            localStorage.setItem(STORAGE_KEYS.bookmarks, JSON.stringify(state.bookmarks));
+            applyPreferences();
+            renderBookmarksModalList();
+          });
+        });
+
+        container.querySelectorAll("[data-jump-bm]").forEach((link) => {
+          link.addEventListener("click", (e) => {
+            e.preventDefault();
+            const target = link.getAttribute("data-jump-bm");
+            document.getElementById("bookmarksModal")?.classList.remove("open");
+            renderPage(target, true);
+          });
+        });
+      }
+
+      function runSearch(query) {
+        const resultsEl = document.getElementById("searchResults");
+        if (!resultsEl) return;
+        const q = query.trim().toLowerCase();
+        if (q.length < 2) {
+          resultsEl.innerHTML = `<p class="m-0 py-3 text-center" style="color: var(--text-muted);">Введите минимум 2 буквы для поиска по всем 11 главам и справочнику.</p>`;
+          return;
+        }
+
+        const hits = [];
+        window.UNAMUNO_BOOK.episodes.forEach((ep) => {
+          ep.paragraphs.forEach((p, idx) => {
+            if (p.toLowerCase().includes(q) || ep.title.toLowerCase().includes(q)) {
+              hits.push({
+                file: ep.file,
+                title: `${ep.title} (абз. ${idx + 1})`,
+                text: p
+              });
+            }
+          });
+        });
+
+        window.UNAMUNO_BOOK.charactersPage.sections.forEach((sec) => {
+          sec.items.forEach((item) => {
+            if (item.name.toLowerCase().includes(q) || item.desc.toLowerCase().includes(q)) {
+              hits.push({
+                file: "personazhi.html",
+                title: `Герои и символы: ${item.name}`,
+                text: item.desc
+              });
+            }
+          });
+        });
+
+        if (hits.length === 0) {
+          resultsEl.innerHTML = `<p class="m-0 py-3 text-center" style="color: var(--text-muted);">По запросу «${query}» ничего не найдено.</p>`;
+          return;
+        }
+
+        resultsEl.innerHTML = hits
+          .slice(0, 18)
+          .map(
+            (h) => `
+          <a href="${h.file}" data-search-jump="${h.file}" class="block p-3 rounded-lg border no-underline transition hover:opacity-90" style="background: var(--bg-card); border-color: var(--border-color); color: var(--text-main);">
+            <div class="font-bold text-xs mb-1" style="color: var(--accent);">${h.title}</div>
+            <div class="text-xs leading-relaxed line-clamp-2" style="color: var(--text-muted);">${h.text}</div>
+          </a>
+        `
+          )
+          .join("");
+
+        resultsEl.querySelectorAll("[data-search-jump]").forEach((link) => {
+          link.addEventListener("click", (e) => {
+            e.preventDefault();
+            const target = link.getAttribute("data-search-jump");
+            document.getElementById("searchModal")?.classList.remove("open");
+            renderPage(target, true);
+          });
+        });
+      }
+
+      function initEvents() {
+        // Intercept internal .html links for smooth SPA + multi-file compatibility
+        document.addEventListener("click", (e) => {
+          const link = e.target.closest("a");
+          if (!link) return;
+          const href = link.getAttribute("href");
+          if (!href || href.startsWith("http") || href.startsWith("#") || href.startsWith("mailto:")) return;
+          if (href.endsWith(".html")) {
+            e.preventDefault();
+            renderPage(href, true);
+          }
+        });
+
+        window.addEventListener("popstate", (e) => {
+          const file = (e.state && e.state.file) || detectInitialFile();
+          renderPage(file, false);
+        });
+
+        // Theme buttons
+        document.querySelectorAll("[data-set-theme]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.theme = btn.getAttribute("data-set-theme");
+            localStorage.setItem(STORAGE_KEYS.theme, state.theme);
+            applyPreferences();
+          });
+        });
+
+        // Font size buttons
+        document.getElementById("fontDecBtn")?.addEventListener("click", () => {
+          state.fontSize = Math.max(15, state.fontSize - 1);
+          localStorage.setItem(STORAGE_KEYS.fontSize, String(state.fontSize));
+          applyPreferences();
+        });
+        document.getElementById("fontIncBtn")?.addEventListener("click", () => {
+          state.fontSize = Math.min(25, state.fontSize + 1);
+          localStorage.setItem(STORAGE_KEYS.fontSize, String(state.fontSize));
+          applyPreferences();
+        });
+
+        // Settings buttons
+        document.querySelectorAll("[data-set-font]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.fontType = btn.getAttribute("data-set-font");
+            localStorage.setItem(STORAGE_KEYS.fontType, state.fontType);
+            applyPreferences();
+          });
+        });
+        document.querySelectorAll("[data-set-width]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.widthType = btn.getAttribute("data-set-width");
+            localStorage.setItem(STORAGE_KEYS.widthType, state.widthType);
+            applyPreferences();
+          });
+        });
+        document.querySelectorAll("[data-set-es]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.esGloss = btn.getAttribute("data-set-es");
+            localStorage.setItem(STORAGE_KEYS.esGloss, state.esGloss);
+            applyPreferences();
+          });
+        });
+
+        document.getElementById("resetProgressBtn")?.addEventListener("click", () => {
+          state.visited = [];
+          localStorage.removeItem(STORAGE_KEYS.visited);
+          localStorage.removeItem(STORAGE_KEYS.lastPage);
+          renderEpisodeStrip();
+          applyPreferences();
+          renderPage(state.currentFile, false);
+        });
+
+        // Modals
+        document.getElementById("openSearchBtn")?.addEventListener("click", () => {
+          document.getElementById("searchModal")?.classList.add("open");
+          setTimeout(() => document.getElementById("searchInput")?.focus(), 50);
+        });
+        document.getElementById("openBookmarksBtn")?.addEventListener("click", () => {
+          renderBookmarksModalList();
+          document.getElementById("bookmarksModal")?.classList.add("open");
+        });
+        document.getElementById("openSettingsBtn")?.addEventListener("click", () => {
+          document.getElementById("settingsModal")?.classList.add("open");
+        });
+
+        document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const id = btn.getAttribute("data-close-modal");
+            document.getElementById(id)?.classList.remove("open");
+          });
+        });
+
+        document.querySelectorAll(".modal-backdrop").forEach((backdrop) => {
+          backdrop.addEventListener("click", (e) => {
+            if (e.target === backdrop) backdrop.classList.remove("open");
+          });
+        });
+
+        document.getElementById("searchInput")?.addEventListener("input", (e) => {
+          runSearch(e.target.value);
+        });
+
+        // Scroll progress bar
+        window.addEventListener("scroll", () => {
+          const bar = document.getElementById("scrollProgressBar");
+          if (!bar) return;
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+          bar.style.width = pct + "%";
+        });
+
+        // Keyboard navigation (← / → / /)
+        window.addEventListener("keydown", (e) => {
+          if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") {
+            if (e.key === "Escape") {
+              document.querySelectorAll(".modal-backdrop.open").forEach((m) => m.classList.remove("open"));
+            }
+            return;
+          }
+          if (e.key === "/") {
+            e.preventDefault();
+            document.getElementById("searchModal")?.classList.add("open");
+            setTimeout(() => document.getElementById("searchInput")?.focus(), 50);
+          } else if (e.key === "Escape") {
+            document.querySelectorAll(".modal-backdrop.open").forEach((m) => m.classList.remove("open"));
+          } else if (e.key === "ArrowRight") {
+            const eps = window.UNAMUNO_BOOK.episodes;
+            const idx = eps.findIndex((item) => item.file === state.currentFile);
+            if (idx >= 0 && idx < eps.length - 1) {
+              renderPage(eps[idx + 1].file, true);
+            } else if (state.currentFile === "index.html") {
+              renderPage("ispoved.html", true);
+            }
+          } else if (e.key === "ArrowLeft") {
+            const eps = window.UNAMUNO_BOOK.episodes;
+            const idx = eps.findIndex((item) => item.file === state.currentFile);
+            if (idx > 0) {
+              renderPage(eps[idx - 1].file, true);
+            } else if (idx === 0) {
+              renderPage("index.html", true);
+            }
+          }
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        applyPreferences();
+        initEvents();
+        runSearch("");
+        const initialFile = detectInitialFile();
+        renderPage(initialFile, false);
+      });
+    })();
+  </script>
+</body>
+</html>

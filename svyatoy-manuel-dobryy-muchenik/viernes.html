@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-font="serif" data-width="normal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Эпизод 3. Хор «Верую», Страстная пятница и Бласильо — Святой Мануэль Добрый, мученик — Мигель де Унамуно</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="reader.css" />
+</head>
+<body>
+  <div class="scroll-progress-track" aria-hidden="true"><div id="scrollProgressBar" class="scroll-progress-bar"></div></div>
+  <header class="site-header">
+    <div class="reader-container py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <a href="index.html" class="flex items-center gap-2" style="text-decoration:none; color:inherit;">
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold" style="background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border);">М·У</span>
+          <div>
+            <div class="text-xs tracking-wide uppercase" style="color: var(--text-muted); font-family: system-ui, sans-serif;">Мигель де Унамуно</div>
+            <div class="text-sm font-bold leading-tight">Святой Мануэль Добрый, мученик</div>
+          </div>
+        </a>
+        <nav class="flex items-center gap-1" style="font-family: system-ui, sans-serif;">
+          <a href="index.html" class="nav-link" data-nav="index.html">Оглавление</a>
+          <a href="ispoved.html" class="nav-link active" data-nav="ispoved.html">Начало чтения</a>
+          <a href="personazhi.html" class="nav-link" data-nav="personazhi.html">Герои и символы</a>
+          <a href="o-knige.html" class="nav-link" data-nav="o-knige.html">О повести</a>
+        </nav>
+        <div class="flex items-center gap-1.5" style="font-family: system-ui, sans-serif;">
+          <button type="button" id="fontDecBtn" class="ctrl-btn">А−</button>
+          <button type="button" id="fontIncBtn" class="ctrl-btn">А+</button>
+          <button type="button" class="ctrl-btn theme-btn" data-set-theme="paper">Светлая</button>
+          <button type="button" class="ctrl-btn theme-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn theme-btn" data-set-theme="night">Ночь</button>
+        </div>
+      </div>
+      <div id="episodeProgressStrip" class="episode-strip"></div>
+    </div>
+  </header>
+
+  <main id="pageRoot" class="reader-container py-8 md:py-12">
+    <article>
+      <h1>Эпизод 3. Хор «Верую», Страстная пятница и Бласильо</h1>
+      <p>Во время воскресной мессы вся деревня собиралась под сводами церкви и единым дыханием произносила «Символ веры». Но всякий раз, когда община доходила до слов «Верую в воскресение плоти и жизнь вечную», голос дона Мануэля внезапно обрывался и тонул в народном хоре, словно в глубине озера.</p>
+      <p>На богослужении Страстной пятницы дон Мануэль возглашал: «Боже Мой, Боже Мой! для чего Ты Меня оставил?», а следом по улочкам деревни бродил юродивый Бласильо-дурачок и с тем же рыданием в голосе повторял этот крик.</p>
+      <p>Навигация: <a href="ozero.html">← Эпизод 2</a> · <a href="kolegio.html">Эпизод 4. Возвращение из монастырского пансиона →</a></p>
+    </article>
+  </main>
+
+  <script>window.FORCED_PAGE_FILE = "viernes.html";</script>
+  <script src="reader.js"></script>
+</body>
+</html>
