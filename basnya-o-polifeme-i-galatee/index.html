@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru" data-theme="pergamino">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Полифем и Галатея — Луис де Гонгора · многостраничное HTML-издание басни</title>
+<meta name="description" content="Издание-путеводитель по «Басне о Полифеме и Галатее» Луиса де Гонгоры: десять частей чтения с подробным пересказом, полный испанский оригинал, герои и места, разбор культеранизма, послесловие о судьбе текста. Чистый HTML, CSS и JS." />
+<meta name="theme-color" content="#17130e" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='20' fill='%2317130e'/%3E%3Cpath d='M10 24c4.6-5.8 9.6-8.6 14-8.6s9.4 2.8 14 8.6c-4.6 5.8-9.6 8.6-14 8.6S14.6 29.8 10 24Z' fill='none' stroke='%23d9a94f' stroke-width='2.6'/%3E%3Ccircle cx='24' cy='24' r='4.8' fill='%23d9a94f'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=PT+Mono&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+<script>try{var t=localStorage.getItem('poli-theme');if(t)document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('poli-fs');if(f)document.documentElement.style.setProperty('--fs',f+'rem');}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+
+<header class="masthead">
+  <div class="masthead__inner">
+    <a class="brand" href="index.html" aria-label="Полифем и Галатея — оглавление">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="24" cy="24" r="19.5" opacity=".5"/>
+          <path d="M9.5 24c4.8-6 10-9 14.5-9s9.7 3 14.5 9c-4.8 6-10 9-14.5 9s-9.7-3-14.5-9Z"/>
+          <circle cx="24" cy="24" r="4.6" fill="currentColor" stroke="none"/>
+          <path d="M24 3v5M13 6.5l2.4 4M35 6.5l-2.4 4" opacity=".75"/>
+        </svg>
+      </span>
+      <span class="brand__text">
+        <span class="brand__name">Полифем и Галатея</span>
+        <span class="brand__sub">Góngora · Fábula · ок. 1612</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Разделы издания">
+      <a href="index.html" aria-current="page">Оглавление</a>
+      <a href="text.html">Текст</a>
+      <a href="analiz.html">Разбор</a>
+      <a href="personazhi.html">Герои</a>
+      <a href="gongora.html">Гонгора</a>
+      <a href="o-knige.html">Об издании</a>
+    </nav>
+    <div class="fs-group" role="group" aria-label="Размер шрифта">
+      <button class="icon-btn" data-action="fs-down" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">A−</button>
+      <button class="icon-btn" data-action="fs-up" title="Увеличить шрифт" aria-label="Увеличить шрифт">A+</button>
+    </div>
+    <button class="icon-btn" data-action="theme" title="Переключить тему (Пергамент / Чернила / Сине море)" aria-label="Переключить тему">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9c0-1-.8-1.5-1.8-1.2a2.6 2.6 0 0 1-2 3.4 2.6 2.6 0 0 1-3.4-2 2.6 2.6 0 0 1 2-3.4A2.6 2.6 0 0 0 14 6.8 2.6 2.6 0 0 0 12 3Z"/></svg>
+    </button>
+    <button class="icon-btn nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mobile-panel">
+    <a href="index.html">Оглавление</a>
+    <a href="text.html">Полный текст на испанском</a>
+    <a href="roca.html">Читать по частям — начать с первой</a>
+    <a href="analiz.html">Разбор: культеранизм и строфика</a>
+    <a href="personazhi.html">Герои и места — словарь</a>
+    <a href="gongora.html">Луис де Гонгора — жизнь и книги</a>
+    <a href="epilogo.html">Послесловие: судьба текста</a>
+    <a href="o-knige.html">Об издании и источниках</a>
+  </div>
+</header>
+
+<main>
+  <!-- ═══════════ ГЕРОЙ ═══════════ -->
+  <section class="hero" aria-label="Титульный разворот">
+    <div class="hero__bg" role="img" aria-label="Барочная картина: одноокий великан Полифем на скале над сицилийским берегом играет на стоствольной флейте; внизу — Галатея на волнах"></div>
+    <div class="hero__veil"></div>
+    <div class="hero__content">
+      <p class="kicker">Архив · Испания · Золотой век</p>
+      <h1>Басня о Полифеме и Галатее</h1>
+      <p class="es">Luis de Góngora — Fábula de Polifemo y Galatea, около 1612</p>
+      <p class="lede2">Одноокий пастух-великан на скале под Этной. Нереида, плывущая в царстве пены. Юный пастух, чья кровь станет рекой. И шестьдесят три октавы, на которых выросла вся испанская поэзия, — с пересказом по-русски, полным оригиналом и разбором.</p>
+      <div class="hero__cta">
+        <a class="btn" href="roca.html">Начать чтение
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn-ghost" href="text.html" style="color:#f3dca0;border-color:rgba(243,220,160,.5)">Полный текст на испанском</a>
+      </div>
+      <blockquote class="hero__quote">«Donde espumoso el mar siciliano<br />el pie argenta de plata al Lilibeo…»
+        <small>Октава 4 · строка, с которой начинается вся поэзия</small>
+      </blockquote>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <!-- ═══════════ ПРОГРЕСС + ВСТУПЛЕНИЕ ═══════════ -->
+    <div class="read-meter" role="status" aria-label="Ваш прогресс чтения">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="color:var(--sea);flex:0 0 auto"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
+      <div class="read-meter__track"><div class="read-meter__fill"></div></div>
+      <span class="read-meter__label" data-read-label>Прочитано 0 из 10 частей</span>
+      <button class="btn-ghost" data-action="reset-read" style="padding:.35rem .7rem;font-size:.72rem" title="Сбросить отметки прочтения в этом браузере">Сбросить</button>
+    </div>
+
+    <p class="lede" style="margin-top:2rem">«Басня о Полифеме и Галатее» — величайшая лиро-эпическая поэма испанского Золотого века. Луис де Гонгора написал её около 1610–1613 годов: история о том, как циклопа Полифема — чудовищного пастуха с одним глазом и голосом грома — отвергли трижды, а любовь его привела к убийству. Источники — Феокрит и Овидий, форма — октава реаль, язык — предельно сгущённый, «культеранский»; судьба текста — рукописная слава при жизни, молчание после смерти и второе рождение в XX веке. Это издание устроено как путеводитель: десять частей чтения с подробным русским пересказом каждой октавы, полный оригинал, разбор приёмов и словарь героев.</p>
+
+    <div class="stats" aria-label="Поэма в цифрах">
+      <div class="stat"><b>63</b><span>октавы реале</span></div>
+      <div class="stat"><b>10</b><span>частей чтения</span></div>
+      <div class="stat"><b>2</b><span>античных источника</span></div>
+      <div class="stat"><b>1627</b><span>первое печатное издание</span></div>
+    </div>
+
+    <!-- ═══════════ ОГЛАВЛЕНИЕ ═══════════ -->
+    <section aria-labelledby="toc-title">
+      <h2 id="toc-title" style="font-size:1.9rem;margin-top:2.2rem">Оглавление издания</h2>
+      <p class="small">Деление на части — редакционное: в оригинале поэма одной дугой от Лилибея до реки Акида. Порядок чтения — сверху вниз; стрелки ← и → на каждой странице листают части.</p>
+
+      <ol class="toc">
+        <li><a class="toc-row" data-slug="roca" href="roca.html"><span class="toc-num">I</span><span><span class="toc-title">Скала над Лилибеем</span><span class="toc-desc">Сицилия как печь Вулкана и могила Тифея; пещера-пасть; портрет Полифема: глаз размером с Венеру, борода-водопад, стоствольная флейта.</span></span><span class="toc-meta">Октавы 4–12<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" data-slug="ninfa" href="ninfa.html"><span class="toc-num">II</span><span><span class="toc-title">Нимфа из царства пены</span><span class="toc-desc">Галатея, дочь Дориды: розы на снегу, жемчуг на лбу, трое морских женихов — Главк, Палемон и сам Полифем — и её вечное бегство.</span></span><span class="toc-meta">Октавы 13–17<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" data-slug="sicilia" href="sicilia.html"><span class="toc-num">III</span><span><span class="toc-title">Чаша Вакха</span><span class="toc-desc">Сицилия кормит Европу — и чахнет от любви: поля брошены, стада забыты, волки выходят по ночам. Молитва «Revoca, Amor, los silbos».</span></span><span class="toc-meta">Октавы 18–22<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" data-slug="ofrendas" href="ofrendas.html"><span class="toc-num">IV</span><span><span class="toc-title">Дары у ручья</span><span class="toc-desc">Галатея засыпает у лавра; приходит Акис — сын Фавна и речной нимфы — и оставляет мёд, масло и свежие фрукты под пустой корой.</span></span><span class="toc-meta">Октавы 23–29<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" data-slug="mirto" href="mirto.html"><span class="toc-num">V</span><span><span class="toc-title">Миртовая аллея</span><span class="toc-desc">Нимфа решает узнать дарителя: замирает над спящим, прячет взгляд в ветвях — и стрела Купидона входит глубже. «Басar la ponzoña al vaso».</span></span><span class="toc-meta">Октавы 30–36<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" data-slug="encuentro" href="encuentro.html"><span class="toc-num">VI</span><span><span class="toc-title">Первая встреча</span><span class="toc-desc">Акис просыпается, целует «золотой котурн» — и поднимает нимфу; голубки над миртом дают знак; таламо готовится в роще.</span></span><span class="toc-meta">Октавы 37–42<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" data-slug="cancion-1" href="cancion-1.html"><span class="toc-num">VII</span><span><span class="toc-title">Серенада Циклопа · I</span><span class="toc-desc">На рассвете, когда кони солнца Etón бьют копытами у столпов Востока, Полифем восходит на скалу и заводит стоствольную свирель.</span></span><span class="toc-meta">Октавы 43–50<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" data-slug="cancion-2" href="cancion-2.html"><span class="toc-num">VIII</span><span><span class="toc-title">Серенада Циклопа · II</span><span class="toc-desc">«Я — сын Юпитера волн»: Циклоп хвастается стадами, мёдом, янтарём и кладом генуэзского купца — «вы будешь на этом берегу Венерой морской, Купидоном горным».</span></span><span class="toc-meta">Октавы 51–58<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" data-slug="cabras" href="cabras.html"><span class="toc-num">IX</span><span><span class="toc-title">Козы и бегство</span><span class="toc-desc">Козы, ворвавшиеся в виноградник Вакха, перебили пение; влюблённые бросились к морю; Циклоп увидел их — и ревность подняла «целый Тюхоль» старых буков.</span></span><span class="toc-meta">Октавы 59–61<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" data-slug="rio" href="rio.html"><span class="toc-num">X</span><span><span class="toc-title">Кровь и река</span><span class="toc-desc">Глыба летит; Акис раздавлен; Галатея взывает к морским богам — и кровь обращается в «чистый хрусталь»: белый ручей приносит Дориде дочь-реку.</span></span><span class="toc-meta">Октавы 62–63<span class="toc-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg></span></span></a></li>
+        <li><a class="toc-row" href="epilogo.html" style="border-style:dashed"><span class="toc-num" aria-hidden="true">→</span><span><span class="toc-title">Послесловие. Судьба текста</span><span class="toc-desc">Посвящение графу де Ниебла, рукописная слава, печать 1627 года, спор о «темноте», поколение 1927-го и русское читательское счастье.</span></span><span class="toc-meta">послесловие</span></a></li>
+      </ol>
+    </section>
+
+    <!-- ═══════════ ЦИТАТА ═══════════ -->
+    <figure class="quote" style="margin-top:2.2rem">
+      <div class="cap">Октава 18 · вступление второй части чувства</div>
+      <p class="es">Sicilia, en cuanto oculta, en cuanto ofrece,
+Copa es de Baco, huerto de Pomona…</p>
+      <p class="ru">«Сицилия — и тайная, и явная — чаша Вакха, сад Помоны…» — страна, которая кормит Европу зерном и вином, и где даже боги забывают о жатве, потому что влюблены.</p>
+    </figure>
+
+    <!-- ═══════════ ГАЛЕРЕЯ ═══════════ -->
+    <section aria-labelledby="gal-title" style="margin-top:2rem">
+      <h2 id="gal-title" style="font-size:1.9rem">Три вида на одну басню</h2>
+      <div class="grid-2" style="grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:.9rem">
+        <figure class="figure" style="margin:0"><img src="images/polifemo.jpg" alt="Полифем с пастушеской сумой у входа в вулканическую пещеру" loading="lazy" /><figcaption>Полифем — чудовищный пастух с одним глазом (часть I)</figcaption></figure>
+        <figure class="figure" style="margin:0"><img src="images/galatea.jpg" alt="Галатея на раковине, в окружении нереид и тритонов" loading="lazy" /><figcaption>Галатея — «pavón de Venus, cisne de Juno» (часть II)</figcaption></figure>
+        <figure class="figure" style="margin:0"><img src="images/rio.jpg" alt="Ручей, возникший из крови Акиса, среди цветов и серебристого песка" loading="lazy" /><figcaption>«Corriente plata al fin sus blancos huesos» (часть X)</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ═══════════ КАК УСТРОЕНО ИЗДАНИЕ ═══════════ -->
+    <section aria-labelledby="how-title" style="margin-top:2.4rem">
+      <h2 id="how-title" style="font-size:1.9rem">Как устроено это издание</h2>
+      <div class="grid-2" style="grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:.9rem">
+        <a class="card-link" href="text.html"><b>Полный текст</b><span>Все 63 октавы на испанском с указателем по частям; орфография оригинала сохранена, опечатки исправлены (<a href="o-knige.html" style="color:inherit;text-decoration:underline">как именно</a>).</span></a>
+        <a class="card-link" href="analiz.html"><b>Разбор</b><span>Октава реаль, Феокрит против Овидия, гипербат и «культеранизм»: по шагам — как Гонгора превращает миф в машину прекрасного.</span></a>
+        <a class="card-link" href="personazhi.html"><b>Словарь героев и мест</b><span>Полифем, Галатея, Акис, Лилибей, Фаэтон, Тифей, Лета… с поиском и фильтром по категориям.</span></a>
+      </div>
+      <p class="small" style="margin-top:1.2rem">Издание работает автономно: темы оформления (Пергамент · Чернила · Сине море), размер шрифта и отметки «прочитано» сохраняются в вашем браузере. Никакие данные никуда не отправляются.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div><b>Полифем и Галатея</b><br />Многостраничное издание-путеводитель<br />Луис де Гонгора · Fábula de Polifemo y Galatea</div>
+    <div>Оглавление · <a href="text.html">Полный текст</a> · <a href="analiz.html">Разбор</a><br /><a href="personazhi.html">Герои и места</a> · <a href="gongora.html">Гонгора</a><br /><a href="epilogo.html">Послесловие</a> · <a href="o-knige.html">Об издании</a></div>
+    <div>Испанский оригинал — в общественном достоянии<br />Пересказ и статьи — редакция издания<br />Набор: Cormorant Garamond &amp; PT Serif<br />© <span data-year>2026</span></div>
+  </div>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

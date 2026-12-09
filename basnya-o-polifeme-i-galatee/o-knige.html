@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru" data-theme="pergamino">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Об издании и источниках — Полифем и Галатея · Луис де Гонгора</title>
+<meta name="description" content="Как устроено издание-путеводитель: состав страниц, технологии (чистый HTML/CSS/JS, localStorage), редакционные решения по орфографии, полный список источников и лицензия." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='20' fill='%2317130e'/%3E%3Cpath d='M10 24c4.6-5.8 9.6-8.6 14-8.6s9.4 2.8 14 8.6c-4.6 5.8-9.6 8.6-14 8.6S14.6 29.8 10 24Z' fill='none' stroke='%23d9a94f' stroke-width='2.6'/%3E%3Ccircle cx='24' cy='24' r='4.8' fill='%23d9a94f'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=PT+Mono&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+<script>try{var t=localStorage.getItem('poli-theme');if(t)document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('poli-fs');if(f)document.documentElement.style.setProperty('--fs',f+'rem');}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+
+<header class="masthead">
+  <div class="masthead__inner">
+    <a class="brand" href="index.html" aria-label="Полифем и Галатея — оглавление">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="19.5" opacity=".5"/><path d="M9.5 24c4.8-6 10-9 14.5-9s9.7 3 14.5 9c-4.8 6-10 9-14.5 9s-9.7-3-14.5-9Z"/><circle cx="24" cy="24" r="4.6" fill="currentColor" stroke="none"/><path d="M24 3v5M13 6.5l2.4 4M35 6.5l-2.4 4" opacity=".75"/></svg></span>
+      <span class="brand__text"><span class="brand__name">Полифем и Галатея</span><span class="brand__sub">Góngora · Fábula · ок. 1612</span></span>
+    </a>
+    <nav class="nav" aria-label="Разделы издания"><a href="index.html">Оглавление</a><a href="text.html">Текст</a><a href="analiz.html">Разбор</a><a href="personazhi.html">Герои</a><a href="gongora.html">Гонгора</a><a href="o-knige.html" aria-current="page">Об издании</a></nav>
+    <div class="fs-group" role="group" aria-label="Размер шрифта"><button class="icon-btn" data-action="fs-down" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">A−</button><button class="icon-btn" data-action="fs-up" title="Увеличить шрифт" aria-label="Увеличить шрифт">A+</button></div>
+    <button class="icon-btn" data-action="theme" title="Переключить тему" aria-label="Переключить тему"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9c0-1-.8-1.5-1.8-1.2a2.6 2.6 0 0 1-2 3.4 2.6 2.6 0 0 1-3.4-2 2.6 2.6 0 0 1 2-3.4A2.6 2.6 0 0 0 14 6.8 2.6 2.6 0 0 0 12 3Z"/></svg></button>
+    <button class="icon-btn nav-toggle" aria-label="Открыть меню" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="mobile-panel"><a href="index.html">Оглавление</a><a href="text.html">Полный текст на испанском</a><a href="analiz.html">Разбор</a><a href="personazhi.html">Герои и места</a><a href="gongora.html">Гонгора</a><a href="epilogo.html">Послесловие</a></div>
+</header>
+
+<main class="wrap">
+  <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Оглавление</a><span class="sep">›</span><span>Об издании</span></nav>
+
+  <div style="max-width:var(--measure)">
+    <span class="part-chip">Колофон · <b>издание и источники</b></span>
+    <h1>Об этом издании</h1>
+    <p class="es-title">Как сделана книга, которой можно пользоваться без электричества</p>
+  </div>
+
+  <div class="prose">
+    <h2>Что это такое</h2>
+    <p>Это многостраничное HTML-издание-путеводитель по <b>«Басне о Полифеме и Галатее»</b> Луиса де Гонгоры (около 1612; первая печать — 1627). Издание сделано по принципу «открытая книга»: каждая часть — отдельная страница с подробным русским пересказом, ключом к испанскому оригиналу, эпиграфом и навигацией; отдельно живут полный текст поэмы, разбор поэтики, словарь героев и мест, биография Гонгоры и послесловие о судьбе текста. Формат вдохновлён открытыми литературными изданиями-путеводителями (в частности, проектом untoldarchive.com) и устроен так, чтобы читаться как книга, а не как статья.</p>
+
+    <h2>Состав страниц</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Страница</th><th>Содержание</th></tr></thead>
+        <tbody>
+          <tr><td><code>index.html</code></td><td>Титульный герой, прогресс чтения, оглавление десяти частей, галерея, «как устроено издание»</td></tr>
+          <tr><td><code>roca.html … rio.html</code></td><td>Десять частей чтения: пересказ, ключевые сцены, герои части, эпиграф с подстрочным переводом</td></tr>
+          <tr><td><code>text.html</code></td><td>Полный испанский оригинал: 63 октавы + посвящение; указатель по частям; нумерация октав издания</td></tr>
+          <tr><td><code>analiz.html</code></td><td>Разбор: форма, источники (Феокрит / Овидий / Гомер / Вергилий), культеранизм, цвет и вода, жанр</td></tr>
+          <tr><td><code>personazhi.html</code></td><td>Словарь из ~34 персонажей, божеств, мест и вещей; живой поиск и фильтр по категориям</td></tr>
+          <tr><td><code>gongora.html</code></td><td>Биография и хроника 1561–1927; главные книги</td></tr>
+          <tr><td><code>epilogo.html</code></td><td>Послесловие: посвящение графу де Ниебла, рукописная слава, печать 1627, поколение 27</td></tr>
+          <tr><td><code>o-knige.html</code></td><td>Эта страница: состав, технологии, источники, лицензия</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Технологии — намеренно скучные</h2>
+    <ul>
+      <li>Чистый <b>HTML + CSS + JavaScript</b> без фреймворков и сборщиков на стороне читателя; шрифты Cormorant Garamond и PT Serif с системными резервными гарнитурами.</li>
+      <li>Данные оформления и прогресса чтения хранятся <b>только в вашем браузере</b>: ключи <code>poli-theme</code>, <code>poli-fs</code>, <code>poli-read</code>. Никакие события никуда не отправляются; сайт работает офлайн после первой загрузки (кроме шрифтов с CDN).</li>
+      <li>Три темы: <b>Пергамент</b> (светлая), <b>Чернила</b> (тёмная), <b>Сине море</b> (глубокий морской). Переключение — кнопкой в шапке; размер шрифта — кнопками A− / A+.</li>
+      <li>Клавиатура: <b>←</b> и <b>→</b> листают части издания. Полоса прогресса вверху показывает, сколько страницы прочитано; печать страницы (Ctrl/Cmd+P) — книжная вёрстка без навигации.</li>
+      <li>Разделение на десять частей — <b>редакционное</b>: в оригинале поэма едина. Границы частей отмечены октавами (см. оглавление).</li>
+    </ul>
+
+    <h2>Редакционные решения по тексту</h2>
+    <ul>
+      <li>Испанский оригинал даётся в орфографии источника (public domain); сохранены написания эпохи: <i>süave</i>, <i>rüido</i>, <i>húmidas</i>.</li>
+      <li>Исправлены лишь очевидные опечатки цифрового источника: <i>Llamáralo</i> (в скане «Llamára lo»), <i>Cupido</i> (в скане «Cupldo»), <i>Que, si</i> (в скане «Que. si»). Других изменений не вносилось.</li>
+      <li>Русские подстрочники под эпиграфами и пересказы — редакционные: они передают смысл, а не метр; за рифмой и музыкой испанского идите в раздел «Текст».</li>
+      <li>Нумерация октав 1–63 сквозная: 1–3 — посвящение графу де Ниебла; 4–42 — первая часть; 43–63 — вторая (серенада включена в неё).</li>
+    </ul>
+
+    <h2>Источники</h2>
+    <ol>
+      <li>Luis de Góngora. <b>Fábula de Polifemo y Galatea</b> — полный текст по изданию в общественном достоянии (es.wikisource.org, «Fábula de Polifemo y Galatea»), сверка с первым печатным изданием <i>Obras en verso del Homero español</i> (Madrid: Juan López de Vicuña, 1627).</li>
+      <li>Publius Ovidius Naso. <b>Metamorphoses</b>, XIII, 750–897 (Acis and Galatea).</li>
+      <li>Theocritus. <b>Idyllia</b>, XI (Κύκλωψ).</li>
+      <li>Homerus. <b>Odysseia</b>, IX (Κύκλωψ / Cyclops).</li>
+      <li>Dámaso Alonso. <b>La lengua poética de Góngora</b> (Madrid, 1935) — классический разбор культеранизма.</li>
+      <li>Иллюстрации обложки и разворотов — сгенерированы ИИ для этого издания (не являются историческими полотнами).</li>
+    </ol>
+
+    <h2>Права и лицензия</h2>
+    <p>Испанский оригинал поэмы — общественное достояние. Пересказы, статьи и оформление этого издания могут свободно использоваться в некоммерческих целях с указанием «Полифем и Галатея · издание-путеводитель». Коммерческое использование — с письменного согласия редакции. Нашли опечатку или неточность? Исправления приветствуются — текст поэмы принадлежит всем.</p>
+
+    <div class="box"><h2>Техническая справка</h2>
+      <ul style="margin-left:1.2rem">
+        <li>Вёрстка: семантический HTML5, CSS-переменные, три темы на <code>html[data-theme]</code>.</li>
+        <li>JS: один файл <code>js/app.js</code> — тема, размер шрифта, прогресс, отметки «прочитано», поиск по словарю, клавиатура.</li>
+        <li>Изображения: <code>images/hero.jpg</code>, <code>polifemo.jpg</code>, <code>galatea.jpg</code>, <code>rio.jpg</code>.</li>
+        <li>Типографика: Cormorant Garamond (заголовки), PT Serif (основной текст), PT Mono (нумерация октав).</li>
+      </ul>
+    </div>
+
+    <p class="small">Версия издания 1.0 · <span data-year>2026</span>. Составлено редакцией издания-путеводителя по испанской классике.</p>
+  </div>
+</main>
+
+<footer class="footer"><div class="wrap">
+  <div><b>Полифем и Галатея</b><br />Многостраничное издание-путеводитель</div>
+  <div><a href="index.html">Оглавление</a> · <a href="text.html">Полный текст</a> · <a href="analiz.html">Разбор</a> · <a href="epilogo.html">Послесловие</a></div>
+  <div>Испанский оригинал — public domain<br />© <span data-year>2026</span></div>
+</div></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
