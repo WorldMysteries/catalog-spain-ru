@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>География книги и маршруты памяти — Солдаты Саламина</title>
+  <meta name="description" content="Интерактивная топография романа «Солдаты Саламина»: Жирона, Эль-Кольель, Корнелья-дель-Терри, Бланес, Феццан и Дижон." />
+  <link rel="stylesheet" href="css/reader.css" />
+  <script defer src="js/search-index.js"></script>
+  <script defer src="js/reader.js"></script>
+</head>
+<body data-page-type="dossier" data-page-title="География книги и маршруты памяти">
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress-fill" id="readingProgressFill"></div></div>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="index.html" class="brand-mark">Х. Серкас · Солдаты Саламина</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="characters.html">Герои</a>
+        <a href="chronology.html">Хронология</a>
+        <a href="geography.html" aria-current="page">География</a>
+        <a href="analysis.html">Поэтика</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn-primary" id="openSearchBtn">Поиск и закладки</button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer">Содержание</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="reader-toolbar">
+    <div class="reader-toolbar-inner">
+      <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+        <a href="index.html">Оглавление</a>
+        <span aria-hidden="true">›</span>
+        <span>География книги</span>
+      </nav>
+      <div class="toolbar-controls">
+        <div class="segmented-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="segmented-btn" data-theme-btn="paper" aria-pressed="true">Бумага</button>
+          <button type="button" class="segmented-btn" data-theme-btn="sepia" aria-pressed="false">Сепия</button>
+          <button type="button" class="segmented-btn" data-theme-btn="night" aria-pressed="false">Ночь</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Мобильное содержание">
+    <p class="toc-rail-title">Разделы издания</p>
+    <div class="toc-group">
+      <ul>
+        <li><a href="index.html">Оглавление</a></li>
+        <li><a href="part-1-intro.html">Часть I · Друзья из леса</a></li>
+        <li><a href="part-2-portrait.html">Часть II · Солдаты Саламина</a></li>
+        <li><a href="part-3-bolano.html">Часть III · Свидание в Стоктоне</a></li>
+        <li><a href="characters.html">Действующие лица</a></li>
+        <li><a href="chronology.html">Хронология</a></li>
+        <li><a href="geography.html" aria-current="page">География</a></li>
+        <li><a href="analysis.html">Поэтика</a></li>
+        <li><a href="glossary.html">Словарь</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main class="page-container">
+    <header class="dossier-header">
+      <div class="chapter-kicker">Справочный аппарат · Досье III</div>
+      <h1 class="chapter-title">География книги и маршруты памяти</h1>
+      <p class="chapter-deck">
+        Пространство романа простирается от горных лесов Северной Каталонии и портовой Барселоны до африканской
+        пустыни и бургундской провинции. Выберите точку на маршруте, чтобы прочесть историческую справку.
+      </p>
+    </header>
+
+    <div class="geo-split">
+      <div class="geo-list" role="tablist" aria-label="Места действия">
+        <button type="button" class="geo-item-btn is-active" data-geo-id="collell">
+          <span class="geo-item-name">Санта-Мария-дель-Кольель</span>
+          <span class="geo-item-sub">Жирона · Место расстрела (январь 1939)</span>
+        </button>
+        <button type="button" class="geo-item-btn" data-geo-id="cornella">
+          <span class="geo-item-name">Корнелья-дель-Терри</span>
+          <span class="geo-item-sub">Пла-де-л’Эстань · Лесное убежище</span>
+        </button>
+        <button type="button" class="geo-item-btn" data-geo-id="girona">
+          <span class="geo-item-name">Жирона и Бланес</span>
+          <span class="geo-item-sub">Каталония · Работа над рукописью (1994–2000)</span>
+        </button>
+        <button type="button" class="geo-item-btn" data-geo-id="madrid">
+          <span class="geo-item-name">Мадрид и Барселона</span>
+          <span class="geo-item-sub">Посольство Чили и судно «Уругвай»</span>
+        </button>
+        <button type="button" class="geo-item-btn" data-geo-id="fezzan">
+          <span class="geo-item-name">Чад, Феццан и Бир-Хакейм</span>
+          <span class="geo-item-sub">Северная Африка · Поход колонны Леклерка</span>
+        </button>
+        <button type="button" class="geo-item-btn" data-geo-id="dijon">
+          <span class="geo-item-name">Дижон, дом «Бон-Акёй»</span>
+          <span class="geo-item-sub">Бургундия · Финальная встреча с Миральесом</span>
+        </button>
+      </div>
+
+      <section class="geo-detail-panel">
+        <div data-geo-panel="collell" style="display:block;">
+          <div class="reference-kicker">42°08′ с. ш. · 2°35′ в. д. · Часть I и II</div>
+          <h2 class="reference-title">Святилище Санта-Мария-дель-Кольель</h2>
+          <p class="reference-body">
+            Уединённый монастырский комплекс в лесистой долине между Баньолесом и Олотом. В январе 1939 года здесь
+            разместили пересыльный лагерь для заключённых, этапируемых из Барселоны к границе. 30 января в ближайшем
+            овраге произошёл массовый расстрел, во время которого Санчес Масас бросился вверх по склону, потерял
+            очки и скрылся в сосновом подлеске.
+          </p>
+          <div class="reference-links"><a href="part-1-story.html">Читать главу о событиях в Эль-Кольель →</a></div>
+        </div>
+
+        <div data-geo-panel="cornella" style="display:none;">
+          <div class="reference-kicker">42°05′ с. ш. · 2°49′ в. д. · Часть I</div>
+          <h2 class="reference-title">Корнелья-дель-Терри и хутор Мас-де-ла-Борра</h2>
+          <p class="reference-body">
+            Сельская округа неподалёку от Жироны, где скрывались местные юноши — братья Фигерас и Пере Пас.
+            Несколько ночей они прятали измождённого Масаса в лесной землянке и на заброшенной ферме, пока
+            линия фронта не сместилась к границе. Спустя шестьдесят лет рассказчик находит их в тех же деревнях.
+          </p>
+          <div class="reference-links"><a href="part-1-forest.html">Читать главу «Друзья из леса» →</a></div>
+        </div>
+
+        <div data-geo-panel="girona" style="display:none;">
+          <div class="reference-kicker">41°59′ с. ш. · 2°49′ в. д. · Часть I и III</div>
+          <h2 class="reference-title">Жирона и приморский Бланес</h2>
+          <p class="reference-body">
+            Два интеллектуальных центра повествования конца 1990-х годов. В Жироне рассказчик работает в газете и
+            переживает творческий кризис; в соседнем Бланесе на побережье Коста-Брава живёт Роберто Боланьо, чья
+            подсказка о кемпинге «Эстрелья-де-Мар» направляет расследование за пределы Испании.
+          </p>
+          <div class="reference-links"><a href="part-3-bolano.html">Читать главу о встречах в Бланесе →</a></div>
+        </div>
+
+        <div data-geo-panel="madrid" style="display:none;">
+          <div class="reference-kicker">1936–1939 · Часть II</div>
+          <h2 class="reference-title">Мадридское убежище и порт Барселоны</h2>
+          <p class="reference-body">
+            В осаждённом Мадриде здание чилийской дипломатической миссии стало островом спасения для сотен
+            сторонников правых сил. Позднее барселонский порт, где на якоре стоял пароход-тюрьма «Уругвай»,
+            превратился в перевалочный узел для заключённых перед последней каталонской кампанией.
+          </p>
+          <div class="reference-links"><a href="part-2-war.html">Читать главу о Мадриде и «Уругвае» →</a></div>
+        </div>
+
+        <div data-geo-panel="fezzan" style="display:none;">
+          <div class="reference-kicker">1941–1944 · Часть III</div>
+          <h2 class="reference-title">Пустыня Феццан, Куфра и Бир-Хакейм</h2>
+          <p class="reference-body">
+            Боевой путь Антонио Миральеса после лагерей во Франции пролег через Центральную и Северную Африку:
+            вместе с колонной генерала Леклерка испанские республиканцы штурмовали итальянские гарнизоны в оазисах
+            Сахары, участвовали в тунисской кампании, а в 1944 году высадились в Нормандии.
+          </p>
+          <div class="reference-links"><a href="part-3-search.html">Читать главу о поисках следа →</a></div>
+        </div>
+
+        <div data-geo-panel="dijon" style="display:none;">
+          <div class="reference-kicker">47°19′ с. ш. · 5°02′ в. д. · Часть III</div>
+          <h2 class="reference-title">Дижон, дом престарелых «Бон-Акёй»</h2>
+          <p class="reference-body">
+            Конечная точка поисков на востоке Франции. Холодный каменный двор провинциального приюта становится
+            сценой тихого нравственного разрешения всей книги: здесь старый ветеран напоминает молодому писателю,
+            что настоящее достоинство не нуждается ни в славе, ни в подтверждении легенды.
+          </p>
+          <div class="reference-links"><a href="part-3-meeting.html">Читать финальную главу →</a></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>Хавьер Серкас · «Солдаты Саламина»</div>
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="characters.html">Герои</a>
+        <a href="chronology.html">Хронология</a>
+        <a href="glossary.html">Словарь</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="searchModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <h2 class="search-modal-title" id="searchModalTitle">Поиск по изданию и закладки</h2>
+        <button type="button" class="btn-secondary" id="closeSearchBtn">Закрыть</button>
+      </div>
+      <input type="search" class="search-input" id="siteSearchInput" placeholder="Поиск по главам, именам, датам и местам..." />
+      <div class="search-results" id="siteSearchResults"></div>
+      <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);">
+        <div style="font-size:0.86rem;font-weight:600;margin-bottom:8px;">Сохранённые закладки</div>
+        <div class="bookmarks-list" id="savedBookmarksList"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
