@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-font="lora" data-size="3" data-leading="normal" data-width="medium">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Игра ангела — Карлос Руис Сафон</title>
+  <meta name="description" content="Многостраничное издание-путеводитель по роману Карлоса Руиса Сафона «Игра ангела» (2008): три акта, пятнадцать эпизодов, эпилог, послесловие, словарь героев и карта Барселоны 1920-х годов." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem("zafon_angel_v1_prefs")||"{}");var r=document.documentElement;if(p.theme)r.setAttribute("data-theme",p.theme);if(p.font)r.setAttribute("data-font",p.font);if(p.size)r.setAttribute("data-size",p.size);if(p.leading)r.setAttribute("data-leading",p.leading);if(p.width)r.setAttribute("data-width",p.width);}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="reader.js" defer></script>
+</head>
+<body data-page="index">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="reading-progress-track" aria-hidden="true">
+    <div class="reading-progress-bar" id="reading-progress-bar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="index.html">
+        <svg class="brand-seal" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="16" cy="11.5" r="2.1" fill="currentColor"/>
+          <path d="M16 14.5 C12 12.2, 8 9.4, 6.5 12 C7.8 15.2, 11.2 16.6, 14 17.2 L13 23.5 L16 21.5 L19 23.5 L18 17.2 C20.8 16.6, 24.2 15.2, 25.5 12 C24 9.4, 20 12.2, 16 14.5 Z" fill="currentColor"/>
+        </svg>
+        <span>Игра ангела</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html" aria-current="page">Оглавление</a>
+        <a href="redaktsiya.html">Читать</a>
+        <a href="personazhi.html">Герои</a>
+        <a href="mesta.html">Места</a>
+        <a href="o-knige.html">О романе</a>
+        <a href="zakladki.html">Закладки<span class="nav-badge" data-bookmarks-badge data-count="0"></span></a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Поиск по изданию" title="Поиск (/)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" data-toggle-settings aria-expanded="false" aria-controls="reader-settings" aria-label="Настройки чтения" title="Темы и шрифт">
+          <span class="aa-label">Aa</span>
+        </button>
+        <button type="button" class="icon-btn" data-open-drawer aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление (T)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 6h16M4 12h16M4 18h11"/></svg>
+          <span class="btn-label-desktop">Главы</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content" id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-author">Карлос Руис Сафон · Кладбище забытых книг</p>
+            <h1 class="hero-title">Игра ангела</h1>
+            <p class="hero-original">El juego del ángel · Барселона, 2008</p>
+            <p class="hero-lead">
+              Многостраничное издание-путеводитель по второму роману тетралогии «Кладбище забытых книг»: три акта, пятнадцать подробных эпизодов — от редакции «Голоса индустрии» и Дома с башней на улице Флассадерс до ледяного озера в Пучсерде и огня на Монжуике, — эпилог 1945 года и послесловие о двух разгадках книги.
+            </p>
+            <blockquote class="hero-epigraph">
+              <p>Туманная Барселона 1920-х годов: молодой писатель, обречённый на скорую смерть, принимает от загадочного парижского издателя заказ написать книгу, способную породить новую веру.</p>
+            </blockquote>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="redaktsiya.html">
+                <span>Начать чтение</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+              <a class="btn btn-secondary" id="continue-reading-btn" href="redaktsiya.html" hidden>Продолжить чтение</a>
+              <a class="btn btn-secondary" href="#toc">К оглавлению</a>
+            </div>
+            <div class="hero-meta-strip">
+              <span><strong>17</strong> страниц чтения</span>
+              <span><strong>4</strong> справочных раздела</span>
+              <span><strong>3</strong> темы и настройка шрифта</span>
+              <span>Закладки и заметки без сети</span>
+            </div>
+          </div>
+
+          <figure class="bookplate hero-plate">
+            <div class="bookplate-frame">
+              <img src="images/hero-tower.jpg" alt="Гравюра: готический Дом с башней на туманной улочке Барселоны, газовый фонарь и барельеф ангела над аркой" width="680" height="1020" />
+            </div>
+            <figcaption>Дом с башней на улице Флассадерс, 30. Квартал Эль-Борн, Барселона 1920-х годов.</figcaption>
+          </figure>
+        </div>
+
+        <div class="progress-ribbon" aria-label="Прогресс чтения">
+          <div class="progress-ribbon-info">
+            <div class="progress-ribbon-label">
+              <span id="edition-progress-text">Чтение ещё не начато — всего <strong>17</strong> разделов</span>
+              <strong id="edition-progress-pct">0%</strong>
+            </div>
+            <div class="progress-meter">
+              <div class="progress-meter-fill" id="edition-progress-fill"></div>
+            </div>
+          </div>
+          <div class="progress-ribbon-links">
+            <a href="zakladki.html">Мои закладки и заметки →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="toc-section" id="toc">
+      <div class="container">
+        <div class="toc-head">
+          <div>
+            <p class="kicker">Содержание издания</p>
+            <h2 class="section-title">Оглавление</h2>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Фильтр по частям романа">
+            <button type="button" class="filter-pill is-active" data-toc-filter="all" aria-pressed="true">Все части</button>
+            <button type="button" class="filter-pill" data-toc-filter="act1" aria-pressed="false">Акт I</button>
+            <button type="button" class="filter-pill" data-toc-filter="act2" aria-pressed="false">Акт II</button>
+            <button type="button" class="filter-pill" data-toc-filter="act3" aria-pressed="false">Акт III</button>
+            <button type="button" class="filter-pill" data-toc-filter="epilogue" aria-pressed="false">Эпилог и разбор</button>
+          </div>
+        </div>
+
+        <section class="toc-group" data-group="act1">
+          <div class="toc-group-header">
+            <h3 class="toc-group-title">Первый акт. Город проклятых</h3>
+            <span class="toc-group-sub">La ciudad de los malditos · Главы 1–25 · 1914–1928</span>
+          </div>
+          <ol class="toc-list">
+            <li class="toc-item" data-id="redaktsiya">
+              <a class="toc-link" href="redaktsiya.html">
+                <span class="toc-num">01</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 1. «Голос индустрии» и «Большие надежды»</span>
+                  <span class="toc-item-desc">Трудное детство Давида Мартина, спасённый роман Диккенса из лавки Семпере, гибель отца у стен редакции и первый успех — серия «Тайны Барселоны».</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт I, гл. 1–6</span>
+                  <span>~4 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="ensueno">
+              <a class="toc-link" href="ensueno.html">
+                <span class="toc-num">02</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 2. Письмо с печатью ангела и «Эль Энсуэньо»</span>
+                  <span class="toc-item-desc">Белый конверт с сургучным оттиском ангела, загадочная ночь в доме свиданий с девушкой по имени Хлоя и визитная карточка Андреаса Корелли.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт I, гл. 7–10</span>
+                  <span>~4 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="bashnya">
+              <a class="toc-link" href="bashnya.html">
+                <span class="toc-num">03</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 3. Дом с башней и контракт на «Город проклятых»</span>
+                  <span class="toc-item-desc">Переезд в заброшенный готический особняк на улице Флассадерс, кабала у издателей Барридо и Эскобильяса, псевдоним Игнатиус Б. Самсон и работа с Кристиной Саньер.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт I, гл. 11–16</span>
+                  <span>~5 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="shagi-s-neba">
+              <a class="toc-link" href="shagi-s-neba.html">
+                <span class="toc-num">04</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 4. Провал «Шагов с неба» и приговор врача</span>
+                  <span class="toc-item-desc">Разгромные рецензии на заветный роман Давида, унизительный обед в «Maison Dorée», брак Кристины с Педро Видалем и диагноз: неоперабельная опухоль мозга.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт I, гл. 17–21</span>
+                  <span>~4 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="kladbishche-knig">
+              <a class="toc-link" href="kladbishche-knig.html">
+                <span class="toc-num">05</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 5. Кладбище забытых книг и сделка с Корелли</span>
+                  <span class="toc-item-desc">Старый Семпере открывает Давиду тайный лабиринт на улице Арко-дель-Театро. Находка тома <em>Lux Aeterna</em> за подписью «Д. М.» и фаустовский договор за жизнь.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт I, гл. 22–25</span>
+                  <span>~5 мин</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <section class="toc-group" data-group="act2">
+          <div class="toc-group-header">
+            <h3 class="toc-group-title">Второй акт. Lux Aeterna</h3>
+            <span class="toc-group-sub">Вечный свет · Главы 1–41 · 1928–1929</span>
+          </div>
+          <ol class="toc-list">
+            <li class="toc-item" data-id="pozhar">
+              <a class="toc-link" href="pozhar.html">
+                <span class="toc-num">06</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 6. Чудесное исцеление и пожар в издательстве</span>
+                  <span class="toc-item-desc">Сто тысяч франков, внезапное исчезновение боли, гибель Барридо и Эскобильяса при поджоге и первый недоверчивый визит инспектора Виктора Грандеса.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт II, гл. 1–7</span>
+                  <span>~4 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="isabella">
+              <a class="toc-link" href="isabella.html">
+                <span class="toc-num">07</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 7. Исабелла: свет в доме на Флассадерс</span>
+                  <span class="toc-item-desc">В сумрачном особняке появляется семнадцатилетняя Исабелла Хисперт — остроумная ученица и помощница, бросающая вызов одиночеству и цинизму Давида.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт II, гл. 8–14</span>
+                  <span>~4 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="lux-aeterna">
+              <a class="toc-link" href="lux-aeterna.html">
+                <span class="toc-num">08</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 8. Чтение «Lux Aeterna» и призрак Д. М.</span>
+                  <span class="toc-item-desc">Первые десять страниц для Корелли о мессии-воине, зловещая притягательность чужой рукописи и след прежнего владельца башни — адвоката Диего Марласки.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт II, гл. 15–21</span>
+                  <span>~5 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="marlaska">
+              <a class="toc-link" href="marlaska.html">
+                <span class="toc-num">09</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 9. Адвокат, вдова и утраченный сын</span>
+                  <span class="toc-item-desc">Контора Себастьяна Валеры на бульваре Диагональ, исповедь вдовы на шоссе Вальвидрера, гибель семилетнего Исмаэля, спиритические сеансы и актриса Ирене Сабино.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт II, гл. 22–28</span>
+                  <span>~5 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="salvador">
+              <a class="toc-link" href="salvador.html">
+                <span class="toc-num">10</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 10. Свидетельство Рикардо Сальвадора</span>
+                  <span class="toc-item-desc">Отставной полицейский раскрывает странности смерти Марласки четверть века назад, а архивы сообщают, что издательство Корелли в Париже давно сгорело.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт II, гл. 29–35</span>
+                  <span>~4 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="somorrostro">
+              <a class="toc-link" href="somorrostro.html">
+                <span class="toc-num">11</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 11. Ведьма из Соморростро и возвращение Кристины</span>
+                  <span class="toc-item-desc">Мрачные прибрежные трущобы и тайна ритуала подмены души. Разрыв Кристины с Видалем, недолгое счастье и её внезапное исчезновение после чтения рукописи.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт II, гл. 36–41</span>
+                  <span>~5 мин</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <section class="toc-group" data-group="act3">
+          <div class="toc-group-header">
+            <h3 class="toc-group-title">Третий акт. Игра ангела</h3>
+            <span class="toc-group-sub">El juego del ángel · Главы 1–25 · 1929</span>
+          </div>
+          <ol class="toc-list">
+            <li class="toc-item" data-id="puigcerda">
+              <a class="toc-link" href="puigcerda.html">
+                <span class="toc-num">12</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 12. Снег Пучсерды и ледяное озеро</span>
+                  <span class="toc-item-desc">Отчаянное завершение книги, поездка в горный санаторий в Пиренеях, последняя мольба Кристины сжечь рукопись и её уход под лёд.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт III, гл. 1–7</span>
+                  <span>~4 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="dvoynik">
+              <a class="toc-link" href="dvoynik.html">
+                <span class="toc-num">13</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 13. Фотография, потайная комната и брошь ангела</span>
+                  <span class="toc-item-desc">Смерть старого Семпере, исповедь умирающей Ирене Сабино, допрос у Грандеса с загадкой броши на лацкане и страшная правда о личности Сальвадора.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт III, гл. 8–14</span>
+                  <span>~5 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="montjuic">
+              <a class="toc-link" href="montjuic.html">
+                <span class="toc-num">14</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 14. Прощание с Видалем и канатная дорога</span>
+                  <span class="toc-item-desc">Утешительная выдумка для Педро Видаля и его последний поступок, опустевшие павильоны выставки 1929 года и пуля Грандеса, остановленная «Шагами с неба».</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт III, гл. 15–20</span>
+                  <span>~4 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="pepel">
+              <a class="toc-link" href="pepel.html">
+                <span class="toc-num">15</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпизод 15. Огонь на Флассадерс и полки забытых книг</span>
+                  <span class="toc-item-desc">Последний поединок с Марлаской, пожар в Доме с башней, прощание с Исабеллой, рукопись на полках Кладбища забытых книг и отплытие в ночь.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Акт III, гл. 21–25</span>
+                  <span>~5 мин</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <section class="toc-group" data-group="epilogue">
+          <div class="toc-group-header">
+            <h3 class="toc-group-title">Эпилог и послесловие</h3>
+            <span class="toc-group-sub">1945 год и литературный комментарий</span>
+          </div>
+          <ol class="toc-list">
+            <li class="toc-item" data-id="epilog">
+              <a class="toc-link" href="epilog.html">
+                <span class="toc-num">XVI</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Эпилог. 1945 год: берег без времени</span>
+                  <span class="toc-item-desc">Изгнание после Гражданской и Второй мировой войн, письмо о судьбе Исабеллы и рождении Даниэля Семпере, последний визит Корелли и возвращение Кристины.</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Эпилог</span>
+                  <span>~4 мин</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-id="posleslovie">
+              <a class="toc-link" href="posleslovie.html">
+                <span class="toc-num">XVII</span>
+                <span class="toc-body">
+                  <span class="toc-item-title">Послесловие. Две разгадки и место в тетралогии</span>
+                  <span class="toc-item-desc">Фаустовская притча или исповедь ненадёжного рассказчика? Разбор мотивов, переклички с Диккенсом и Булгаковым и нити, ведущие к «Тени ветра».</span>
+                </span>
+                <span class="toc-meta">
+                  <span class="toc-tag">Послесловие</span>
+                  <span>~5 мин</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <section class="toc-group" data-group="all-ref" aria-label="Справочный аппарат">
+          <div class="toc-group-header">
+            <h3 class="toc-group-title">Справочный аппарат</h3>
+            <span class="toc-group-sub">Указатели, топография и читательские заметки</span>
+          </div>
+          <div class="ref-grid">
+            <a class="ref-card" href="personazhi.html">
+              <div>
+                <span class="ref-card-kicker">Словарь</span>
+                <h3>Герои романа</h3>
+                <p>Досье всех ключевых и второстепенных персонажей с поиском, фильтрами по кругам и ссылками на эпизоды.</p>
+              </div>
+              <span class="ref-card-arrow">Открыть указатель →</span>
+            </a>
+            <a class="ref-card" href="mesta.html">
+              <div>
+                <span class="ref-card-kicker">Топография</span>
+                <h3>Места и хронология</h3>
+                <p>Схематическая карта Барселоны 1920-х годов, адреса романа и лента событий с 1900 по 1945 год.</p>
+              </div>
+              <span class="ref-card-arrow">Изучить карту →</span>
+            </a>
+            <a class="ref-card" href="o-knige.html">
+              <div>
+                <span class="ref-card-kicker">Контекст</span>
+                <h3>О романе и авторе</h3>
+                <p>Биография Карлоса Руиса Сафона, история публикации, эпоха Примо де Риверы и тетралогия.</p>
+              </div>
+              <span class="ref-card-arrow">Читать справку →</span>
+            </a>
+            <a class="ref-card" href="zakladki.html">
+              <div>
+                <span class="ref-card-kicker">Личный архив</span>
+                <h3>Закладки и заметки</h3>
+                <p>Сохранённые главы, отмеченные абзацы, собственные заметки и список прочитанного.</p>
+              </div>
+              <span class="ref-card-arrow">Перейти к закладкам →</span>
+            </a>
+          </div>
+        </section>
+
+        <p class="toc-note">
+          В оригинале роман <em>El juego del ángel</em> (2008) состоит из трёх актов (25, 41 и 25 глав) и эпилога. Деление на пятнадцать эпизодов — редакционное: каждая страница содержит подробный литературный пересказ, разбор ключевой сцены, примечания и указатель действующих лиц, сверенные с сюжетом оригинала и русского издания (пер. Е. В. Антроповой, 2010). Полный текст романа, охраняемый авторским правом, в издании не воспроизводится.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-title">«Игра ангела» — Карлос Руис Сафон</div>
+        <p>Многостраничное издание-путеводитель по роману <em>El juego del ángel</em> (2008): три акта, пятнадцать эпизодов, эпилог и послесловие. Все страницы содержат авторский редакционный пересказ и анализ, а не защищённый авторским правом текст книги.</p>
+        <p>Тема оформления, размер шрифта, закладки и заметки сохраняются локально на вашем устройстве.</p>
+      </div>
+      <nav class="footer-links" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="redaktsiya.html">Начало чтения</a>
+        <a href="personazhi.html">Герои</a>
+        <a href="mesta.html">Места и карта</a>
+        <a href="o-knige.html">О романе</a>
+        <a href="zakladki.html">Закладки</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

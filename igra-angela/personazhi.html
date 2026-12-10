@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-font="lora" data-size="3" data-leading="normal" data-width="medium">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Герои романа — Игра ангела — Карлос Руис Сафон</title>
+  <meta name="description" content="Словарь действующих лиц романа Карлоса Руиса Сафона «Игра ангела»: главные герои, круг Диего Марласки, букинисты, издатели и полиция Барселоны." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem("zafon_angel_v1_prefs")||"{}");var r=document.documentElement;if(p.theme)r.setAttribute("data-theme",p.theme);if(p.font)r.setAttribute("data-font",p.font);if(p.size)r.setAttribute("data-size",p.size);if(p.leading)r.setAttribute("data-leading",p.leading);if(p.width)r.setAttribute("data-width",p.width);}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="reader.js" defer></script>
+</head>
+<body data-page="personazhi">
+  <a class="skip-link" href="#main">Перейти к указателю</a>
+  <div class="reading-progress-track" aria-hidden="true">
+    <div class="reading-progress-bar" id="reading-progress-bar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="index.html">
+        <svg class="brand-seal" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="16" cy="11.5" r="2.1" fill="currentColor"/>
+          <path d="M16 14.5 C12 12.2, 8 9.4, 6.5 12 C7.8 15.2, 11.2 16.6, 14 17.2 L13 23.5 L16 21.5 L19 23.5 L18 17.2 C20.8 16.6, 24.2 15.2, 25.5 12 C24 9.4, 20 12.2, 16 14.5 Z" fill="currentColor"/>
+        </svg>
+        <span>Игра ангела</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="redaktsiya.html">Читать</a>
+        <a href="personazhi.html" aria-current="page">Герои</a>
+        <a href="mesta.html">Места</a>
+        <a href="o-knige.html">О романе</a>
+        <a href="zakladki.html">Закладки<span class="nav-badge" data-bookmarks-badge data-count="0"></span></a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Поиск по изданию" title="Поиск (/)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" data-toggle-settings aria-expanded="false" aria-controls="reader-settings" aria-label="Настройки чтения" title="Темы и шрифт">
+          <span class="aa-label">Aa</span>
+        </button>
+        <button type="button" class="icon-btn" data-open-drawer aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление (T)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 6h16M4 12h16M4 18h11"/></svg>
+          <span class="btn-label-desktop">Главы</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content" id="main">
+    <div class="container">
+      <header class="page-hero">
+        <p class="kicker">Справочный аппарат · Указатель лиц</p>
+        <h1>Герои романа</h1>
+        <p class="lead">Действующие лица «Игры ангела» сгруппированы по четырём сюжетным кругам. В каждой карточке приведены краткая характеристика и ссылки на ключевые эпизоды.</p>
+      </header>
+
+      <div class="toolbar-row">
+        <div class="filter-pills" role="group" aria-label="Фильтр по группам героев">
+          <button type="button" class="filter-pill is-active" data-char-filter="all" aria-pressed="true">Все</button>
+          <button type="button" class="filter-pill" data-char-filter="core" aria-pressed="false">Главный круг</button>
+          <button type="button" class="filter-pill" data-char-filter="books" aria-pressed="false">Книги и редакция</button>
+          <button type="button" class="filter-pill" data-char-filter="marlasca-circle" aria-pressed="false">Тень Марласки</button>
+          <button type="button" class="filter-pill" data-char-filter="city" aria-pressed="false">Закон и город</button>
+        </div>
+        <div class="inline-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="char-filter-input" placeholder="Фильтр по имени или роли…" aria-label="Фильтр героев" />
+        </div>
+      </div>
+
+      <section class="dossier-group" data-group="core">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title">Главный круг</h2>
+          <span class="toc-group-sub">Центральные фигуры драмы</span>
+        </div>
+        <div class="dossier-grid">
+          <article class="dossier-card" id="david">
+            <span class="dossier-role">Главный герой · Рассказчик</span>
+            <h3>Давид Мартин</h3>
+            <p>Талантливый барселонский писатель и журналист (псевдоним — Игнатиус Б. Самсон). Автор газетного цикла «Тайны Барселоны», серии «Город проклятых» и романа «Шаги с неба». Сирота с раннего детства, он принимает фаустовское предложение Корелли в обмен на исцеление от опухоли мозга, постепенно теряя грань между реальностью и наваждением.</p>
+            <div class="dossier-links">
+              <a href="redaktsiya.html">Эп. 1</a>
+              <a href="bashnya.html">Эп. 3</a>
+              <a href="kladbishche-knig.html">Эп. 5</a>
+              <a href="pepel.html">Эп. 15</a>
+              <a href="epilog.html">Эпилог</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="corelli">
+            <span class="dossier-role">Загадочный издатель</span>
+            <h3>Андреас Корелли</h3>
+            <p>Глава парижского дома <em>Éditions de la Lumière</em> («Издательство Света»), носящий на лацкане брошь в виде ангела. Предлагает Давиду сто тысяч франков и исцеление за книгу, способную основать новую религию. Архивы утверждают, что он умер много лет назад; в романе выступает либо как падший ангел, либо как тёмное альтер эго рассказчика.</p>
+            <div class="dossier-links">
+              <a href="ensueno.html">Эп. 2</a>
+              <a href="kladbishche-knig.html">Эп. 5</a>
+              <a href="lux-aeterna.html">Эп. 8</a>
+              <a href="epilog.html">Эпилог</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="cristina">
+            <span class="dossier-role">Возлюбленная Давида</span>
+            <h3>Кристина Саньер</h3>
+            <p>Дочь Мануэля Саньера, шофёра семьи Видаль; секретарь, а затем жена Педро Видаля. Единственная любовь Давида. Покинув мужа ради Давида, она случайно читает его мрачную рукопись и сталкивается с Корелли, после чего теряет рассудок и гибнет подо льдом горного озера в Пучсерде. В эпилоге 1945 года Корелли возвращает её Давиду в облике ребёнка.</p>
+            <div class="dossier-links">
+              <a href="bashnya.html">Эп. 3</a>
+              <a href="shagi-s-neba.html">Эп. 4</a>
+              <a href="somorrostro.html">Эп. 11</a>
+              <a href="puigcerda.html">Эп. 12</a>
+              <a href="epilog.html">Эпилог</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="vidal">
+            <span class="dossier-role">Покровитель и соперник</span>
+            <h3>Педро Видаль</h3>
+            <p>Богатый журналист, светский лев и совладелец газеты «Голос индустрии», хозяин Виллы Гелиус. Приютил осиротевшего Давида, но позже издал под своим именем роман, почти целиком переписанный учеником, и женился на Кристине. Трагическая, противоречивая фигура: в финале организует побег Давида и кончает с собой от горя.</p>
+            <div class="dossier-links">
+              <a href="redaktsiya.html">Эп. 1</a>
+              <a href="bashnya.html">Эп. 3</a>
+              <a href="shagi-s-neba.html">Эп. 4</a>
+              <a href="montjuic.html">Эп. 14</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="isabella">
+            <span class="dossier-role">Ученица и помощница</span>
+            <h3>Исабелла Хисперт</h3>
+            <p>Семнадцатилетняя начинающая писательница, упрямая, остроумная и бесконечно преданная. Становится помощницей Давида в Доме с башней, внося в его жизнь свет и здравый смысл. В 1935 году выходит замуж за Семпере-младшего и в 1936-м рожает Даниэля Семпере — главного героя «Тени ветра».</p>
+            <div class="dossier-links">
+              <a href="isabella.html">Эп. 7</a>
+              <a href="salvador.html">Эп. 10</a>
+              <a href="pepel.html">Эп. 15</a>
+              <a href="epilog.html">Эпилог</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dossier-group" data-group="books">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title">Книжный мир и редакция</h2>
+          <span class="toc-group-sub">Букинисты, журналисты и издатели</span>
+        </div>
+        <div class="dossier-grid">
+          <article class="dossier-card" id="sempere">
+            <span class="dossier-role">Букинисты</span>
+            <h3>Сеньор Семпере и его сын</h3>
+            <p>Владельцы книжной лавки «Семпере и сыновья» на улице Санта-Ана. Старый Семпере подарил мальчику Давиду «Большие надежды», поддержал провалившиеся «Шаги с неба» и открыл ему Кладбище забытых книг. Умирает от сердечного приступа в споре с Ирене Сабино. Его сын женится на Исабелле и становится отцом Даниэля.</p>
+            <div class="dossier-links">
+              <a href="redaktsiya.html">Эп. 1</a>
+              <a href="kladbishche-knig.html">Эп. 5</a>
+              <a href="dvoynik.html">Эп. 13</a>
+              <a href="epilog.html">Эпилог</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="isaac">
+            <span class="dossier-role">Хранитель лабиринта</span>
+            <h3>Исаак Монфорт</h3>
+            <p>Молчаливый, верный сторож Кладбища забытых книг на улице Арко-дель-Театро. Охраняет тайный архив и следит за тем, чтобы каждый посвящённый соблюдал обет молчания и заботился о выбранном томе.</p>
+            <div class="dossier-links">
+              <a href="kladbishche-knig.html">Эп. 5</a>
+              <a href="pepel.html">Эп. 15</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="barcelo">
+            <span class="dossier-role">Букинист</span>
+            <h3>Густаво Барсело</h3>
+            <p>Старинный друг сеньора Семпере, знаток редких книг и страстный библиофил. Вместе с Семпере выкупает двести экземпляров «Шагов с неба», спасая роман Давида от полного забвения.</p>
+            <div class="dossier-links">
+              <a href="shagi-s-neba.html">Эп. 4</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="basilio">
+            <span class="dossier-role">Заместитель редактора</span>
+            <h3>Дон Басилио Морагас</h3>
+            <p>Суровый, резкий, но проницательный журналист газеты «Голос индустрии». Именно он в 1917 году даёт семнадцатилетнему Давиду шесть часов на первый рассказ для последней полосы, открыв ему путь в литературу.</p>
+            <div class="dossier-links">
+              <a href="redaktsiya.html">Эп. 1</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="barrido">
+            <span class="dossier-role">Издатели</span>
+            <h3>Барридо и Эскобильяс</h3>
+            <p>Жадные и циничные владельцы издательства, связавшие Давида эксклюзивным контрактом на серию «Город проклятых» и намеренно погубившие его роман «Шаги с неба». Погибают при жестоком поджоге на следующее утро после сделки Давида с Корелли.</p>
+            <div class="dossier-links">
+              <a href="bashnya.html">Эп. 3</a>
+              <a href="shagi-s-neba.html">Эп. 4</a>
+              <a href="pozhar.html">Эп. 6</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dossier-group" data-group="marlasca-circle">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title">Тень Диего Марласки</h2>
+          <span class="toc-group-sub">Тайна прежнего хозяина Дома с башней</span>
+        </div>
+        <div class="dossier-grid">
+          <article class="dossier-card" id="marlasca">
+            <span class="dossier-role">Адвокат · Автор «Lux Aeterna»</span>
+            <h3>Диего Марласка (Д. М.)</h3>
+            <p>Прежний владелец особняка на Флассадерс, 30, тёмный двойник Давида. После гибели семилетнего сына Исмаэля увлёкся спиритизмом и заключил сделку с Корелли ради воскрешения ребёнка. Не справившись с заказом, инсценировал свою смерть, убил сыщика Сальвадора и присвоил его личность. Погибает в огне Дома с башней.</p>
+            <div class="dossier-links">
+              <a href="lux-aeterna.html">Эп. 8</a>
+              <a href="marlaska.html">Эп. 9</a>
+              <a href="dvoynik.html">Эп. 13</a>
+              <a href="pepel.html">Эп. 15</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="salvador">
+            <span class="dossier-role">Бывший полицейский / маска</span>
+            <h3>Рикардо Сальвадор</h3>
+            <p>Молодой сыщик, четверть века назад усомнившийся в официальной версии самоубийства Марласки. В третьем акте выясняется, что настоящий Сальвадор давно убит и спрятан в потайной комнате башни, а под его именем с Давидом общался сам нестареющий Марласка.</p>
+            <div class="dossier-links">
+              <a href="salvador.html">Эп. 10</a>
+              <a href="dvoynik.html">Эп. 13</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="irene">
+            <span class="dossier-role">Бывшая актриса</span>
+            <h3>Ирене Сабино</h3>
+            <p>Некогда прославленная театральная звезда, возлюбленная Марласки, фанатично верившая в спиритические сеансы. Выкрав из лавки Семпере том «Шагов с неба», невольно становится причиной смерти старого букиниста. Перед собственной гибелью от яда открывает Давиду тайну могилы Марласки.</p>
+            <div class="dossier-links">
+              <a href="marlaska.html">Эп. 9</a>
+              <a href="salvador.html">Эп. 10</a>
+              <a href="dvoynik.html">Эп. 13</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="widow">
+            <span class="dossier-role">Вдова адвоката</span>
+            <h3>Сеньора Марласка</h3>
+            <p>Замкнутая, сломленная женщина, живущая на шоссе Вальвидрера, 13. Рассказывает Давиду о трагедии их семилетнего сына Исмаэля, утонувшего в бассейне, о спиритических сеансах мужа и о загадочном литературном контракте.</p>
+            <div class="dossier-links">
+              <a href="marlaska.html">Эп. 9</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="valera">
+            <span class="dossier-role">Адвокат</span>
+            <h3>Себастьян Валера</h3>
+            <p>Юрист, владеющий конторой на бульваре Диагональ, 442, сын Сопонсио Валеры — бывшего компаньона Диего Марласки. Сообщает Давиду сведения о прежних владельцах Дома с башней и вскоре погибает при загадочных обстоятельствах.</p>
+            <div class="dossier-links">
+              <a href="lux-aeterna.html">Эп. 8</a>
+              <a href="marlaska.html">Эп. 9</a>
+              <a href="salvador.html">Эп. 10</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="roures">
+            <span class="dossier-role">Спириты и мистификаторы</span>
+            <h3>Роурес и Хако</h3>
+            <p>Устроители подпольных спиритических сеансов, выманивавшие деньги у отчаявшегося Марласки под предлогом общения с духом его сына. По признанию Ирене Сабино, именно обгоревшее тело пропавшего Хако было похоронено в могиле под именем Марласки.</p>
+            <div class="dossier-links">
+              <a href="marlaska.html">Эп. 9</a>
+              <a href="dvoynik.html">Эп. 13</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dossier-group" data-group="city">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title">Закон и призраки города</h2>
+          <span class="toc-group-sub">Полиция, окраины и миражи</span>
+        </div>
+        <div class="dossier-grid">
+          <article class="dossier-card" id="grandes">
+            <span class="dossier-role">Инспектор полиции</span>
+            <h3>Виктор Грандес</h3>
+            <p>Упорный, скептичный следователь барселонской полиции, расследующий поджог издательства и серию смертей вокруг Давида. Именно он ставит под сомнение достоверность всего рассказа героя, заметив брошь-ангел на его собственном лацкане. Погибает в схватке на башне канатной дороги.</p>
+            <div class="dossier-links">
+              <a href="pozhar.html">Эп. 6</a>
+              <a href="dvoynik.html">Эп. 13</a>
+              <a href="montjuic.html">Эп. 14</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="witch">
+            <span class="dossier-role">Знахарка из трущоб</span>
+            <h3>Ведьма из Соморростро</h3>
+            <p>Таинственная старуха из прибрежного квартала бараков, к которой обращался Марласка ради ритуала подмены души. Предупреждает Давида, что проклятие можно разрушить лишь огнём; позже оказывается, что в действительности старуха была немой и прикованной к креслу.</p>
+            <div class="dossier-links">
+              <a href="somorrostro.html">Эп. 11</a>
+            </div>
+          </article>
+
+          <article class="dossier-card" id="chloe">
+            <span class="dossier-role">Оживший персонаж</span>
+            <h3>Хлоя</h3>
+            <p>Семнадцатилетняя роковая героиня, придуманная Давидом для «Тайн Барселоны», — и загадочная девушка с тем же именем, встречающая его в доме свиданий «Эль Энсуэньо» по приглашению Андреаса Корелли.</p>
+            <div class="dossier-links">
+              <a href="ensueno.html">Эп. 2</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="empty-state" id="char-empty-state" hidden>
+        По вашему запросу персонажи не найдены. Попробуйте очистить строку поиска или выбрать вкладку «Все».
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-title">«Игра ангела» — Карлос Руис Сафон</div>
+        <p>Многостраничное издание-путеводитель по роману <em>El juego del ángel</em> (2008). Имена приведены по испанскому оригиналу и русскому переводу Е. В. Антроповой.</p>
+      </div>
+      <nav class="footer-links" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="redaktsiya.html">Начало чтения</a>
+        <a href="mesta.html">Места</a>
+        <a href="o-knige.html">О романе</a>
+        <a href="zakladki.html">Закладки</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

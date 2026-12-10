@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-font="lora" data-size="3" data-leading="normal" data-width="medium">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Места Барселоны и хронология — Игра ангела</title>
+  <meta name="description" content="Интерактивная схема локаций Барселоны 1920-х годов, топографический словарь и хронология событий романа Карлоса Руиса Сафона «Игра ангела»." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem("zafon_angel_v1_prefs")||"{}");var r=document.documentElement;if(p.theme)r.setAttribute("data-theme",p.theme);if(p.font)r.setAttribute("data-font",p.font);if(p.size)r.setAttribute("data-size",p.size);if(p.leading)r.setAttribute("data-leading",p.leading);if(p.width)r.setAttribute("data-width",p.width);}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="reader.js" defer></script>
+</head>
+<body data-page="mesta">
+  <a class="skip-link" href="#main">Перейти к карте</a>
+  <div class="reading-progress-track" aria-hidden="true">
+    <div class="reading-progress-bar" id="reading-progress-bar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="index.html">
+        <svg class="brand-seal" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="16" cy="11.5" r="2.1" fill="currentColor"/>
+          <path d="M16 14.5 C12 12.2, 8 9.4, 6.5 12 C7.8 15.2, 11.2 16.6, 14 17.2 L13 23.5 L16 21.5 L19 23.5 L18 17.2 C20.8 16.6, 24.2 15.2, 25.5 12 C24 9.4, 20 12.2, 16 14.5 Z" fill="currentColor"/>
+        </svg>
+        <span>Игра ангела</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="redaktsiya.html">Читать</a>
+        <a href="personazhi.html">Герои</a>
+        <a href="mesta.html" aria-current="page">Места</a>
+        <a href="o-knige.html">О романе</a>
+        <a href="zakladki.html">Закладки<span class="nav-badge" data-bookmarks-badge data-count="0"></span></a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Поиск по изданию" title="Поиск (/)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" data-toggle-settings aria-expanded="false" aria-controls="reader-settings" aria-label="Настройки чтения" title="Темы и шрифт">
+          <span class="aa-label">Aa</span>
+        </button>
+        <button type="button" class="icon-btn" data-open-drawer aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление (T)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 6h16M4 12h16M4 18h11"/></svg>
+          <span class="btn-label-desktop">Главы</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content" id="main">
+    <div class="container">
+      <header class="page-hero">
+        <p class="kicker">Справочный аппарат · Топография и время</p>
+        <h1>Места Барселоны и хронология</h1>
+        <p class="lead">Барселона 1920-х годов в прозе Сафона — не просто фон, а живой лабиринт реальных и вымышленных адресов. Нажмите на любой номер на схеме, чтобы увидеть справку о локации.</p>
+      </header>
+
+      <section class="map-panel" aria-label="Схематическая карта Барселоны 1920-х годов">
+        <div class="map-canvas">
+          <svg viewBox="0 0 640 400" role="img" aria-label="Схематическая литературная карта Барселоны и окрестностей">
+            <!-- Фон суши и холмов -->
+            <rect width="640" height="400" fill="var(--bg)" />
+            <!-- Холмы Кольсерола (северо-запад) -->
+            <path d="M0,0 L420,0 C340,55 240,85 150,115 C80,138 35,165 0,205 Z" fill="var(--bg-surface)" opacity="0.9"/>
+            <!-- Средиземное море (юго-восток) -->
+            <path d="M0,375 C110,365 200,340 270,350 C335,360 390,335 470,305 C535,280 595,250 640,225 L640,400 L0,400 Z" fill="var(--gold-soft)" stroke="var(--border-strong)" stroke-width="1.4"/>
+            <!-- Лёгкая штриховка волн -->
+            <g stroke="var(--border-strong)" stroke-width="0.9" fill="none" opacity="0.55">
+              <path d="M320,378 Q350,373 380,378 T440,378"/>
+              <path d="M460,342 Q495,336 530,342 T600,342"/>
+              <path d="M515,305 Q550,299 585,305"/>
+            </g>
+            <!-- Холм Монжуик -->
+            <path d="M35,345 C55,280 130,260 190,285 C225,300 235,332 220,352 Z" fill="var(--bg-surface)" stroke="var(--border-strong)" stroke-width="1.2"/>
+            <!-- Главные оси: Диагональ и Рамбла -->
+            <line x1="25" y1="150" x2="620" y2="195" stroke="var(--border-strong)" stroke-width="2" stroke-dasharray="6 4"/>
+            <line x1="275" y1="185" x2="295" y2="338" stroke="var(--accent-border)" stroke-width="2.2"/>
+            <!-- Сетка Эшампле -->
+            <g stroke="var(--border)" stroke-width="0.8">
+              <line x1="160" y1="120" x2="540" y2="120"/>
+              <line x1="140" y1="160" x2="560" y2="160"/>
+              <line x1="170" y1="200" x2="540" y2="200"/>
+              <line x1="220" y1="95" x2="220" y2="240"/>
+              <line x1="300" y1="95" x2="300" y2="230"/>
+              <line x1="380" y1="100" x2="380" y2="240"/>
+              <line x1="460" y1="110" x2="460" y2="250"/>
+            </g>
+            <!-- Старый город (контур) -->
+            <path d="M210,235 C255,205 340,210 390,245 C405,280 375,325 320,338 C265,340 220,305 210,235 Z" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1.2"/>
+            <!-- Подписи районов -->
+            <g fill="var(--ink-muted)" font-family="PT Sans, sans-serif" font-size="10" letter-spacing="1.2">
+              <text x="105" y="328">МОНЖУИК</text>
+              <text x="224" y="255">РАВАЛЬ</text>
+              <text x="342" y="252">ЭЛЬ-БОРН</text>
+              <text x="352" y="148">ЭШАМПЛЕ</text>
+              <text x="458" y="366">СРЕДИЗЕМНОЕ МОРЕ</text>
+              <text x="32" y="45">ХОЛМЫ КОЛЬСЕРОЛА</text>
+            </g>
+            <!-- Врезка: Пучсерда (Пиренеи) -->
+            <g>
+              <rect x="468" y="18" width="154" height="74" rx="4" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1.2"/>
+              <text x="480" y="36" fill="var(--ink-muted)" font-family="PT Sans, sans-serif" font-size="9" letter-spacing="1">ВРЕЗКА · ПИРЕНЕИ</text>
+              <path d="M476,82 L505,52 L530,72 L560,44 L592,68 L614,50 L614,82 Z" fill="var(--bg-surface)"/>
+              <text x="515" y="74" fill="var(--ink-secondary)" font-family="PT Sans, sans-serif" font-size="10">Пучсерда</text>
+            </g>
+
+            <!-- Интерактивные метки -->
+            <g class="map-pin is-active" data-map-id="flassaders" role="button" tabindex="0" aria-label="1. Дом с башней">
+              <circle cx="368" cy="276" r="13"/><text x="368" y="280" text-anchor="middle">1</text>
+            </g>
+            <g class="map-pin" data-map-id="sempere-shop" role="button" tabindex="0" aria-label="2. Лавка Семпере и сыновья">
+              <circle cx="312" cy="238" r="12"/><text x="312" y="242" text-anchor="middle">2</text>
+            </g>
+            <g class="map-pin" data-map-id="cemetery" role="button" tabindex="0" aria-label="3. Кладбище забытых книг">
+              <circle cx="258" cy="304" r="12"/><text x="258" y="308" text-anchor="middle">3</text>
+            </g>
+            <g class="map-pin" data-map-id="ensueno-loc" role="button" tabindex="0" aria-label="4. Эль Энсуэньо">
+              <circle cx="242" cy="276" r="11"/><text x="242" y="280" text-anchor="middle">4</text>
+            </g>
+            <g class="map-pin" data-map-id="rambla" role="button" tabindex="0" aria-label="5. Рамбла и Maison Dorée">
+              <circle cx="282" cy="212" r="11"/><text x="282" y="216" text-anchor="middle">5</text>
+            </g>
+            <g class="map-pin" data-map-id="diagonal" role="button" tabindex="0" aria-label="6. Контора Валеры, Диагональ 442">
+              <circle cx="298" cy="168" r="11"/><text x="298" y="172" text-anchor="middle">6</text>
+            </g>
+            <g class="map-pin" data-map-id="vallvidrera" role="button" tabindex="0" aria-label="7. Шоссе Вальвидрера, 13">
+              <circle cx="96" cy="84" r="11"/><text x="96" y="88" text-anchor="middle">7</text>
+            </g>
+            <g class="map-pin" data-map-id="somorrostro-loc" role="button" tabindex="0" aria-label="8. Соморростро">
+              <circle cx="436" cy="302" r="11"/><text x="436" y="306" text-anchor="middle">8</text>
+            </g>
+            <g class="map-pin" data-map-id="poblenou" role="button" tabindex="0" aria-label="9. Кладбище Пуэбло-Нуэво">
+              <circle cx="520" cy="250" r="11"/><text x="520" y="254" text-anchor="middle">9</text>
+            </g>
+            <g class="map-pin" data-map-id="montjuic-loc" role="button" tabindex="0" aria-label="10. Монжуик и канатная дорога">
+              <circle cx="176" cy="312" r="12"/><text x="176" y="316" text-anchor="middle">10</text>
+            </g>
+            <g class="map-pin" data-map-id="puigcerda-loc" role="button" tabindex="0" aria-label="11. Пучсерда">
+              <circle cx="585" cy="54" r="11"/><text x="585" y="58" text-anchor="middle">11</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="map-detail">
+          <div>
+            <span class="dossier-role" id="map-detail-kicker">Эль-Борн · ул. Флассадерс, 30</span>
+            <h3 id="map-detail-title">Дом с башней</h3>
+            <p id="map-detail-text">Монументальный полузаброшенный готический особняк близ бульвара Борн. Прежнее жилище адвоката Диего Марласки и убежище Давида Мартина, хранящее старую печатную машинку и потайную комнату.</p>
+            <a class="btn btn-ghost" id="map-detail-link" href="#flassaders">К карточке места ↓</a>
+          </div>
+          <div class="map-quick-list" aria-label="Быстрый выбор локации">
+            <button type="button" class="map-quick-btn is-active" data-map-btn="flassaders">1. Башня</button>
+            <button type="button" class="map-quick-btn" data-map-btn="sempere-shop">2. Семпере</button>
+            <button type="button" class="map-quick-btn" data-map-btn="cemetery">3. Лабиринт</button>
+            <button type="button" class="map-quick-btn" data-map-btn="ensueno-loc">4. Энсуэньо</button>
+            <button type="button" class="map-quick-btn" data-map-btn="rambla">5. Рамбла</button>
+            <button type="button" class="map-quick-btn" data-map-btn="diagonal">6. Диагональ</button>
+            <button type="button" class="map-quick-btn" data-map-btn="vallvidrera">7. Вальвидрера</button>
+            <button type="button" class="map-quick-btn" data-map-btn="somorrostro-loc">8. Соморростро</button>
+            <button type="button" class="map-quick-btn" data-map-btn="poblenou">9. Пуэбло-Нуэво</button>
+            <button type="button" class="map-quick-btn" data-map-btn="montjuic-loc">10. Монжуик</button>
+            <button type="button" class="map-quick-btn" data-map-btn="puigcerda-loc">11. Пучсерда</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="dossier-group">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title">Топографический словарь</h2>
+          <span class="toc-group-sub">Ключевые адреса романа</span>
+        </div>
+        <div class="dossier-grid">
+          <article class="dossier-card" id="flassaders">
+            <span class="dossier-role">1 · Эль-Борн · ул. Флассадерс, 30</span>
+            <h3>Дом с башней</h3>
+            <p>Монументальный полузаброшенный готический особняк близ бульвара Борн. Принадлежал священнику-иезуиту, затем Бернабе Массоту и адвокату Диего Марласке, после чего был арендован Давидом. Сгорает в финальной схватке третьего акта.</p>
+            <div class="dossier-links"><a href="bashnya.html">Эп. 3</a><a href="isabella.html">Эп. 7</a><a href="pepel.html">Эп. 15</a></div>
+          </article>
+
+          <article class="dossier-card" id="sempere-shop">
+            <span class="dossier-role">2 · Готический квартал · ул. Санта-Ана, 27</span>
+            <h3>Лавка «Семпере и сыновья»</h3>
+            <p>Уютная букинистическая лавка, ставшая для юного Давида вторым домом. Здесь он получил «Большие надежды», здесь на витрине стояли его «Шаги с неба», и здесь же начинается семейная история Исабеллы и Семпере-младшего.</p>
+            <div class="dossier-links"><a href="redaktsiya.html">Эп. 1</a><a href="shagi-s-neba.html">Эп. 4</a><a href="dvoynik.html">Эп. 13</a></div>
+          </article>
+
+          <article class="dossier-card" id="cemetery">
+            <span class="dossier-role">3 · Раваль · ул. Арко-дель-Театро</span>
+            <h3>Кладбище забытых книг</h3>
+            <p>Скрытый от мира гигантский лабиринт книжных полок, винтовых лестниц и сводов под охраной Исаака Монфорта. Здесь Давид находит <em>Lux Aeterna</em>, а в финале прячет собственную рукопись среди сотен похожих томов.</p>
+            <div class="dossier-links"><a href="kladbishche-knig.html">Эп. 5</a><a href="pepel.html">Эп. 15</a></div>
+          </article>
+
+          <article class="dossier-card" id="voz">
+            <span class="dossier-role">Центр города · Типография</span>
+            <h3>Редакция «Голоса индустрии»</h3>
+            <p>Газета, принадлежащая семье Педро Видаля. У её ворот на глазах у четырнадцатилетнего Давида убивают его отца; здесь же юноша начинает путь с рассыльного и пишет сериал «Тайны Барселоны».</p>
+            <div class="dossier-links"><a href="redaktsiya.html">Эп. 1</a><a href="ensueno.html">Эп. 2</a></div>
+          </article>
+
+          <article class="dossier-card" id="ensueno-loc">
+            <span class="dossier-role">4 · Раваль · Квартал красных фонарей</span>
+            <h3>Дом «Эль Энсуэньо»</h3>
+            <p>Роскошный закрытый дом свиданий («Грёза»), куда Давида приглашает анонимное письмо с печатью ангела. Здесь он встречает ожившую Хлою и находит визитку Корелли; позже выясняется, что здание сгорело много лет назад.</p>
+            <div class="dossier-links"><a href="ensueno.html">Эп. 2</a></div>
+          </article>
+
+          <article class="dossier-card" id="rambla">
+            <span class="dossier-role">5 · Площадь Каталонии и Рамбла</span>
+            <h3>Бульвар Рамбла и «Maison Dorée»</h3>
+            <p>Парадная ось Барселоны, где стоит оперный театр Лисео и знаменитый ресторан «Maison Dorée», ставший местом унизительной встречи Давида с издателями Барридо и Эскобильясом после провала «Шагов с неба».</p>
+            <div class="dossier-links"><a href="bashnya.html">Эп. 3</a><a href="shagi-s-neba.html">Эп. 4</a></div>
+          </article>
+
+          <article class="dossier-card" id="villa-helius">
+            <span class="dossier-role">Верхние кварталы Барселоны</span>
+            <h3>Вилла Гелиус</h3>
+            <p>Роскошный особняк Педро Видаля, символ аристократического благополучия, недоступного Давиду. Здесь проходит последняя встреча друзей и трагическое самоубийство Видаля.</p>
+            <div class="dossier-links"><a href="bashnya.html">Эп. 3</a><a href="montjuic.html">Эп. 14</a></div>
+          </article>
+
+          <article class="dossier-card" id="diagonal">
+            <span class="dossier-role">6 · Эшампле · Бульвар Диагональ, 442</span>
+            <h3>Контора адвоката Валеры</h3>
+            <p>Мансарда в причудливом модернистском доме (реальная <em>Casa Comalat</em> близ Пасео-де-Грасия). Здесь Давид узнаёт историю продажи Дома с башней и получает адрес вдовы Марласки.</p>
+            <div class="dossier-links"><a href="lux-aeterna.html">Эп. 8</a><a href="marlaska.html">Эп. 9</a></div>
+          </article>
+
+          <article class="dossier-card" id="vallvidrera">
+            <span class="dossier-role">7 · Холмы Кольсерола · д. 13</span>
+            <h3>Шоссе Вальвидрера</h3>
+            <p>Тихий, затенённый дом вдовы Диего Марласки, где Давид узнаёт о гибели семилетнего Исмаэля в бассейне и об увлечении адвоката спиритизмом.</p>
+            <div class="dossier-links"><a href="marlaska.html">Эп. 9</a></div>
+          </article>
+
+          <article class="dossier-card" id="somorrostro-loc">
+            <span class="dossier-role">8 · Побережье</span>
+            <h3>Трущобы Соморростро</h3>
+            <p>Нищий прибрежный квартал деревянных бараков, где живёт знахарка, раскрывающая Давиду тайну ритуала Марласки и предупреждающая, что круг разорвёт только огонь.</p>
+            <div class="dossier-links"><a href="somorrostro.html">Эп. 11</a></div>
+          </article>
+
+          <article class="dossier-card" id="poblenou">
+            <span class="dossier-role">9 · Восточный берег</span>
+            <h3>Кладбище Пуэбло-Нуэво</h3>
+            <p>Старейший некрополь Барселоны, где находится фамильный пантеон Марласки. На самом деле в склепе покоится обгоревшее тело пропавшего спирита Хако.</p>
+            <div class="dossier-links"><a href="salvador.html">Эп. 10</a><a href="dvoynik.html">Эп. 13</a></div>
+          </article>
+
+          <article class="dossier-card" id="montjuic-loc">
+            <span class="dossier-role">10 · Холм и гавань</span>
+            <h3>Монжуик и канатная дорога</h3>
+            <p>Опустевшие павильоны Всемирной выставки 1929 года и железная башня портовой канатной дороги — арена погони и схватки Давида с инспектором Грандесом, а также ночной порт, откуда Давид уплывает из города.</p>
+            <div class="dossier-links"><a href="montjuic.html">Эп. 14</a><a href="pepel.html">Эп. 15</a></div>
+          </article>
+
+          <article class="dossier-card" id="puigcerda-loc">
+            <span class="dossier-role">11 · Пиренеи</span>
+            <h3>Пучсерда и горное озеро</h3>
+            <p>Заснеженный курортный городок у французской границы. В местном санатории Давид находит сломленную Кристину, а под тонким льдом озера обрывается её жизнь.</p>
+            <div class="dossier-links"><a href="puigcerda.html">Эп. 12</a></div>
+          </article>
+
+          <article class="dossier-card" id="exile">
+            <span class="dossier-role">Эпилог · Вне Барселоны</span>
+            <h3>Берег моря (изгнание)</h3>
+            <p>Уединённое, продуваемое ветрами побережье, где в 1945 году живёт нестареющий Давид, получает письмо о судьбе Исабеллы и встречает Корелли с маленькой Кристиной.</p>
+            <div class="dossier-links"><a href="epilog.html">Эпилог</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dossier-group" aria-label="Хронология событий">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title">Хронология событий</h2>
+          <span class="toc-group-sub">От истории Марласки до начала «Тени ветра»</span>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-year">Ок. 1900–1903</div>
+            <p>Рождение Давида Мартина. Примерно в те же годы адвокат Диего Марласка теряет сына Исмаэля, заключает сделку с Корелли, пишет <em>Lux Aeterna</em> в Доме с башней и инсценирует собственную гибель, присвоив личность Рикардо Сальвадора.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-year">1914</div>
+            <p>Четырнадцатилетний Давид становится свидетелем убийства отца у редакции «Голоса индустрии». Педро Видаль берёт сироту на работу в газету.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-year">1917–1918</div>
+            <p>Дебют Давида с серией «Тайны Барселоны». Первое письмо с сургучной печатью ангела, ночь в «Эль Энсуэньо» и визитка Андреаса Корелли.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-year">1920</div>
+            <p>Контракт с издателями Барридо и Эскобильясом на серию «Город проклятых» (под псевдонимом Игнатиус Б. Самсон). Переезд в Дом с башней на улице Флассадерс, 30.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-year">1928</div>
+            <p>Провал романа «Шаги с неба», брак Кристины с Видалем, диагноз (неоперабельная опухоль мозга). Посвящение в Кладбище забытых книг, сделка с Корелли, исцеление, поджог издательства и знакомство с Исабеллой.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-year">1929 — начало 1930</div>
+            <p>Расследование тайны Марласки. Возвращение и бегство Кристины, её гибель на озере в Пучсерде. Смерть старого Семпере, Ирене Сабино и Педро Видаля. Схватка с Грандесом на Монжуике после закрытия Всемирной выставки, пожар в Доме с башней и бегство Давида морем.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-year">1935–1940</div>
+            <p>Свадьба Исабеллы и Семпере-младшего (1935). Рождение их сына Даниэля (1936). Гражданская война в Испании (1936–1939). Смерть Исабеллы (1940).</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-year">1945</div>
+            <p>Окончание Второй мировой войны. Эпилог «Игры ангела»: Давид получает письмо из лавки Семпере, а Корелли приводит к нему на берег маленькую Кристину. В том же году в Барселоне начинается действие романа «Тень ветра».</p>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-title">«Игра ангела» — Карлос Руис Сафон</div>
+        <p>Многостраничное издание-путеводитель по роману <em>El juego del ángel</em> (2008). Редакционный пересказ и литературный комментарий.</p>
+      </div>
+      <nav class="footer-links" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="redaktsiya.html">Начало чтения</a>
+        <a href="personazhi.html">Герои</a>
+        <a href="o-knige.html">О романе</a>
+        <a href="zakladki.html">Закладки</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
